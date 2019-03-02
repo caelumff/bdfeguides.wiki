@@ -1,6 +1,7 @@
 # Gigant Mole
-* Water/Undead/Physical
-* HP: 1660032
+![Boss](https://caelum.s-ul.eu/TtqG4Jsr.jpg)
+* <img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="25"> Water/Undead/Physical
+* HP: 1,660,032
 * Debuffs: Blind, Slow, Bind, Waste, Bleed, Poison
 
 # Overview
@@ -47,7 +48,6 @@
 	* Knights usually avoid light puddles
 
 # Tips
-
 ## Knight
 * Bind and waste immunity
 * Bleed and poison only without sacrificing endurance
@@ -73,13 +73,11 @@
 * Time Weakness during the first normal attack of every single count
 * Forceless in case of wrong light puddle in phase 2
 
-#Clear videos
-	K: Knight; B: Black Mage; 
-	W: White Mage; T: Thief; R: Ranger
-* [WBRK](https://youtu.be/AWcjbJ1u5qI)
-* [KBTW](https://youtu.be/acNiAY75R4s)
-* [KBWW](https://youtu.be/sKLDjYmGEVQ)
-* [TWTK](https://youtu.be/twwF30nvxT4)
+# Clear videos
+* <img src="https://caelum.s-ul.eu/6ep5gyBy.jpg" width="25" alt="Priest"><img src="https://caelum.s-ul.eu/fNKzRReH.jpg" width="25" alt="Arcanist"><img src="https://caelum.s-ul.eu/KHPaHS9n.jpg" width="25" alt="Sniper"><img src="https://caelum.s-ul.eu/wIBPnCMQ.jpg" width="25" alt="Paladin"> https://youtu.be/AWcjbJ1u5qI
+* <img src="https://caelum.s-ul.eu/wIBPnCMQ.jpg" width="25" alt="Paladin"><img src="https://caelum.s-ul.eu/fNKzRReH.jpg" width="25" alt="Arcanist"><img src="https://caelum.s-ul.eu/6ep5gyBy.jpg" width="25" alt="Priest"><img src="https://caelum.s-ul.eu/Fi8dYRtv.jpg" width="25" alt="Assassin">https://youtu.be/acNiAY75R4s
+* <img src="https://caelum.s-ul.eu/wIBPnCMQ.jpg" width="25" alt="Paladin"><img src="https://caelum.s-ul.eu/fNKzRReH.jpg" width="25" alt="Arcanist"><img src="https://caelum.s-ul.eu/6ep5gyBy.jpg" width="25" alt="Priest"><img src="https://caelum.s-ul.eu/6ep5gyBy.jpg" width="25" alt="Priest">https://youtu.be/sKLDjYmGEVQ
+* <img src="https://caelum.s-ul.eu/Fi8dYRtv.jpg" width="25" alt="Assassin"><img src="https://caelum.s-ul.eu/6ep5gyBy.jpg" width="25" alt="Priest"><img src="https://caelum.s-ul.eu/Fi8dYRtv.jpg" width="25" alt="Assassin"><img src="https://caelum.s-ul.eu/wIBPnCMQ.jpg" width="25" alt="Paladin">https://youtu.be/twwF30nvxT4
 
 # References
 * [BDFE攻略情報局](https://wiki3.jp/bdfe-istantal/page/223)
