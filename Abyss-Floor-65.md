@@ -1,5 +1,6 @@
 # Hell Tyrant
-* Fire/Demon/Magical
+![Boss](https://caelum.s-ul.eu/14mjTM22.jpg)
+* <img src="https://caelum.s-ul.eu/2p740des.png" width="25"> Fire/Demon/Magical
 * HP: 810,238
 * Debuffs: Burn, Blind, Slow, Seal
 
