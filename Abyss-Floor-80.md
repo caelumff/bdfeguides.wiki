@@ -2,7 +2,7 @@
 ![Boss](https://caelum.s-ul.eu/Muyv7ce4.jpg)
 * Dragon Light Princess - <img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="25"> Earth/Dragon/Physical
 * Dragon Shadow Princess - <img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="25"> Earth/Dragon/Magical
-* HP: 647080 each
+* HP: 647,080 each
 * Debuffs: Blind, Bind, Waste, Stop, Bleed
 
 # Overview
