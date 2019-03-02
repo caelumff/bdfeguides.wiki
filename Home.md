@@ -14,3 +14,6 @@
 * [Floor 85](https://github.com/caelumff/bdfeguides/wiki/Abyss-Floor-85)
 * [Floor 90](https://github.com/caelumff/bdfeguides/wiki/Abyss-Floor-90)
 * [Floor 95](https://github.com/caelumff/bdfeguides/wiki/Abyss-Floor-95)
+
+# Miscellaneous
+* [Weapon Names](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names)
