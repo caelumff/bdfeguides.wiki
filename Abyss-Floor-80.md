@@ -1,6 +1,7 @@
 # Dragon Twin Princess (Dual Bosses)
-* Dragon Light Princess - Earth/Dragon/Physical
-* Dragon Shadow Princess - Earth/Dragon/Magical
+![Boss](https://caelum.s-ul.eu/Muyv7ce4.jpg)
+* Dragon Light Princess - <img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="25"> Earth/Dragon/Physical
+* Dragon Shadow Princess - <img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="25"> Earth/Dragon/Magical
 * HP: 647080 each
 * Debuffs: Blind, Bind, Waste, Stop, Bleed
 
@@ -54,18 +55,19 @@ HP | Self | The Other
 * Bind immunity is required for all.
 
 ## Knight
-* Twilight/Sakura is required.
-* Regen 2, HP Up Buffs.
+* AoE Taunt is required.
+* Regen 2, HP Up buffs help.
 * Job is to stay alive while Rangers extend taunt.
 * Be mindful of their debuff clear timings.
 * Typical to auto buff Pdef/Mdef with Keysword.
+* If enough auto power, auto heal helps.
 * Try to have waste / bleed resistance.
 
 ## Black Mage
 * Fastcast and resist buffs help.
 * Either blind immunity or levitate.
 * One of them has lower Mdef
-	* Just conc 2 with Chocobo/Bleach may be a good idea
+	* Concentrate 2 without Split like Chocobo/Bleach makes job easier
 	* Alternate ST and AoE to adjust HP
 * Try to have waste / bleed resistance.
 
@@ -76,49 +78,50 @@ HP | Self | The Other
 	* Don't kill yourself or others.
 	* You may tend to miss revives due to knockback/front.
 * Cleanse waste or bleed as soon as possible.
+* Prioritize BP feeding especially if there is only one ranger.
 * Try to be aware of Ranger's dispel bow reload.
 
 ## Thief
 * Blind immunity or 100% aim dagger.
 	* i.e. Twilight or Glitzy
 * Try to have waste / bleed resistance.
-* Typically reduce HP respectively in specific sequence.
-	* Shadow 520k, Light 390k, Shadow 260k or the opposite.
 
 ## Ranger
 * Prioritize Slow and Slowcast.
-* For double rangers, one should go Mono Earth (Slow 3).
+* For double rangers, try to have slow 3.
 	* Try to have earth BP/reload for Nether Bull.
-	* Typical slow 3 build: 
+	* Typical mono earth build: 
 		* Nether Bull, Dragon Slayer
 		* Royal (may not be required if partner has Glitzy)
 		* Forceless 2 (Sakura/Euclid/Greed)
-		* 3* Slowcast 1 / Spiritual / Whatever
+		* 3* Slowcast 1 / Spiritual / Nier / Octopath
 	* Typical non-slow 3 build:
 		* Glitzy (or other dispels)
 		* Nether Bull/Tanabata
 		* Slow 2 (Compass/Love/Dragon Slayer)
-		* Twilight / Demon
+		* Twilight (or equivalent)
 		* 3* Slowcast 1 / Forceless 1 / whatever
 * Solo ranger is much more challenging.
  	* Typical build: 
 		* Glitzy (may need 2 dispels if otherwise)
 		* Slow 2 (Compass/Love/Dragon Slayer)
 		* Nether Bull/Tanabata
-		* Twilight
+		* Twilight (or equivalent)
 		* Phoenix / 3* Slowcast 1 / Forceless 2
  	* Depends on the set up, need extreme BP builds.
 * Be mindful of HP timing to dispel / reapply debuffs.
 	* Dispel Brave as soon as possible.
 * If there is no DPS, having Mono Wind Set helps immensely to clear faster as well as to easier finish both sisters at the same time
+	* Typical mono wind build:
+		* Glitzy, Legend / Twilight, Quartz, Cupid
+		* Harp / Candy / Limited for extension
+		* Cutlassfish Bow if slot still available
 
 # Clear videos
-	K: Knight; B: Black Mage; 
-	W: White Mage; T: Thief; R: Ranger
-* [WRRW](https://www.youtube.com/watch?v=23Zyk5sG494)
-* [WRTK](https://www.youtube.com/watch?v=pp3D3XaKiaA)
-* [WBRW](https://www.youtube.com/watch?v=-4F5ECVmKxk)
-* [WRBK](https://www.youtube.com/watch?v=kCrr7-exzWk)
+* <img src="https://caelum.s-ul.eu/6ep5gyBy.jpg" width="25" alt="Priest"><img src="https://caelum.s-ul.eu/KHPaHS9n.jpg" width="25" alt="Sniper"><img src="https://caelum.s-ul.eu/KHPaHS9n.jpg" width="25" alt="Sniper"><img src="https://caelum.s-ul.eu/6ep5gyBy.jpg" width="25" alt="Priest"> https://youtu.be/23Zyk5sG494
+* <img src="https://caelum.s-ul.eu/6ep5gyBy.jpg" width="25" alt="Priest"><img src="https://caelum.s-ul.eu/KHPaHS9n.jpg" width="25" alt="Sniper"><img src="https://caelum.s-ul.eu/Fi8dYRtv.jpg" width="25" alt="Assassin"><img src="https://caelum.s-ul.eu/wIBPnCMQ.jpg" width="25" alt="Paladin"> https://youtu.be/pp3D3XaKiaA
+* <img src="https://caelum.s-ul.eu/6ep5gyBy.jpg" width="25" alt="Priest"><img src="https://caelum.s-ul.eu/fNKzRReH.jpg" width="25" alt="Arcanist"><img src="https://caelum.s-ul.eu/KHPaHS9n.jpg" width="25" alt="Sniper"><img src="https://caelum.s-ul.eu/6ep5gyBy.jpg" width="25" alt="Priest"> https://youtu.be/-4F5ECVmKxk
+* <img src="https://caelum.s-ul.eu/6ep5gyBy.jpg" width="25" alt="Priest"><img src="https://caelum.s-ul.eu/KHPaHS9n.jpg" width="25" alt="Sniper"><img src="https://caelum.s-ul.eu/fNKzRReH.jpg" width="25" alt="Arcanist"><img src="https://caelum.s-ul.eu/wIBPnCMQ.jpg" width="25" alt="Paladin"> https://youtu.be/kCrr7-exzWk
 
 # References
 * [BDFE攻略情報局](https://wiki3.jp/bdfe-istantal/page/221)
