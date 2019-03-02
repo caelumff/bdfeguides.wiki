@@ -1,6 +1,7 @@
 # Azathoth
-* Fire/Demon/Hybrid
-* HP: 1291520
+![Boss](https://caelum.s-ul.eu/rb4AYqsS.jpg)
+* <img src="https://caelum.s-ul.eu/2p740des.png" width="25"> Fire/Demon/Hybrid
+* HP: 1,291,520
 * Debuffs: Burn, Blind, Slow, Seal, SPR Down, Forceless, Weakness
 
 # Overview
@@ -114,12 +115,10 @@ Phase 2
 	* No choice if mono water
 * Seal resistance helps
 
-#Clear videos
-	K: Knight; B: Black Mage; 
-	W: White Mage; T: Thief; R: Ranger
-* [WRBW](https://youtu.be/QAvgv1SW4jE)
-* [RTKW](https://youtu.be/P1WDdUjH3GU)
-* [WTWR](https://youtu.be/vSUxRe8ubag)
+# Clear videos
+* <img src="https://caelum.s-ul.eu/6ep5gyBy.jpg" width="25" alt="Priest"><img src="https://caelum.s-ul.eu/KHPaHS9n.jpg" width="25" alt="Sniper"><img src="https://caelum.s-ul.eu/fNKzRReH.jpg" width="25" alt="Arcanist"><img src="https://caelum.s-ul.eu/6ep5gyBy.jpg" width="25" alt="Priest">https://youtu.be/QAvgv1SW4jE
+* <img src="https://caelum.s-ul.eu/KHPaHS9n.jpg" width="25" alt="Sniper"><img src="https://caelum.s-ul.eu/Fi8dYRtv.jpg" width="25" alt="Assassin"><img src="https://caelum.s-ul.eu/wIBPnCMQ.jpg" width="25" alt="Paladin"> <img src="https://caelum.s-ul.eu/6ep5gyBy.jpg" width="25" alt="Priest">https://youtu.be/P1WDdUjH3GU
+* <img src="https://caelum.s-ul.eu/6ep5gyBy.jpg" width="25" alt="Priest"><img src="https://caelum.s-ul.eu/Fi8dYRtv.jpg" width="25" alt="Assassin"><img src="https://caelum.s-ul.eu/6ep5gyBy.jpg" width="25" alt="Priest"><img src="https://caelum.s-ul.eu/KHPaHS9n.jpg" width="25" alt="Sniper">https://youtu.be/vSUxRe8ubag
 
 # References
 * [BDFE攻略情報局](https://wiki3.jp/bdfe-istantal/page/222)
