@@ -1,8 +1,3 @@
----
-Title: Abyss Floor 80
-Author: Caelum
-Template: abyss-item
----
 # Dragon Twin Princess (Dual Bosses)
 * Dragon Light Princess - Earth/Dragon/Physical
 * Dragon Shadow Princess - Earth/Dragon/Magical
