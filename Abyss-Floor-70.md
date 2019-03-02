@@ -30,7 +30,7 @@ HP | Moves
 200,000 | 全テノ終焉 (Regen 1), countdown 120s<br>崩壊の理 <br>Until it dies, random ◯ノ星霜 (Nuke) attacks can happen
 
 # Seven Days Sequence
-1, 2, 3, 4: Positions by sequence of entering
+	1, 2, 3, 4: Positions by sequence of entering
 
 Kanji | Day | Positions (3-4-1-2)
 ---|---|---
@@ -44,7 +44,7 @@ Kanji | Day | Positions (3-4-1-2)
 
 ---
 
-![Kimura's Illustration](https://i.imgur.com/dtHXEQZ.jpg) {.img-responsive .center-block}
+![Kimura's Illustration](https://i.imgur.com/dtHXEQZ.jpg)
 
 ---
 
@@ -60,7 +60,7 @@ Position | Sequence
 
 ---
 
-![Kimura's Illustration](https://i.imgur.com/tcaE1OT.jpg) {.img-responsive .center-block}
+![Kimura's Illustration](https://i.imgur.com/tcaE1OT.jpg)
 
 ---
 
