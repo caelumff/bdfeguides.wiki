@@ -33,13 +33,13 @@ HP | Moves
 
 Kanji | Day | Positions (3-4-1-2)
 ---|---|---
-月 | Monday | `| X | X | X | X |` <br>`| O | O | O | O |` <br>`| X | X | X | X |` 
-火 | Tuesday | `| O | X | X | O |` <br>`| X | X | X | X |` <br>`| X | O | O | X |`
-水 | Wednesday | `| X | X | O | X |` <br>`| O | O | X | O |` <br>`| X | X | X | X |`
-木 | Thursday | `| X | O | X | X | ` <br>`| X | X | O | X | ` <br>`| O | X | X | O | `
-金 | Friday | `| O | X | X | O | ` <br>`| X | O | O | X | ` <br>`| X | X | X | X | `
-土 | Saturday | `| O | X | O | X | ` <br>`| X | X | X | X | ` <br>`| X | O | X | O | `
-日 | Sunday | `| X | O | X | O | ` <br>`| X | X | X | X | ` <br>`| O | X | O | X | ` 
+月 | Monday | X - X - X - X <br> O - O - O - O <br> X - X - X - X 
+火 | Tuesday | O - X - X - O <br> X - X - X - X <br> X - O - O - X
+水 | Wednesday | X - X - O - X <br> O - O - X - O <br> X - X - X - X
+木 | Thursday | X - O - X - X <br> X - X - O - X <br> O - X - X - O
+金 | Friday | O - X - X - O <br> X - O - O - X <br> X - X - X - X
+土 | Saturday | O - X - O - X <br> X - X - X - X <br> X - O - X - O
+日 | Sunday | X - O - X - O <br> X - X - X - X <br> O - X - O - X 
 
 ---
 
