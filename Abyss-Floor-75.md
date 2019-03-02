@@ -1,5 +1,6 @@
 # Korpokkur
-* Wind/Humanoid/Physical
+![Boss](https://caelum.s-ul.eu/WqaI0ier.jpg)
+* <img src="https://caelum.s-ul.eu/d7KNBOoa.png" width="25"> Wind/Humanoid/Physical
 * HP: 871,680
 * Debuffs: Waste, Seal, Slow, Bleed
 
@@ -58,12 +59,14 @@ If DPS is sufficient to break the non-weakness gauge. Might be better to use the
 It is generally recommended to mix and match elements to prevent heavy damage from one element. Waste resistance is generally recommended but not a must. 
 
 ## Knight
-* 1 attacking auto for each element
-* Phalanx
-* Aggro to relieve White Mage burden
-* Attacking specials if possible
+* Old Method
+	* 1 attacking auto for each element
+	* Phalanx
+	* Aggro to relieve White Mage burden
+	* Attacking specials if possible
+* New Method
+	* Mono wind set for Phalanx 3
 * Prioritize waste and bleed resistance
-* Humanoid killer chest armour inheritance
 
 ## Black Mage
 * Fastcast is a must
@@ -76,8 +79,8 @@ It is generally recommended to mix and match elements to prevent heavy damage fr
 
 ## White Mage
 * Holy Dragon/FMA, Revive, Boat/Glitzy, Brave 2, BP Book/Brave 1
-* If there is 2nd White Mage, always go for Mono Earth (Brave 3)
-* Reflame is exceptional to provide quick Patk buffs for final gauge
+* Brave 3 set if enough books 
+* If there is 2nd White Mage, always go for Brave 3 for one of the White Mage
 * May want to have almost mono elemental armours to speed up reload + boost auto power
 * Slime medals if taking too much aggro / problem surviving
 * Beware of BP problem in the 2nd half
@@ -86,31 +89,32 @@ It is generally recommended to mix and match elements to prevent heavy damage fr
 
 ## Thief
 * Good auto daggers for all elements (preferably)
-* Exceptional buff daggers: Violin/FMA, Compass
+* Exceptional buff daggers: Violin/FMA, Compass/Ruin
 * Old job hat
 * Universal auto power medals such as Thief Job Fighting Spirit Medals
 * Prioritize waste and slow resistance
 * Humanoid killer chest armour inheritance
 
 ## Ranger
-* Weakness 2
-* Slowcast 2 and extension
-* Stat-down debuffs
-* Snowman/Chocobo/3-star Weakness 1
-* Dispel (best to be the missing element)
-* 1 attacking auto for each element
+* Old Method
+	* Weakness 2
+	* Slowcast 2 and extension
+	* Stat-down debuffs
+	* Snowman/Chocobo/3-star Weakness 1
+	* Dispel (best to be the missing element)
+	* 1 attacking auto for each element
+* New Method
+	* Mono water set for Weakness 3
 * BP cost reduction and reload reduction for extension
 * Don't worry about healing the boss, just keep debuffs up
 * Prioritize waste and seal resistance
 
 # Clear videos
-	K: Knight; B: Black Mage; 
-	W: White Mage; T: Thief; R: Ranger
-
-* [TRWT](https://youtu.be/Rtp58GM5HxY)
-* [TWKR](https://youtu.be/tEP8q_LYgAA)
-* [RWWT](https://youtu.be/hSjzSGRg-rQ)
-* [WKRT](https://youtu.be/2nUFqZlWt5k)
+* <img src="https://caelum.s-ul.eu/Fi8dYRtv.jpg" width="25" alt="Assassin"><img src="https://caelum.s-ul.eu/KHPaHS9n.jpg" width="25" alt="Sniper"><img src="https://caelum.s-ul.eu/6ep5gyBy.jpg" width="25" alt="Priest"><img src="https://caelum.s-ul.eu/Fi8dYRtv.jpg" width="25" alt="Assassin"> https://youtu.be/Rtp58GM5HxY
+* <img src="https://caelum.s-ul.eu/Fi8dYRtv.jpg" width="25" alt="Assassin"><img src="https://caelum.s-ul.eu/6ep5gyBy.jpg" width="25" alt="Priest"><img src="https://caelum.s-ul.eu/wIBPnCMQ.jpg" width="25" alt="Paladin"><img src="https://caelum.s-ul.eu/KHPaHS9n.jpg" width="25" alt="Sniper"> https://youtu.be/tEP8q_LYgAA
+* <img src="https://caelum.s-ul.eu/KHPaHS9n.jpg" width="25" alt="Sniper"><img src="https://caelum.s-ul.eu/6ep5gyBy.jpg" width="25" alt="Priest"><img src="https://caelum.s-ul.eu/6ep5gyBy.jpg" width="25" alt="Priest"><img src="https://caelum.s-ul.eu/Fi8dYRtv.jpg" width="25" alt="Assassin"> https://youtu.be/hSjzSGRg-rQ
+* <img src="https://caelum.s-ul.eu/6ep5gyBy.jpg" width="25" alt="Priest"><img src="https://caelum.s-ul.eu/wIBPnCMQ.jpg" width="25" alt="Paladin"><img src="https://caelum.s-ul.eu/KHPaHS9n.jpg" width="25" alt="Sniper"><img src="https://caelum.s-ul.eu/Fi8dYRtv.jpg" width="25" alt="Assassin"> https://youtu.be/2nUFqZlWt5k
+* <img src="https://caelum.s-ul.eu/fNKzRReH.jpg" width="25" alt="Arcanist"><img src="https://caelum.s-ul.eu/6ep5gyBy.jpg" width="25" alt="Priest"><img src="https://caelum.s-ul.eu/6ep5gyBy.jpg" width="25" alt="Priest"><img src="https://caelum.s-ul.eu/KHPaHS9n.jpg" width="25" alt="Sniper"> https://youtu.be/Qk-zoiAIYBM
 
 # References
 * [BDFE攻略情報局](https://wiki3.jp/bdfe-istantal/page/218)
