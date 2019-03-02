@@ -1,3 +1,60 @@
+### Table of Contents
+* [Fire Weapons](#fire-weapons)
+	* [Old Fire](#-old-fire)
+	* [Holy Dragon](#-holy-dragon)
+	* [Dark Angel](#-dark-angel)
+	* [Chain](#-chain)
+	* [Halloween 2017](#-halloween-2017)
+	* [New Year 2018](#-new-year-2018)
+	* [Phoenix](#-phoenix)
+	* [Demon](#-demon)
+	* [Kairisei Million Arthur](#-kairisei-million-arthur)
+	* [Grimms Notes Repage](#-grimms-notes-repage)
+	* [Japan Folklore](#-japan-folklore)
+	* [Lotus](#-lotus)
+	* [Retro Modern](#-retro-modern)
+* [Water Weapons](#water-weapons)
+	* [Old Water](#-old-water)
+	* [Old Water](#-old-water)
+	* [Evil Eye](#-evil-eye)
+	* [Summer 2017](#-summer-2017)
+	* [Animal](#-animal)
+	* [Christmas 2017](#-christmas-2017)
+	* [Compass](#-compass)
+	* [Fullmetal Alchemist](#-fullmetal-alchemist)
+	* [Tanabata](#-tanabata)
+	* [Kairisei Million Arthur](#-kairisei-million-arthur)
+	* [Sports 2018](#-sports-2018)
+	* [Keroro](#-keroro)
+	* [Bravely Default Praying Brage](#-bravely-default-praying-brage)
+* [Earth Weapons](#earth-weapons)
+	* [Old Earth](#-old-earth)
+	* [Steampunk](#-steampunk)
+	* [Spiritual](#-spiritual)
+	* [Euclid](#-euclid)
+	* [Bull](#-bull)
+	* [Dragon Slayer](#-dragon-slayer)
+	* [Royal](#-royal)
+	* [NieR Automata](#-nier-automata)
+	* [Sakura](#-sakura)
+	* [Octopath Traveler](#-octopath-traveler)
+	* [Halloween 2018](#-halloween-2018)
+	* [Christmas 2018](#-christmas-2018)
+	* [Danmachi](#-danmachi)
+* [Wind Weapons](#wind-weapons)
+	* [Old Wind](#-old-wind)
+	* [Condemnation](#-condemnation)
+	* [Quartz](#-quartz)
+	* [Bone](#-bone)
+	* [Twilight](#-twilight)
+	* [Music](#-music)
+	* [Valentine's 2018](#-valentines-2018)
+	* [Glitzy](#-glitzy)
+	* [Bleach](#-bleach)
+	* [Summer 2018](#-summer-2018)
+	* [Grimms Notes Repage](#-grimms-notes-repage)
+	* [Valentine's 2019](#-valentines-2019)
+
 # Fire Weapons
 ## <img src="https://caelum.s-ul.eu/2p740des.png" width="25"> Old Fire
 * **[Slot 1]** (except Book [0])<br>Weapons from launch
@@ -137,6 +194,7 @@
 	* Concealed Blade in Japanese Umbrella
 * <img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="25"> 弓椿の仕込み鞄
 	* Briefcase Camellia Bow
+
 # Water Weapons
 ## <img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="25"> Old Water
 * **[Slot 1]**<br>Weapons from launch
@@ -280,6 +338,7 @@
 	* Ruin Blade
 * <img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="25"> ルインボウ
 	* Ruin Bow
+
 # Earth Weapons
 ## <img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="25"> Old Earth
 * **[Slot 0]**<br>Weapons from launch
@@ -409,6 +468,7 @@
 	* Heavenly Edge
 * <img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="25"> ヘブンリーアロー
 	* Heavenly Arrow
+
 # Wind Weapons
 ## <img src="https://caelum.s-ul.eu/d7KNBOoa.png" width="25"> Old Wind
 * **[Slot 1]**<br>Weapons from launch
