@@ -96,9 +96,7 @@ Position | Sequence
 * Waste and poison resistances help.
 
 # Clear videos
-	K: Knight; B: Black Mage; 
-	W: White Mage; T: Thief; R: Ranger
-* [TRWT](https://youtu.be/Rtp58GM5HxY) 
+* <img src="https://caelum.s-ul.eu/Fi8dYRtv.jpg" width="25" alt="Thief"><img src="https://caelum.s-ul.eu/KHPaHS9n.jpg" width="25"><img src="https://caelum.s-ul.eu/6ep5gyBy.jpg" width="25"><img src="https://caelum.s-ul.eu/Fi8dYRtv.jpg" width="25" alt="Thief"> https://youtu.be/Rtp58GM5HxY
 * [TWKR](https://youtu.be/tEP8q_LYgAA)
 * [RWWT](https://youtu.be/hSjzSGRg-rQ)
 * [WKRT](https://youtu.be/2nUFqZlWt5k)
