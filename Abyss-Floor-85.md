@@ -1,8 +1,3 @@
----
-Title: Abyss Floor 85
-Author: Caelum
-Template: abyss-item
----
 # Azathoth
 * Fire/Demon/Hybrid
 * HP: 1291520
