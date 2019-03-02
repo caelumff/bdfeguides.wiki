@@ -1,5 +1,6 @@
 # Pixie Milligan
-* Wind/Insect/Magical
+![Boss](https://caelum.s-ul.eu/bEpkJzvh.jpg)
+* <img src="https://caelum.s-ul.eu/d7KNBOoa.png" width="25"> Wind/Insect/Magical
 * HP: 1,537,280
 * Debuffs: Bind, Waste, Bleed, Blind, Poison, Seal
 
@@ -74,7 +75,6 @@
 	* Same can be applied in other phase transitions. However, for Ranger Phase 3, it is not recommended as you have to be ready to dispel.
 
 # Tips
-
 ## Knight
 * Poison and Waste immunity
 * Bind, Bleed if possible
@@ -110,8 +110,6 @@
 * No need extension since the boss randomly cleanses debuffs now and then
 
 # Clear videos
-	K: Knight; B: Black Mage; 
-	W: White Mage; T: Thief; R: Ranger
-* [WBRW](https://youtu.be/69YzseOSpc4)
-* [WBRK](https://youtu.be/VFi9mpoWx7g)
-* [WRTK](https://youtu.be/5b5rnIHeQa0)
+* <img src="https://caelum.s-ul.eu/6ep5gyBy.jpg" width="25" alt="Priest"><img src="https://caelum.s-ul.eu/fNKzRReH.jpg" width="25" alt="Arcanist"><img src="https://caelum.s-ul.eu/KHPaHS9n.jpg" width="25" alt="Sniper"><img src="https://caelum.s-ul.eu/6ep5gyBy.jpg" width="25" alt="Priest">https://youtu.be/69YzseOSpc4
+* <img src="https://caelum.s-ul.eu/6ep5gyBy.jpg" width="25" alt="Priest"><img src="https://caelum.s-ul.eu/fNKzRReH.jpg" width="25" alt="Arcanist"><img src="https://caelum.s-ul.eu/KHPaHS9n.jpg" width="25" alt="Sniper"><img src="https://caelum.s-ul.eu/wIBPnCMQ.jpg" width="25" alt="Paladin">https://youtu.be/VFi9mpoWx7g
+* <img src="https://caelum.s-ul.eu/6ep5gyBy.jpg" width="25" alt="Priest"><img src="https://caelum.s-ul.eu/KHPaHS9n.jpg" width="25" alt="Sniper"><img src="https://caelum.s-ul.eu/Fi8dYRtv.jpg" width="25" alt="Assassin"><img src="https://caelum.s-ul.eu/wIBPnCMQ.jpg" width="25" alt="Paladin">https://youtu.be/5b5rnIHeQa0
