@@ -75,9 +75,9 @@
 
 # Clear videos
 * <img src="https://caelum.s-ul.eu/6ep5gyBy.jpg" width="25" alt="Priest"><img src="https://caelum.s-ul.eu/fNKzRReH.jpg" width="25" alt="Arcanist"><img src="https://caelum.s-ul.eu/KHPaHS9n.jpg" width="25" alt="Sniper"><img src="https://caelum.s-ul.eu/wIBPnCMQ.jpg" width="25" alt="Paladin"> https://youtu.be/AWcjbJ1u5qI
-* <img src="https://caelum.s-ul.eu/wIBPnCMQ.jpg" width="25" alt="Paladin"><img src="https://caelum.s-ul.eu/fNKzRReH.jpg" width="25" alt="Arcanist"><img src="https://caelum.s-ul.eu/6ep5gyBy.jpg" width="25" alt="Priest"><img src="https://caelum.s-ul.eu/Fi8dYRtv.jpg" width="25" alt="Assassin">https://youtu.be/acNiAY75R4s
-* <img src="https://caelum.s-ul.eu/wIBPnCMQ.jpg" width="25" alt="Paladin"><img src="https://caelum.s-ul.eu/fNKzRReH.jpg" width="25" alt="Arcanist"><img src="https://caelum.s-ul.eu/6ep5gyBy.jpg" width="25" alt="Priest"><img src="https://caelum.s-ul.eu/6ep5gyBy.jpg" width="25" alt="Priest">https://youtu.be/sKLDjYmGEVQ
-* <img src="https://caelum.s-ul.eu/Fi8dYRtv.jpg" width="25" alt="Assassin"><img src="https://caelum.s-ul.eu/6ep5gyBy.jpg" width="25" alt="Priest"><img src="https://caelum.s-ul.eu/Fi8dYRtv.jpg" width="25" alt="Assassin"><img src="https://caelum.s-ul.eu/wIBPnCMQ.jpg" width="25" alt="Paladin">https://youtu.be/twwF30nvxT4
+* <img src="https://caelum.s-ul.eu/wIBPnCMQ.jpg" width="25" alt="Paladin"><img src="https://caelum.s-ul.eu/fNKzRReH.jpg" width="25" alt="Arcanist"><img src="https://caelum.s-ul.eu/6ep5gyBy.jpg" width="25" alt="Priest"><img src="https://caelum.s-ul.eu/Fi8dYRtv.jpg" width="25" alt="Assassin"> https://youtu.be/acNiAY75R4s
+* <img src="https://caelum.s-ul.eu/wIBPnCMQ.jpg" width="25" alt="Paladin"><img src="https://caelum.s-ul.eu/fNKzRReH.jpg" width="25" alt="Arcanist"><img src="https://caelum.s-ul.eu/6ep5gyBy.jpg" width="25" alt="Priest"><img src="https://caelum.s-ul.eu/6ep5gyBy.jpg" width="25" alt="Priest"> https://youtu.be/sKLDjYmGEVQ
+* <img src="https://caelum.s-ul.eu/Fi8dYRtv.jpg" width="25" alt="Assassin"><img src="https://caelum.s-ul.eu/6ep5gyBy.jpg" width="25" alt="Priest"><img src="https://caelum.s-ul.eu/Fi8dYRtv.jpg" width="25" alt="Assassin"><img src="https://caelum.s-ul.eu/wIBPnCMQ.jpg" width="25" alt="Paladin"> https://youtu.be/twwF30nvxT4
 
 # References
 * [BDFE攻略情報局](https://wiki3.jp/bdfe-istantal/page/223)
