@@ -1,5 +1,6 @@
 # Frost Giant
-* Water/Undead/Physical
+![Boss](https://caelum.s-ul.eu/EpfhSkEU.jpg)
+* <img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="25"> Water/Undead/Physical
 * HP: 964,267
 * Debuffs: Poison, Waste, Seal, Bind
 
@@ -96,10 +97,10 @@ Position | Sequence
 * Waste and poison resistances help.
 
 # Clear videos
-* <img src="https://caelum.s-ul.eu/Fi8dYRtv.jpg" width="25" alt="Thief"><img src="https://caelum.s-ul.eu/KHPaHS9n.jpg" width="25"><img src="https://caelum.s-ul.eu/6ep5gyBy.jpg" width="25"><img src="https://caelum.s-ul.eu/Fi8dYRtv.jpg" width="25" alt="Thief"> https://youtu.be/Rtp58GM5HxY
-* [TWKR](https://youtu.be/tEP8q_LYgAA)
-* [RWWT](https://youtu.be/hSjzSGRg-rQ)
-* [WKRT](https://youtu.be/2nUFqZlWt5k)
+* <img src="https://caelum.s-ul.eu/Fi8dYRtv.jpg" width="25" alt="Assassin"><img src="https://caelum.s-ul.eu/KHPaHS9n.jpg" width="25" alt="Sniper"><img src="https://caelum.s-ul.eu/6ep5gyBy.jpg" width="25" alt="Priest"><img src="https://caelum.s-ul.eu/Fi8dYRtv.jpg" width="25" alt="Assassin"> https://youtu.be/Rtp58GM5HxY
+* <img src="https://caelum.s-ul.eu/Fi8dYRtv.jpg" width="25" alt="Assassin"><img src="https://caelum.s-ul.eu/6ep5gyBy.jpg" width="25" alt="Priest"><img src="https://caelum.s-ul.eu/wIBPnCMQ.jpg" width="25" alt="Paladin"><img src="https://caelum.s-ul.eu/KHPaHS9n.jpg" width="25" alt="Sniper"> https://youtu.be/tEP8q_LYgAA
+* <img src="https://caelum.s-ul.eu/KHPaHS9n.jpg" width="25" alt="Sniper"><img src="https://caelum.s-ul.eu/6ep5gyBy.jpg" width="25" alt="Priest"><img src="https://caelum.s-ul.eu/6ep5gyBy.jpg" width="25" alt="Priest"><img src="https://caelum.s-ul.eu/Fi8dYRtv.jpg" width="25" alt="Assassin"> https://youtu.be/hSjzSGRg-rQ
+* <img src="https://caelum.s-ul.eu/6ep5gyBy.jpg" width="25" alt="Priest"><img src="https://caelum.s-ul.eu/KHPaHS9n.jpg" width="25" alt="Sniper"><img src="https://caelum.s-ul.eu/Fi8dYRtv.jpg" width="25" alt="Assassin"><img src="https://caelum.s-ul.eu/fNKzRReH.jpg" width="25" alt="Arcanist"> https://youtu.be/sS0saKQ_hco
 
 # References
 * [BDFE攻略情報局](https://wiki3.jp/bdfe-istantal/page/206)
