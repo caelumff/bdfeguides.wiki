@@ -1,4 +1,4 @@
-````# Fire Weapons
+# Fire Weapons
 ## Old Fire
 * **[Slot 1]** (except Book [0])<br>Weapons from launch
 * ![Swords](https://caelum.s-ul.eu/4mCTfFw6.gif =10x) 極楽鳥の重翼刃
