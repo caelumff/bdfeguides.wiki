@@ -1,8 +1,3 @@
----
-Title: Abyss Floor 75
-Author: Caelum
-Template: abyss-item
----
 # Korpokkur
 * Wind/Humanoid/Physical
 * HP: 871,680
