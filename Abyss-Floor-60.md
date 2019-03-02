@@ -1,5 +1,6 @@
 # Witch of the Depths
-* Earth/Aerial/???
+![Boss](https://caelum.s-ul.eu/BYr6admW.jpg)
+* <img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="25"> Earth/Aerial/???
 * HP: 602,750
 * Debuffs: Blind, Seal
 
