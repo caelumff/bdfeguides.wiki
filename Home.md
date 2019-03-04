@@ -4,6 +4,7 @@
 3. [Getting Stronger Guide](https://github.com/caelumff/bdfeguides/wiki/3.-Getting-Stronger-Guide)
 4. [Bossing Guide](https://github.com/caelumff/bdfeguides/wiki/4.-Bossing-Guide)
 5. [Inheritance Guide](https://github.com/caelumff/bdfeguides/wiki/5.-Inheritance-Guide)
+6. [Medals Guide](https://github.com/caelumff/bdfeguides/wiki/6.-Medals-Guide)
 
 # Abyss Guides
 * [Floor 60](https://github.com/caelumff/bdfeguides/wiki/Abyss-Floor-60)
@@ -16,4 +17,10 @@
 * [Floor 95](https://github.com/caelumff/bdfeguides/wiki/Abyss-Floor-95)
 
 # Miscellaneous
+* Reroll Guides
+	* [Knight](https://github.com/caelumff/bdfeguides/wiki/Reroll-Knight)
+	* [Black Mage](https://github.com/caelumff/bdfeguides/wiki/Reroll-Black-Mage)
+	* [White Mage](https://github.com/caelumff/bdfeguides/wiki/Reroll-White-Mage)
+	* [Thief](https://github.com/caelumff/bdfeguides/wiki/Reroll-Thief)
+	* [Ranger](https://github.com/caelumff/bdfeguides/wiki/Reroll-Ranger)
 * [Weapon Names](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names)
