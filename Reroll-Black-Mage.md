@@ -67,7 +67,7 @@ Since Black Mages are usually fragile while often targeted by enemies without a 
 
 ***
 
-## ![Picture](https://caelum.s-ul.eu/flist/LTIRR6Ax.png)
+## ![Picture](https://caelum.s-ul.eu/flist/ZQtitITY.png)
 While not carrying buffs, these **2-hit nukes** with 50% MDef ignore hit really hard. They have slightly faster cast time at 2.0s too.
 * <img src="https://caelum.s-ul.eu/2p740des.png" width="20" alt="Fire"> __Ancient Staff__
 * <img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="20" alt="Water"> __King's Rod__
