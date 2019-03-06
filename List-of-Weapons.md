@@ -28,6 +28,8 @@ Collab | Weapon Series
 
 # <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="40"> Swords
 ## <img src="https://caelum.s-ul.eu/2p740des.png" width="25"> Fire Swords
+![Fire Swords](https://caelum.s-ul.eu/wlist/sehSxL7u.png)
+
 JP Name | Name | Slot | Effects
 ---|---|:-:|---
 極楽鳥の重翼刃 | Paradise | 1 | [Auto] Buff<br>Regen 2<br>
@@ -44,6 +46,8 @@ JP Name | Name | Slot | Effects
 蓮の大斧槍 | Lotus | 4 | Wind AoE Taunt<br>
 花刀・ハナツバキ | Camellia | 5 | [Auto] Buff<br>Mono Regen 3<br>
 ## <img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="25"> Water Swords
+![Water Swords](https://caelum.s-ul.eu/wlist/Ii5vsdr1.png)
+
 JP Name | Name | Slot | Effects
 ---|---|:-:|---
 イービルレンテの翼幕 | Evilente | 0 | Fire Aggro<br>
@@ -60,6 +64,8 @@ JP Name | Name | Slot | Effects
 スペースミリタリーサーベル | Space Army | 0 | HP Up<br>
 ルインソード | Ruin | 4 | Fire AoE Taunt<br>Debuff extend<br>
 ## <img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="25"> Earth Swords
+![Earth Swords](https://caelum.s-ul.eu/wlist/QeBXqymj.png)
+
 JP Name | Name | Slot | Effects
 ---|---|:-:|---
 コスモカイザー | Cosmokaiser | 0 | Water Aggro<br>
@@ -76,6 +82,8 @@ JP Name | Name | Slot | Effects
 祝福の聖剣 | Blessing | 4 | Water AoE Taunt<br>
 ヘブンリーソード | Heavenly | 5 | [Auto] Buff<br>Mono Regen 3<br>Dueling 1<br>
 ## <img src="https://caelum.s-ul.eu/d7KNBOoa.png" width="25"> Wind Swords
+![Wind Swords](https://caelum.s-ul.eu/wlist/tyZOWjFk.png)
+
 JP Name | Name | Slot | Effects
 ---|---|:-:|---
 天聖剣バルビューダ | Barbut | 1 | HP Absorb<br>
@@ -92,6 +100,8 @@ JP Name | Name | Slot | Effects
 斬りチョコ | Choco | 4 | Command 2<br>Aggro<br>
 # <img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="40"> Rods
 ## <img src="https://caelum.s-ul.eu/2p740des.png" width="25"> Fire Rods
+![Fire Rods](https://caelum.s-ul.eu/wlist/ir9YRKqJ.png)
+
 JP Name | Name | Slot | Effects
 ---|---|:-:|---
 暗黒龍の魔具 | Dark Dragon | 1 | AoE<br>BP<br>
@@ -108,6 +118,8 @@ JP Name | Name | Slot | Effects
 蓮の祈提灯 | Lotus | 4 | [Auto] AoE<br>3 Hit<br>Nuke<br>Critical 2<br>
 ご注文のくりいむそぉだ | Soda | 5 | Empower 2<br>Limit Break 1<br>
 ## <img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="25"> Water Rods
+![Water Rods](https://caelum.s-ul.eu/wlist/LKJVktWC.png)
+
 JP Name | Name | Slot | Effects
 ---|---|:-:|---
 ダークハートロット | Dark Heart | 1 | [Auto] Buff<br>HP Absorb<br>
@@ -124,6 +136,8 @@ JP Name | Name | Slot | Effects
 スペースミリタリーロッド | Space Army | 0 | HP Absorb<br>
 ルインロッド | Ruin | 4 | [Auto] AoE<br>Limit Break 3<br>
 ## <img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="25"> Earth Rods
+![Earth Rods](https://caelum.s-ul.eu/wlist/Wf5V2i62.png)
+
 JP Name | Name | Slot | Effects
 ---|---|:-:|---
 天魔混合 | Heaven Demon | 0 | Water BP<br>
@@ -140,6 +154,8 @@ JP Name | Name | Slot | Effects
 ブレッシングホーン | Blessing | 4 | [Auto] Buff<br>Reload minus<br>
 ヘブンリーロッド | Heavenly | 5 | Aspir 2<br>Fast Cast 2<br>Limit Break 1<br>
 ## <img src="https://caelum.s-ul.eu/d7KNBOoa.png" width="25"> Wind Rods
+![Wind Rods](https://caelum.s-ul.eu/wlist/XxEBP1dH.png)
+
 JP Name | Name | Slot | Effects
 ---|---|:-:|---
 アンクシャスワンド | Anxious | 1 | Use all BP<br>
@@ -156,6 +172,8 @@ JP Name | Name | Slot | Effects
 マジロリポップ | Lollipop | 4 | Limit Break 3<br>
 # <img src="https://caelum.s-ul.eu/DkAtu3w5.gif" width="40"> Books
 ## <img src="https://caelum.s-ul.eu/2p740des.png" width="25"> Fire Books
+![Fire Books](https://caelum.s-ul.eu/wlist/8nEcLeIO.png)
+
 JP Name | Name | Slot | Effects
 ---|---|:-:|---
 リフレイムのグリモア | Reflame | 0 | [Auto] Buff<br>Brave 2<br>
@@ -172,6 +190,8 @@ JP Name | Name | Slot | Effects
 蓮の烈火重 | Lotus | 4 | 2 Row Heal<br>Mono Revive<br>BP +<br>
 本日の御品書 | Coffee | 5 | Heal<br>PA/PD/MA/MD Up<br>
 ## <img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="25"> Water Books
+![Water Books](https://caelum.s-ul.eu/wlist/CPkvslYF.png)
+
 JP Name | Name | Slot | Effects
 ---|---|:-:|---
 超音術のグリモア | Supersonic | 1 | 2 Row Heal<br>
@@ -188,6 +208,8 @@ JP Name | Name | Slot | Effects
 スペースデッドストック | Space Army | 0 | Mono Default 3<br>
 ルインブック | Ruin | 4 | [Auto] AoE<br>Mono Brave/Default 1<br>BP +<br>
 ## <img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="25"> Earth Books
+![Earth Books](https://caelum.s-ul.eu/wlist/6nlY2MaR.png)
+
 JP Name | Name | Slot | Effects
 ---|---|:-:|---
 暗月のグリモア | Dark Moon | 0 | [Auto] Buff<br>Default 2<br>
@@ -204,6 +226,8 @@ JP Name | Name | Slot | Effects
 祝福の聖歌 | Blessing | 4 | 2 Row Heal<br>BP +<br>
 ヘブンリーレコード | Heavenly | 5 | [Auto] Attack<br>Heal<br>Cleanse<br>Default 2<br>Mind 1<br>
 ## <img src="https://caelum.s-ul.eu/d7KNBOoa.png" width="25"> Wind Books
+![Wind Books](https://caelum.s-ul.eu/wlist/WyRpR3P1.png)
+
 JP Name | Name | Slot | Effects
 ---|---|:-:|---
 エリルの秘匿グリモア | Eril | 1 | Heal<br>Revive<br>
@@ -220,6 +244,8 @@ JP Name | Name | Slot | Effects
 チョコアソート | Choco | 4 | [Auto] Buff<br>2 Row<br>HP/BP Up<br>BP +<br>
 # <img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="40"> Daggers
 ## <img src="https://caelum.s-ul.eu/2p740des.png" width="25"> Fire Daggers
+![Fire Daggers](https://caelum.s-ul.eu/wlist/alggNwnp.png)
+
 JP Name | Name | Slot | Effects
 ---|---|:-:|---
 業炎の鬼双刃 | Purgatory | 1 | 
@@ -236,6 +262,8 @@ JP Name | Name | Slot | Effects
 蓮の扇双剣 | Lotus | 4 | [Auto] Fast 2 Hit<br>[Auto] AWK Boost<br>5 Hit<br>Party Quick 1<br>
 和傘の仕込み刀 | Umbrella | 5 | Assault 3<br>Shadow 1<br>
 ## <img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="25"> Water Daggers
+![Water Daggers](https://caelum.s-ul.eu/wlist/ZuZ4JDB0.png)
+
 JP Name | Name | Slot | Effects
 ---|---|:-:|---
 次元裂傷の魔短刀 | Dimension | 1 | AoE<br>
@@ -252,6 +280,8 @@ JP Name | Name | Slot | Effects
 スペースミリタリーカッター | Space Army | 0 | AoE<br>Focus 2<br>
 ルインブレイド | Ruin | 4 | [Auto] 3 Hit<br>[Auto] AWK Boost<br>Row<br>Shadow 1<br>Assault 1<br>Quick 1<br>
 ## <img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="25"> Earth Daggers
+![Earth Daggers](https://caelum.s-ul.eu/wlist/lfBwxMLC.png)
+
 JP Name | Name | Slot | Effects
 ---|---|:-:|---
 蒼天の剣 | Blue Sky | 0 | [Auto] Fast<br>
@@ -268,6 +298,8 @@ JP Name | Name | Slot | Effects
 祝福の礼剣 | Blessing | 4 | [Auto] 3 Hit<br>AoE<br>Party Quick 1<br>
 ヘブンリーエッジ | Heavenly | 5 | Row Assault 3<br>Shadow 1<br>
 ## <img src="https://caelum.s-ul.eu/d7KNBOoa.png" width="25"> Wind Daggers
+![Wind Daggers](https://caelum.s-ul.eu/wlist/DzZLTT7E.png)
+
 JP Name | Name | Slot | Effects
 ---|---|:-:|---
 月光蝶プラネテリア | Moonlight | 1 | [Auto] Heal<br>5 Hit<br>
@@ -284,6 +316,8 @@ JP Name | Name | Slot | Effects
 アラザンチョコフォンデュ | Fondue | 4 | [Auto] Fast 2 Hit<br>[Auto] 100% Aim<br>Dagger Stance<br>Row Quick 1<br>
 # <img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="40"> Bows
 ## <img src="https://caelum.s-ul.eu/2p740des.png" width="25"> Fire Bows
+![Fire Bows](https://caelum.s-ul.eu/wlist/StgpSNUV.png)
+
 JP Name | Name | Slot | Effects
 ---|---|:-:|---
 シュヴァルツヴァルト | Schwarzwald | 1 | 
@@ -300,6 +334,8 @@ JP Name | Name | Slot | Effects
 蓮の金華弓 | Lotus | 4 | Fire Chaser 2<br>Extend<br>
 弓椿の仕込み鞄 | Briefcase | 5 | Slow 3<br>
 ## <img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="25"> Water Bows
+![Water Bows](https://caelum.s-ul.eu/wlist/FePgMkpQ.png)
+
 JP Name | Name | Slot | Effects
 ---|---|:-:|---
 海龍の宝珠 | Sea Dragon | 0 | Fire Poison<br>
@@ -316,6 +352,8 @@ JP Name | Name | Slot | Effects
 スペースミリタリーショット | Space Army | 0 | AoE<br>PA/PD/MA/MD Down<br>
 ルインボウ | Ruin | 4 | Water Chaser 2<br>Extend<br>
 ## <img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="25"> Earth Bows
+![Earth Bows](https://caelum.s-ul.eu/wlist/OOp0c1MG.png)
+
 JP Name | Name | Slot | Effects
 ---|---|:-:|---
 ガイナテックボウ | Gainatec | 0 | Water Poison<br>
@@ -332,6 +370,8 @@ JP Name | Name | Slot | Effects
 スターオブキャロル | Blessing | 4 | [Auto] AoE<br>AoE<br>Weakness 2<br>Extend<br>
 ヘブンリーアロー | Heavenly | 5 | Mono Weakness 3<br>Hawkeye 1<br>
 ## <img src="https://caelum.s-ul.eu/d7KNBOoa.png" width="25"> Wind Bows
+![Wind Bows](https://caelum.s-ul.eu/wlist/z9opTunX.png)
+
 JP Name | Name | Slot | Effects
 ---|---|:-:|---
 ライジングシューター | Rising | 1 | AoE<br>PA/PD Down<br>
