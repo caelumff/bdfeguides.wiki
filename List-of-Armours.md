@@ -6,13 +6,17 @@
 [Gen 2 Hats](#gen-2-hats) | [Gen 2 Chests](#gen-2-chests) | [Gen 2 Pants](#gen-2-pants)
 [Gen 3 Hats](#gen-3-hats) | [Gen 3 Chests](#gen-3-chests) | [Gen 3 Pants](#gen-3-pants)
 [Parameter 2 Hats](#parameter-2-hats) | [Parameter 2 Chests](#parameter-2-chests) | [Parameter 2 Pants](#parameter-2-pants)
-[Collab Hats](#collab-hats) | [Collab Chests](#collab-chests) | [Collab Pants](#collab-pants)
 
-* [Collab Chest-Pants Hybrid](#collab-hybrid)
+* [Collab](#collab)
+	* [Collab Hats](#collab-hats)
+	* [Collab Chests](#collab-chests)
+	* [Collab Pants](#collab-pants)
+	* [Collab Hybrid](#collab-hybrid)
 * [Vintage](#vintage)
 
 ### Notes:
 * <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> indicates that the effect only works when using the same element of the armour.
+* If you see a column of 1s and 2s separated by jobs, they are slot numbers.
 * All armour effects are bound to specific jobs unless stated otherwise.
 * Damage limit increases always apply to all jobs
 * Reload reduction means special reloads of all elements unless stated otherwise. Same for other effects without <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> symbol although less common.
@@ -50,14 +54,14 @@
 <br><img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="20" alt="Water"> **Holy Army**: Seal +50
 <br><img src="https://caelum.s-ul.eu/2p740des.png" width="20" alt="Fire">  **Reaper**: Slow +50
 <br><img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="20" alt="Earth"> **Moon Bunny**: Blind +50
-	* No special or slot effects
+	* No remarkable awakening or slot effects
 
 * <img src="https://caelum.s-ul.eu/d7KNBOoa.png" width="20" alt="Wind"> **Aldebaran**: Blind/Burn +35
 
 	Job | Slot | Slot Effects
 	:-:|:-:|---
 	<img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt="Knight"> | 1 | 50% wind auto BP +1
-	<img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="30" alt="Black Mage"><img src="https://caelum.s-ul.eu/DkAtu3w5.gif" width="30" alt="White Mage"> | 1 | Reload -35s, BP cost +1
+	<img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="30" alt="Black Mage"><img src="https://caelum.s-ul.eu/DkAtu3w5.gif" width="30" alt="White Mage"> | 1 | Reload -35s; BP cost +1
 	<img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="30" alt="Thief"><img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="30" alt="Ranger"> | 2 | Wind auto power +10
 
 * <img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="20" alt="Water"> **Summer 17**: Burn +50
@@ -69,7 +73,7 @@
 	<img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="30" alt="Thief"><img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="30" alt="Ranger"> | 1 | 50% water auto BP +1
 
 ## Parameter Hats
-*All in this section have the same slot effects: Equipment stats + 50%*
+*All in this section have the same slot effects: Equipment stats +50%*
 
 Series | Effects | <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt="Knight"> | <img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="30" alt="Black Mage"><img src="https://caelum.s-ul.eu/DkAtu3w5.gif" width="30" alt="White Mage"> | <img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="30" alt="Thief"><img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="30" alt="Ranger">
 ---|---|:-:|:-:|:-:
@@ -78,7 +82,7 @@ Series | Effects | <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt
 <img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="20" alt="Water"> Animal | - | 1 | 2 | 1
 <img src="https://caelum.s-ul.eu/2p740des.png" width="20" alt="Fire"> Halloween 17 | - | 1 | 2 | 1
 
-*All in the table below have the same effects:*
+*All in the table below have the same following effects:*
 * Reload -3s per <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> auto
 
 Series | Effects | <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt="Knight"> | <img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="30" alt="Black Mage"><img src="https://caelum.s-ul.eu/DkAtu3w5.gif" width="30" alt="White Mage"> | <img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="30" alt="Thief"><img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="30" alt="Ranger">
@@ -96,12 +100,12 @@ Series | Effects | <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt
 ## Gen 2 Hats
 ![Gen 2 Hats](https://caelum.s-ul.eu/olist/NV9VpAIM.png)
 
-*All in this section have the same following effects*
+*All in this section have the same following effects:*
 * Reload -3s per <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> auto
 * *AWAKENING*: <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> auto BP +1
-* Slot effects:
-	*If slot 1: BP cost -2
-	*If slot 2: Reload -15s
+* Slot Effects:
+	* If slot 1: BP cost -2
+	* If slot 2: Reload -15s
 
 Series | Effects | <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt="Knight"> | <img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="30" alt="Black Mage"><img src="https://caelum.s-ul.eu/DkAtu3w5.gif" width="30" alt="White Mage"> | <img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="30" alt="Thief"><img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="30" alt="Ranger">
 ---|---|:-:|:-:|:-:
@@ -113,8 +117,7 @@ Series | Effects | <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt
 ## Gen 3 Hats
 ![Gen 3 Hats](https://caelum.s-ul.eu/olist/TdMzFouv.png)
 
-*All in this section have the same following effects and all effects apply to all jobs regardless of armour types*
-
+*All in this section have the same following effects and all effects apply to all jobs regardless of armour types:*
 * *AWAKENING*: <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> damage limit +2500
 
 Series | <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt="Knight"> | <img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="30" alt="Black Mage"><img src="https://caelum.s-ul.eu/DkAtu3w5.gif" width="30" alt="White Mage"> | <img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="30" alt="Thief"><img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="30" alt="Ranger">
@@ -126,11 +129,11 @@ Series | <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt="Knight">
 <img src="https://caelum.s-ul.eu/2p740des.png" width="20" alt="Fire"> Folklore | 1 | 2 | 1
 
 ## Parameter 2 Hats
-*All in this section have the same followin effects*
+*All in this section have the same following effects:*
 * <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> reload -10s
 * Reload -3s per <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> auto
 * *AWAKENING*: <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> damage limit +2500
-* Slot effects: Equipment stats + 50%
+* Slot Effects: Equipment stats +50%
 
 Series | <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt="Knight"> | <img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="30" alt="Black Mage"><img src="https://caelum.s-ul.eu/DkAtu3w5.gif" width="30" alt="White Mage"> | <img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="30" alt="Thief"><img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="30" alt="Ranger">
 ---|:-:|:-:|:-:
@@ -138,6 +141,8 @@ Series | <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt="Knight">
 <img src="https://caelum.s-ul.eu/2p740des.png" width="20" alt="Fire"> New Year 19 | 2 | 1 | 1
 <img src="https://caelum.s-ul.eu/d7KNBOoa.png" width="20" alt="Wind"> Valentine's 19 | 1 | 2 | 1
 <img src="https://caelum.s-ul.eu/2p740des.png" width="20" alt="Fire"> Retro Modern | 1 | 1 | 2
+
+***
 
 # Chests
 ## Old Chests
@@ -155,7 +160,7 @@ Series | <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt="Knight">
 	<img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="30" alt="Thief"> | 1 | 20% reflect 30% damage
 	<img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="30" alt="Ranger"> | 1 | 30% inflict poison (30s)
 
-*All below have the same effects:*
+*All below have the same following effects:*
 * <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> special power +40
 * *AWAKENING*: <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> damage +15%
 
@@ -210,7 +215,7 @@ Series | <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt="Knight">
 	Job | Slot | Slot Effects
 	:-:|:-:|---
 	<img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt="Knight"> | 2 | 50% critical damage -30%
-	<img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="30" alt="Black Mage"> | 1 | 20% L.break 1 (30s)
+	<img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="30" alt="Black Mage"> | 1 | 20% Limit Break 1 (30s)
 	<img src="https://caelum.s-ul.eu/DkAtu3w5.gif" width="30" alt="White Mage"> | 1 | 15% Debuff Resist (20s)
 	<img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="30" alt="Thief"> | 1 | 20% Shadow 1 (30s)
 	<img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="30" alt="Ranger"> | 1 | 20% Poison Up 1 (30s)
@@ -221,7 +226,7 @@ Series | <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt="Knight">
 	Job | Slot | Slot Effects
 	:-:|:-:|---
 	<img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt="Knight"> | 1 | 20% Default 1 (30s)
-	<img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="30" alt="Black Mage"> | 2 | 20% L.break 1 (30s)
+	<img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="30" alt="Black Mage"> | 2 | 20% Limit Break 1 (30s)
 	<img src="https://caelum.s-ul.eu/DkAtu3w5.gif" width="30" alt="White Mage"> | 2 | 15% Debuff Resist (20s)
 	<img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="30" alt="Thief"> | 1 | 20% Shadow 1 (30s)
 	<img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="30" alt="Ranger"> | 1 | 20% Poison Up 1 (30s)
@@ -231,17 +236,19 @@ Series | <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt="Knight">
 	Job | Slot | Slot Effects
 	:-:|:-:|---
 	<img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt="Knight"> | 2 | 10% party aggro -1
-	<img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="30" alt="Black Mage"> | 1 | 20% L.break 1 (30s)
+	<img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="30" alt="Black Mage"> | 1 | 20% Limit Break 1 (30s)
 	<img src="https://caelum.s-ul.eu/DkAtu3w5.gif" width="30" alt="White Mage"> | 1 | 15% Debuff Resist (20s)
 	<img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="30" alt="Thief"> | 1 | 20% Default 1 (30s)
 	<img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="30" alt="Ranger"> | 1 | 10% dispel 1 buff
 
 ## Parameter Chests
-*All in this section have the same slot effects: Equipment stats + 50%*
+*All in this section have the same slot effects: Equipment stats +50%*
 
-*All in the table below have the same effects:*
-* <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> auto power +20, <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> special power + 30
-* *AWAKENING*: <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> auto power +10, <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> special power + 20
+*All in the table below have the same following effects:*
+* <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> auto power +20
+* <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> special power +30
+* *AWAKENING*: <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> auto power +10
+* *AWAKENING*: <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> special power +20
 
 Series | <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt="Knight"> | <img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="30" alt="Black Mage"><img src="https://caelum.s-ul.eu/DkAtu3w5.gif" width="30" alt="White Mage"> | <img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="30" alt="Thief"><img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="30" alt="Ranger">
 ---|:-:|:-:|:-:
@@ -254,8 +261,9 @@ Series | <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt="Knight">
 <img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="20" alt="Water"> Christmas 17 | 1 | 2 | 1
 <img src="https://caelum.s-ul.eu/2p740des.png" width="20" alt="Fire"> New Year 18 | 2 | 1 | 1
 
-*All in the table below have the same effects:*
-* <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]">  special power + 30, <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> reload -15s
+*All in the table below have the same following effects:*
+* <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> special power +30
+* <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> reload -15s
 * *AWAKENING*: <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> BP cost -1
 
 Series | <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt="Knight"> | <img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="30" alt="Black Mage"><img src="https://caelum.s-ul.eu/DkAtu3w5.gif" width="30" alt="White Mage"> | <img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="30" alt="Thief"><img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="30" alt="Ranger">
@@ -270,12 +278,13 @@ Series | <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt="Knight">
 * Black-numbered are parameter chests and white-numbered are gen 2 chests (see below).
 
 ## Gen 2 Chests
-*All in this section have the same following effects*
-* <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]">  special power + 30, <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> reload -15s
+*All in this section have the same following effects:*
+* <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> special power +30
+* <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> reload -15s
 * *AWAKENING*: <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> BP cost -1
-* Slot effects:
-	*If slot 1: Auto power +10
-	*If slot 2: Special power +30
+* Slot Effects:
+	* If slot 1: Auto power +10
+	* If slot 2: Special power +30
 
 Series | <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt="Knight"> | <img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="30" alt="Black Mage"><img src="https://caelum.s-ul.eu/DkAtu3w5.gif" width="30" alt="White Mage"> | <img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="30" alt="Thief"><img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="30" alt="Ranger">
 ---|:-:|:-:|:-:
@@ -285,38 +294,38 @@ Series | <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt="Knight">
 <img src="https://caelum.s-ul.eu/d7KNBOoa.png" width="20" alt="Wind"> Summer 18 | 1 | 2 | 1
 
 ## Gen 3 Chests
-*All in this section have the same following effects and all effects apply to all jobs regardless of armour types*
-
 *All slot effects in this section activate only when damaged by weakness elements, e.g. fire armours only activate against wind enemies*
 
+*All in this section have the same following effects and all effects apply to all jobs regardless of armour types:*
 * *AWAKENING*: <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> damage +15%
 
 Series | <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt="Knight"> | <img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="30" alt="Black Mage"><img src="https://caelum.s-ul.eu/DkAtu3w5.gif" width="30" alt="White Mage"> | <img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="30" alt="Thief"><img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="30" alt="Ranger">
 ---|:-:|:-:|:-:
-**Effects** | <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> auto power +20, <br><img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> special power +30 | <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> special power +60 | <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> auto power +40
+**Effects** | <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> auto power +20<br><img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> special power +30 | <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> special power +60 | <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> auto power +40
 **Slot Effects** | 20% damage -30% | 20% reload -15s | 20% recover 3 BP
 <img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="20" alt="Water"> Sports 18 | 1 | 1 | 2
 <img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="20" alt="Earth"> Halloween 18 | 1 | 1 | 1
 <img src="https://caelum.s-ul.eu/2p740des.png" width="20" alt="Fire"> Folklore | 2 | 1 | 1
 
-
 ## Parameter 2 Chests
-*All in this section have the same followin effects*
+*All in this section have the same following effects:*
 * *AWAKENING*: <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> auto power +15
-* Slot effects: Equipment stats + 50%
+* Slot Effects: Equipment stats +50%
 
 Series | Effects | <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt="Knight"> | <img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="30" alt="Black Mage"><img src="https://caelum.s-ul.eu/DkAtu3w5.gif" width="30" alt="White Mage"> | <img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="30" alt="Thief"><img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="30" alt="Ranger">
----|:-:|:-:|:-:
+---|---|:-:|:-:|:-:
 <img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="20" alt="Earth"> Christmas 18 | Bleed +50 | 1 | 2 | 1
 <img src="https://caelum.s-ul.eu/2p740des.png" width="20" alt="Fire"> New Year 19 | Bind +50 | 1 | 1 | 2
 <img src="https://caelum.s-ul.eu/d7KNBOoa.png" width="20" alt="Wind"> Valentine's 19 | Bleed +50  | 2 | 1 | 1
 <img src="https://caelum.s-ul.eu/2p740des.png" width="20" alt="Fire"> Retro Modern | Slow/Stop +35 | 2 | 1 | 1
 
+***
+
 # Pants
 ## Old Pants
 *All in this section have the same following effects except Aldebaran series*
 * *AWAKENING*: Resistance +10% from weakness elements, e.g. fire armours for wind resistance
-* Slot effects:
+* Slot Effects:
 	*If slot 1: <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> auto reload -0.6s
 	*If slot 2: <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> auto power +10
 
@@ -336,12 +345,12 @@ Series | Effects | <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt
 
 	Job | Slot | Slot Effects
 	:-:|:-:|---
-	<img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt="Knight"> | 2 | wind attack aggro +10%
-	<img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="30" alt="Black Mage"><img src="https://caelum.s-ul.eu/DkAtu3w5.gif" width="30" alt="White Mage"> | 1 | critical rate +5%
-	<img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="30" alt="Thief"><img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="30" alt="Ranger"> | 1 | evasion +5%
+	<img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt="Knight"> | 2 | Wind attack aggro +10%
+	<img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="30" alt="Black Mage"><img src="https://caelum.s-ul.eu/DkAtu3w5.gif" width="30" alt="White Mage"> | 1 | Critical rate +5%
+	<img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="30" alt="Thief"><img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="30" alt="Ranger"> | 1 | Evasion +5%
 
 ## Parameter Pants
-*All in this section have the same slot effects: Equipment stats + 50%*
+*All in this section have the same slot effects: Equipment stats +50%*
 
 Series | Effects | <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt="Knight"> | <img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="30" alt="Black Mage"><img src="https://caelum.s-ul.eu/DkAtu3w5.gif" width="30" alt="White Mage"> | <img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="30" alt="Thief"><img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="30" alt="Ranger">
 ---|---|:-:|:-:|:-:
@@ -360,10 +369,10 @@ Series | Effects | <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt
 <img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="20" alt="Earth"> Sakura | Bleed/Bind +35<br>*AWAKENING*:<br>Bleed/Bind +15 | 1 | 2 | 1
 
 ## Gen 2 Pants
-*All in this section have the same following effects*
-* Slot effects:
-	*If slot 1: Auto BP +1
-	*If slot 2: Auto reload -0.3s
+*All in this section have the same following effects:*
+* Slot Effects:
+	* If slot 1: Auto BP +1
+	* If slot 2: Auto reload -0.3s
 
 Series | Effects | <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt="Knight"> | <img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="30" alt="Black Mage"><img src="https://caelum.s-ul.eu/DkAtu3w5.gif" width="30" alt="White Mage"> | <img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="30" alt="Thief"><img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="30" alt="Ranger">
 ---|---|:-:|:-:|:-:
@@ -373,8 +382,7 @@ Series | Effects | <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt
 <img src="https://caelum.s-ul.eu/d7KNBOoa.png" width="20" alt="Wind"> Summer 18 | Burn/Stop +35<br>*AWAKENING*:<br>Burn/Stop +15 | 2 | 1 | 1
 
 ## Gen 3 Pants
-*All in this section have the same following effects and all effects apply to all jobs regardless of armour types*
-
+*All in this section have the same following effects and all effects apply to all jobs regardless of armour types:*
 * *AWAKENING*: Resistance +10% from weakness elements, e.g. fire armours for wind resistance
 
 Series | <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt="Knight"> | <img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="30" alt="Black Mage"><img src="https://caelum.s-ul.eu/DkAtu3w5.gif" width="30" alt="White Mage"> | <img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="30" alt="Thief"><img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="30" alt="Ranger">
@@ -386,9 +394,9 @@ Series | <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt="Knight">
 <img src="https://caelum.s-ul.eu/2p740des.png" width="20" alt="Fire"> Folklore | 1 | 1 | 2
 
 ## Parameter 2 Pants
-*All in this section have the same followin effects*
+*All in this section have the same following effects:*
 * *AWAKENING*: <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> BP cost -1
-* Slot effects: Equipment stats + 50%
+* Slot Effects: Equipment stats +50%
 
 Series | Effects | <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt="Knight"> | <img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="30" alt="Black Mage"><img src="https://caelum.s-ul.eu/DkAtu3w5.gif" width="30" alt="White Mage"> | <img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="30" alt="Thief"><img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="30" alt="Ranger">
 ---|---|:-:|:-:|:-:
@@ -396,3 +404,194 @@ Series | Effects | <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt
 <img src="https://caelum.s-ul.eu/2p740des.png" width="20" alt="Fire"> New Year 19 | Bind +50 | 1 | 2 | 1
 <img src="https://caelum.s-ul.eu/d7KNBOoa.png" width="20" alt="Wind"> Valentine's 19 | Bleed +50  | 1 | 1 | 2
 <img src="https://caelum.s-ul.eu/2p740des.png" width="20" alt="Fire"> Retro Modern | Slow/Stop +35 | 2 | 2 | 1
+
+***
+
+# Collab
+**All collab armours are event-limited.**
+
+## Collab Hats
+*All in the table below have the same following effects:*
+* Reload -3s per <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> auto
+* *AWAKENING*: BP +2
+
+Collab | <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt="Knight"> | <img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="30" alt="Black Mage"><img src="https://caelum.s-ul.eu/DkAtu3w5.gif" width="30" alt="White Mage"> | <img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="30" alt="Thief"><img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="30" alt="Ranger">
+---|:-:|:-:|:-:
+<img src="https://caelum.s-ul.eu/d7KNBOoa.png" width="20" alt="Wind"> Final Fantasy Brave Exvius | Lasswell | Nichol | Rain
+<img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="20" alt="Water"> Valkyrie Anatomia | Hrist | Lezard | Brahms
+
+Job | Slot | Slot Effects
+:-:|:-:|---
+<img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt="Knight"> | 1 | BP cost -3
+<img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="30" alt="Black Mage"> | 1 | Auto BP +1
+<img src="https://caelum.s-ul.eu/DkAtu3w5.gif" width="30" alt="White Mage"> | 1 | Reload -30s
+<img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="30" alt="Thief"> | 1 | Auto damage +20%
+<img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="30" alt="Ranger"> | 1 | Auto reload -0.3s
+
+*All in the table below have the same following effects:*
+* <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> reload -15s
+* *AWAKENING*: <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> BP cost -2; BP +2
+* No slot effects
+
+Collab | Effects | <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt="Knight"> | <img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="30" alt="Black Mage"><img src="https://caelum.s-ul.eu/DkAtu3w5.gif" width="30" alt="White Mage"> | <img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="30" alt="Thief"><img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="30" alt="Ranger">
+---|---|:-:|:-:|:-:
+<img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="20" alt="Earth"> NieR Automata | Reload -3s per earth auto | 9S/2B | 9S/2B | 9S/2B
+<img src="https://caelum.s-ul.eu/2p740des.png" width="20" alt="Fire"> Bravely Default | Reload -3s per fire auto | Ringabel/Edea | Yew/Magnolia | Tiz/Agnes
+<img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="20" alt="Water"> Fullmetal Alchemist | Reload -3s per water auto | Alphonse | Roy | Edward
+<img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="20" alt="Earth"> Octopath Traveler | Bind +30 | Olberic/Primrose | Olberic/Primrose | Olberic/Primrose
+<img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="20" alt="Water"> Kairisei Million Arthur | Stat-down +30 | Mercenary Arthur/<br>Thief Arthur | Mercenary Arthur/<br>Thief Arthur | Mercenary Arthur/<br>Thief Arthur
+<img src="https://caelum.s-ul.eu/2p740des.png" width="20" alt="Fire"> Kairisei Million Arthur | Stat-down +30 | Merchant Arthur/<br>Bard Arthur | Merchant Arthur/<br>Bard Arthur | Merchant Arthur/<br>Bard Arthur
+
+* <img src="https://caelum.s-ul.eu/d7KNBOoa.png" width="20" alt="Wind"> **Bleach**: Waste +50
+	* *AWAKENING*: Bind +35
+	* Slot: 1
+	* Slot Effects: Seal +35
+
+<img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt="Knight"> | <img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="30" alt="Black Mage"><img src="https://caelum.s-ul.eu/DkAtu3w5.gif" width="30" alt="White Mage"> | <img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="30" alt="Thief"><img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="30" alt="Ranger">
+:-:|:-:|:-:
+Ichigo | Orihime | Uryuu
+
+*All in the table below have the same following effects and all effects apply to all jobs regardless of armour types:*
+* *AWAKENING*: <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> damage limit +2500
+* *AWAKENING*: Equipment stats +10%
+* No slot effects
+
+Collab | <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt="Knight"> | <img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="30" alt="Black Mage"><img src="https://caelum.s-ul.eu/DkAtu3w5.gif" width="30" alt="White Mage"> | <img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="30" alt="Thief"><img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="30" alt="Ranger">
+---|:-:|:-:|:-:
+**Effects** | Reload -10s when <br>using <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> special | <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> special buff/debuff <br>duration +20% | <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> auto buff/debuff <br>duration +20%
+<img src="https://caelum.s-ul.eu/2p740des.png" width="20" alt="Fire"> Grimms Notes Repage | EX/Reina | EX/Reina | EX/Reina
+<img src="https://caelum.s-ul.eu/d7KNBOoa.png" width="20" alt="Wind"> Grimms Notes Repage | Tao/Shane | Tao/Shane | Tao/Shane
+
+*All in the table below have the same following effects:*
+* Reload -3s per <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> auto
+* *AWAKENING*: <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> damage limit +2500
+* Slot Effects: Equipment stats +50%
+
+Collab | Effects | Slot | <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt="Knight"> | <img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="30" alt="Black Mage"><img src="https://caelum.s-ul.eu/DkAtu3w5.gif" width="30" alt="White Mage"> | <img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="30" alt="Thief"><img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="30" alt="Ranger">
+---|---|:-:|:-:|:-:|:-:
+<img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="20" alt="Water"> Sergeant Keroro | Water reload -10s |  1 | Tamama | Kururu | Giroro
+<img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="20" alt="Water"> Sergeant Keroro | Water reload -10s | 2 | Keroro | Keroro | Keroro
+<img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="20" alt="Water"> Bravely Default Praying Barge | Water reload -10s | 2 | Edea | Roanne | Ivybeth
+<img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="20" alt="Earth"> Danmachi | Earth reload -15s | 2 | Bell | Bell | Bell
+<img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="20" alt="Earth"> Danmachi | Earth reload -15s | 1 | Ais | Ais | Ais
+<img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="20" alt="Earth"> Danmachi | Earth reload -15s | 2 | Lefiya | Lefiya | Lefiya
+
+## Collab Chests
+*All in the table below have the same following effects:*
+* <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> auto/special attack power +25
+* *AWAKENING*: <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> damage +15%
+
+Collab | <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt="Knight"> | <img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="30" alt="Black Mage"><img src="https://caelum.s-ul.eu/DkAtu3w5.gif" width="30" alt="White Mage"> | <img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="30" alt="Thief"><img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="30" alt="Ranger">
+---|:-:|:-:|:-:
+<img src="https://caelum.s-ul.eu/d7KNBOoa.png" width="20" alt="Wind"> Final Fantasy Brave Exvius | Lasswell | Nichol | Rain
+<img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="20" alt="Water"> Valkyrie Anatomia | Hrist | Lezard | Brahms
+
+Job | Slot | Slot Effects
+:-:|:-:|---
+<img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt="Knight"> | 1 | 20% damage received -30%
+<img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="30" alt="Black Mage"> | 1 | 20% recover BP 1
+<img src="https://caelum.s-ul.eu/DkAtu3w5.gif" width="30" alt="White Mage"> | 1 | 20% Mind 1 (30s)
+<img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="30" alt="Thief"> | 1 | 20% reflect 30% damage
+<img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="30" alt="Ranger"> | 1 | 30% inflict poison (30s)
+
+*All in the table below have the same following effects:*
+* <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> auto power +30
+* *AWAKENING*: <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> damage +15%; <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> auto power +10
+* No slot effects
+
+Collab | <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt="Knight"> | <img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="30" alt="Black Mage"><img src="https://caelum.s-ul.eu/DkAtu3w5.gif" width="30" alt="White Mage"> | <img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="30" alt="Thief"><img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="30" alt="Ranger">
+---|:-:|:-:|:-:
+<img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="20" alt="Earth"> NieR Automata | 9S/2B | 9S/2B | 9S/2B
+<img src="https://caelum.s-ul.eu/2p740des.png" width="20" alt="Fire"> Bravely Default | Ringabel/Edea | Yew/Magnolia | Tiz/Agnes
+<img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="20" alt="Water"> Fullmetal Alchemist | Alphonse | Roy | Edward
+<img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="20" alt="Earth"> Octopath Traveler | Olberic/Primrose | Olberic/Primrose | Olberic/Primrose
+<img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="20" alt="Water"> Kairisei Million Arthur | Mercenary Arthur/<br>Thief Arthur | Mercenary Arthur/<br>Thief Arthur | Mercenary Arthur/<br>Thief Arthur
+<img src="https://caelum.s-ul.eu/2p740des.png" width="20" alt="Fire"> Kairisei Million Arthur | Merchant Arthur/<br>Bard Arthur | Merchant Arthur/<br>Bard Arthur | Merchant Arthur/<br>Bard Arthur
+
+*All in the table below have the same following effects and all effects apply to all jobs regardless of armour types:*
+* *AWAKENING*: <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> damage +15%
+* *AWAKENING*: Equipment stats +10%
+* No slot effects
+
+Series | <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt="Knight"> | <img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="30" alt="Black Mage"><img src="https://caelum.s-ul.eu/DkAtu3w5.gif" width="30" alt="White Mage"> | <img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="30" alt="Thief"><img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="30" alt="Ranger">
+---|:-:|:-:|:-:
+**Effects** | <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> auto power +20<br><img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> special power +30 | <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> special power +60 | <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> auto power +40
+<img src="https://caelum.s-ul.eu/2p740des.png" width="20" alt="Fire"> Grimms Notes Repage | EX/Reina | EX/Reina | EX/Reina
+<img src="https://caelum.s-ul.eu/d7KNBOoa.png" width="20" alt="Wind"> Grimms Notes Repage | Tao/Shane | Tao/Shane | Tao/Shane
+
+*All in the table below have the same following effects:*
+* Slot Effects: Equipment stats +50%
+
+Collab | Effects | Slot | <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt="Knight"> | <img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="30" alt="Black Mage"><img src="https://caelum.s-ul.eu/DkAtu3w5.gif" width="30" alt="White Mage"> | <img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="30" alt="Thief"><img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="30" alt="Ranger">
+---|---|:-:|:-:|:-:|:-:
+<img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="20" alt="Water"> Bravely Default Praying Barge | Seal +50<br>*AWAKENING*:<br>Water auto power +15 | 2 | Edea | Roanne | Ivybeth
+<img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="20" alt="Earth"> Danmachi | Waste +50<br>*AWAKENING*:<br>Earth BP cost -1<br>(Job-universal) | 1/2/2 | Bell | Ais | Lefiya
+<img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="20" alt="Earth"> Danmachi | Blind/Waste +25<br>*AWAKENING*:<br>Earth BP cost -1<br>(Job-universal) | 2/2/1 | Ais | Lefiya | Bell
+<img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="20" alt="Earth"> Danmachi | Blind +50<br>*AWAKENING*:<br>Earth BP cost -1<br>(Job-universal) | 2/1/2 | Lefiya | Bell | Ais
+
+## Collab Pants
+*All in the table below have the same following effects:*
+* *AWAKENING*: Resistance +10% from weakness elements, e.g. fire armours for wind resistance
+* Slot: 1
+* Slot Effects: <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> auto reload -0.6s
+
+Collab | Effects | <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt="Knight"> | <img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="30" alt="Black Mage"><img src="https://caelum.s-ul.eu/DkAtu3w5.gif" width="30" alt="White Mage"> | <img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="30" alt="Thief"><img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="30" alt="Ranger">
+---|---|:-:|:-:|:-:
+<img src="https://caelum.s-ul.eu/d7KNBOoa.png" width="20" alt="Wind"> Final Fantasy Brave Exvius | Burn +40 | Lasswell | Nichol | Rain
+<img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="20" alt="Water"> Valkyrie Anatomia | Waste +40 | Hrist | Lezard | Brahms
+
+*All in the table below have the same following effects:*
+* *AWAKENING*: Resistance +10% from weakness elements, e.g. fire armours for wind resistance; <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> auto reload -0.3s
+* No slot effects
+
+Collab | Effects | <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt="Knight"> | <img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="30" alt="Black Mage"><img src="https://caelum.s-ul.eu/DkAtu3w5.gif" width="30" alt="White Mage"> | <img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="30" alt="Thief"><img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="30" alt="Ranger">
+---|---|:-:|:-:|:-:
+<img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="20" alt="Earth"> NieR Automata | Seal/Blind/Slow +25 | 9S/2B | 9S/2B | 9S/2B
+<img src="https://caelum.s-ul.eu/2p740des.png" width="20" alt="Fire"> Bravely Default | Bind/Stop/Stat-down +25 | Ringabel/Edea | Yew/Magnolia | Tiz/Agnes
+<img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="20" alt="Water"> Fullmetal Alchemist | Poison/Burn/Bleed +25 | Alphonse | Roy | Edward
+<img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="20" alt="Earth"> Octopath Traveler | Stop +50 | Olberic/Primrose | Olberic/Primrose | Olberic/Primrose
+<img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="20" alt="Water"> Kairisei Million Arthur | Seal/Slow +35 | Mercenary Arthur/<br>Thief Arthur | Mercenary Arthur/<br>Thief Arthur | Mercenary Arthur/<br>Thief Arthur
+<img src="https://caelum.s-ul.eu/2p740des.png" width="20" alt="Fire"> Kairisei Million Arthur | Poison/Bind +35 | Merchant Arthur/<br>Bard Arthur | Merchant Arthur/<br>Bard Arthur | Merchant Arthur/<br>Bard Arthur
+
+*All in the table below have the same following effects and all effects apply to all jobs regardless of armour types:*
+* *AWAKENING*: Resistance +10% from weakness elements, e.g. fire armours for wind resistance
+* *AWAKENING*: Equipment stats +10%
+* No slot effects
+
+Series | <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt="Knight"> | <img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="30" alt="Black Mage"><img src="https://caelum.s-ul.eu/DkAtu3w5.gif" width="30" alt="White Mage"> | <img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="30" alt="Thief"><img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="30" alt="Ranger">
+---|:-:|:-:|:-:
+**Effects** | <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> critical rate+10% | <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> special cast time -10% | <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> auto  reload -0.3s
+<img src="https://caelum.s-ul.eu/2p740des.png" width="20" alt="Fire"> Grimms Notes Repage | EX/Reina | EX/Reina | EX/Reina
+<img src="https://caelum.s-ul.eu/d7KNBOoa.png" width="20" alt="Wind"> Grimms Notes Repage | Tao/Shane | Tao/Shane | Tao/Shane
+
+*All in the table below have the same following effects:*
+* Slot Effects: Equipment stats +50%
+
+Collab | Effects | Slot | <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt="Knight"> | <img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="30" alt="Black Mage"><img src="https://caelum.s-ul.eu/DkAtu3w5.gif" width="30" alt="White Mage"> | <img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="30" alt="Thief"><img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="30" alt="Ranger">
+---|---|:-:|:-:|:-:|:-:
+<img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="20" alt="Water"> Bravely Default Praying Barge | Seal +50<br>*AWAKENING*:<br>Water BP cost -1 | 2 | Edea | Roanne | Ivybeth
+<img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="20" alt="Earth"> Danmachi | Earth special power +50<br>*AWAKENING*:<br>Earth auto power +10; <br>earth special power +20 | 1/2/2 | Bell | Ais | Lefiya
+<img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="20" alt="Earth"> Danmachi | Earth critical rate +10%<br>*AWAKENING*:<br>Earth auto power +10; <br>earth special power +20 | 2/2/1 | Ais | Lefiya | Bell
+<img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="20" alt="Earth"> Danmachi | Earth auto power +30<br>*AWAKENING*:<br>Earth auto power +10; <br>earth special power +20 | 2/1/2 | Lefiya | Bell | Ais
+
+## Collab Hybrid
+* They occupy spaces of both chest and pants, being effectively two pieces of armours in one
+* 2 inheritance slots that can inherit both chest or pants effects
+
+Collab | Effects | Slot | <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt="Knight"> | <img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="30" alt="Black Mage"><img src="https://caelum.s-ul.eu/DkAtu3w5.gif" width="30" alt="White Mage"> | <img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="30" alt="Thief"><img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="30" alt="Ranger">
+---|---|:-:|:-:|:-:|:-:
+<img src="https://caelum.s-ul.eu/d7KNBOoa.png" width="20" alt="Wind"> Bleach | Wind special power +50<br>*AWAKENING*:<br>Wind BP cost -1<br>Slot Effects:<br>Wind Reload -30s | 1 | Ichigo | Orihime | Uryuu
+<img src="https://caelum.s-ul.eu/d7KNBOoa.png" width="20" alt="Wind"> Bleach | Wind auto power +30<br>*AWAKENING*:<br>Wind auto BP +1<br>Slot Effects:<br>Wind auto reload -0.9s | 1 | School Uniform | School Uniform | School Uniform
+<img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="20" alt="Water"> Sergeant Keroro | Seal +50<br>*AWAKENING*:<br>Seal +50; <br>water BP cost -1<br>Slot Effects:<br>Equipment stats +50% |  1 | Tamama | Kururu | Giroro
+<img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="20" alt="Water"> Sergeant Keroro | Waste +50<br>*AWAKENING*:<br>Waste +50; <br>water BP cost -1<br>Slot Effects:<br>Equipment stats +50% | 2 | Keroro | Keroro | Keroro
+
+# Vintage
+![Vintage](https://caelum.s-ul.eu/olist/myh3blyc.png)
+
+*These are special armours that come with two [inheritance](https://github.com/caelumff/bdfeguides/wiki/5.-Inheritance-Guide#armour-inheritance) slots*
+
+Part | Effects | *AWAKENING*
+---|---|---
+Hat | <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> reload -15s | <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> BP cost -1
+Chest | <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> special power +50 | <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> damage +15%
+Pants | All debuffs +10 | Resistance +10% from weakness elements, <br>e.g. fire armours for wind resistance
