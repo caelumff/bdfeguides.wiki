@@ -16,11 +16,13 @@
 * [Floor 90](https://github.com/caelumff/bdfeguides/wiki/Abyss-Floor-90)
 * [Floor 95](https://github.com/caelumff/bdfeguides/wiki/Abyss-Floor-95)
 
-# Miscellaneous
-* Reroll Guides
+# Equipment Data
+* [List of Weapons](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons)
+* [List of Armours](https://github.com/caelumff/bdfeguides/wiki/List-of-Armours)
+* [Weapon Names](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names)
+* Reroll Suggestions
 	* [Knight](https://github.com/caelumff/bdfeguides/wiki/Reroll-Knight)
 	* [Black Mage](https://github.com/caelumff/bdfeguides/wiki/Reroll-Black-Mage)
 	* [White Mage](https://github.com/caelumff/bdfeguides/wiki/Reroll-White-Mage)
 	* [Thief](https://github.com/caelumff/bdfeguides/wiki/Reroll-Thief)
 	* [Ranger](https://github.com/caelumff/bdfeguides/wiki/Reroll-Ranger)
-* [Weapon Names](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names)
