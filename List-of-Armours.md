@@ -12,6 +12,7 @@
 	* [Collab Chests](#collab-chests)
 	* [Collab Pants](#collab-pants)
 	* [Collab Hybrid](#collab-hybrid)
+* [Rose](#rose)
 * [Vintage](#vintage)
 
 ### Notes:
@@ -146,7 +147,7 @@ Series | <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt="Knight">
 
 # Chests
 ## Old Chests
-*All slot effects in this section activate only when damaged*
+*All slot effects in this section activate only when damaged.*
 
 * <img src="https://caelum.s-ul.eu/2p740des.png" width="20" alt="Fire"><img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="20" alt="Water"><img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="20" alt="Earth"><img src="https://caelum.s-ul.eu/d7KNBOoa.png" width="20" alt="Wind"> **Job**
 	* <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> auto attack power +40
@@ -294,7 +295,7 @@ Series | <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt="Knight">
 <img src="https://caelum.s-ul.eu/d7KNBOoa.png" width="20" alt="Wind"> Summer 18 | 1 | 2 | 1
 
 ## Gen 3 Chests
-*All slot effects in this section activate only when damaged by weakness elements, e.g. fire armours only activate against wind enemies*
+*All slot effects in this section activate only when damaged by weakness elements, e.g. fire armours only activate against wind enemies.*
 
 *All in this section have the same following effects and all effects apply to all jobs regardless of armour types:*
 * *AWAKENING*: <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> damage +15%
@@ -323,7 +324,7 @@ Series | Effects | <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt
 
 # Pants
 ## Old Pants
-*All in this section have the same following effects except Aldebaran series*
+*All in this section have the same following effects except Aldebaran series:*
 * *AWAKENING*: Resistance +10% from weakness elements, e.g. fire armours for wind resistance
 * Slot Effects:
 	*If slot 1: <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> auto reload -0.6s
@@ -447,9 +448,9 @@ Collab | Effects | <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt
 	* Slot: 1
 	* Slot Effects: Seal +35
 
-<img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt="Knight"> | <img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="30" alt="Black Mage"><img src="https://caelum.s-ul.eu/DkAtu3w5.gif" width="30" alt="White Mage"> | <img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="30" alt="Thief"><img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="30" alt="Ranger">
-:-:|:-:|:-:
-Ichigo | Orihime | Uryuu
+	<img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt="Knight"> | <img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="30" alt="Black Mage"><img src="https://caelum.s-ul.eu/DkAtu3w5.gif" width="30" alt="White Mage"> | <img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="30" alt="Thief"><img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="30" alt="Ranger">
+	:-:|:-:|:-:
+	Ichigo | Orihime | Uryuu
 
 *All in the table below have the same following effects and all effects apply to all jobs regardless of armour types:*
 * *AWAKENING*: <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> damage limit +2500
@@ -575,8 +576,8 @@ Collab | Effects | Slot | <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="
 <img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="20" alt="Earth"> Danmachi | Earth auto power +30<br>*AWAKENING*:<br>Earth auto power +10; <br>earth special power +20 | 2/1/2 | Lefiya | Bell | Ais
 
 ## Collab Hybrid
-* They occupy spaces of both chest and pants, being effectively two pieces of armours in one
-* 2 inheritance slots that can inherit both chest or pants effects
+* They occupy spaces of both chest and pants, being effectively two pieces of armours in one.
+* 2 inheritance slots that can inherit both chest or pants effects.
 
 Collab | Effects | Slot | <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt="Knight"> | <img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="30" alt="Black Mage"><img src="https://caelum.s-ul.eu/DkAtu3w5.gif" width="30" alt="White Mage"> | <img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="30" alt="Thief"><img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="30" alt="Ranger">
 ---|---|:-:|:-:|:-:|:-:
@@ -585,13 +586,33 @@ Collab | Effects | Slot | <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="
 <img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="20" alt="Water"> Sergeant Keroro | Seal +50<br>*AWAKENING*:<br>Seal +50; <br>water BP cost -1<br>Slot Effects:<br>Equipment stats +50% |  1 | Tamama | Kururu | Giroro
 <img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="20" alt="Water"> Sergeant Keroro | Waste +50<br>*AWAKENING*:<br>Waste +50; <br>water BP cost -1<br>Slot Effects:<br>Equipment stats +50% | 2 | Keroro | Keroro | Keroro
 
+# Rose
+* They were once in the regular pool but discontinued on 1st March 2019.
+
+Part | Job | Effects | Slot | Slot Effects
+---|:-:|---|:-:|---
+<img src="https://caelum.s-ul.eu/2p740des.png" width="20" alt="Fire"> Hat | <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt="Knight"> | Bind +50 | 2 | 30% special aggro +20%
+<img src="https://caelum.s-ul.eu/2p740des.png" width="20" alt="Fire"> Hat | <img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="30" alt="Black Mage"> | Bind +50 | 1 | Auto damage +20%
+<img src="https://caelum.s-ul.eu/2p740des.png" width="20" alt="Fire"> Hat | <img src="https://caelum.s-ul.eu/DkAtu3w5.gif" width="30" alt="White Mage"> | Bind +50 | 1 | 50% auto BP +1
+<img src="https://caelum.s-ul.eu/2p740des.png" width="20" alt="Fire"> Hat | <img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="30" alt="Thief"> | Bind +50 | 1 | Reload -15s
+<img src="https://caelum.s-ul.eu/2p740des.png" width="20" alt="Fire"> Hat | <img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="30" alt="Ranger"> | Bind +50 | 1 | BP cost -2
+<img src="https://caelum.s-ul.eu/2p740des.png" width="20" alt="Fire"> Chest | <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt="Knight"> | Fire special power +40<br>*AWAKENING*:<br>Fire damage +15% | 1 | 20% gather aggro
+<img src="https://caelum.s-ul.eu/2p740des.png" width="20" alt="Fire"> Chest | <img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="30" alt="Black Mage"> | Fire special power +40<br>*AWAKENING*:<br>Fire damage +15% | 1 | 20% Critical 1 (30s)
+<img src="https://caelum.s-ul.eu/2p740des.png" width="20" alt="Fire"> Chest | <img src="https://caelum.s-ul.eu/DkAtu3w5.gif" width="30" alt="White Mage"> | Fire special power +40<br>*AWAKENING*:<br>Fire damage +15% | 1 | 15% Quick 1 (45s)
+<img src="https://caelum.s-ul.eu/2p740des.png" width="20" alt="Fire"> Chest | <img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="30" alt="Thief"> | Fire special power +40<br>*AWAKENING*:<br>Fire damage +15% | 2 | 20% Brave 1 (30s)
+<img src="https://caelum.s-ul.eu/2p740des.png" width="20" alt="Fire"> Chest | <img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="30" alt="Ranger"> | Fire special power +40<br>*AWAKENING*:<br>Fire damage +15% | 2 | 20% Weakness 1 (30s)
+<img src="https://caelum.s-ul.eu/2p740des.png" width="20" alt="Fire"> Pants | <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="30" alt="Knight"> | Slow +50 | 1 | Fire auto reload -0.6s
+<img src="https://caelum.s-ul.eu/2p740des.png" width="20" alt="Fire"> Pants | <img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="30" alt="Black Mage"><img src="https://caelum.s-ul.eu/DkAtu3w5.gif" width="30" alt="White Mage"> | Slow +50 | 2 | Fire auto power +10
+<img src="https://caelum.s-ul.eu/2p740des.png" width="20" alt="Fire"> Pants | <img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="30" alt="Thief"><img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="30" alt="Ranger"> | Slow +50 | 1 | Fire auto reload -0.6s
+
 # Vintage
 ![Vintage](https://caelum.s-ul.eu/olist/myh3blyc.png)
 
-*These are special armours that come with two [inheritance](https://github.com/caelumff/bdfeguides/wiki/5.-Inheritance-Guide#armour-inheritance) slots*
+* These are special armours that come with two [inheritance](https://github.com/caelumff/bdfeguides/wiki/5.-Inheritance-Guide#armour-inheritance) slots.
+* They come in all elements.
 
 Part | Effects | *AWAKENING*
 ---|---|---
-Hat | <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> reload -15s | <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> BP cost -1
-Chest | <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> special power +50 | <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> damage +15%
-Pants | All debuffs +10 | Resistance +10% from weakness elements, <br>e.g. fire armours for wind resistance
+<img src="https://caelum.s-ul.eu/2p740des.png" width="20" alt="Fire"><img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="20" alt="Water"><img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="20" alt="Earth"><img src="https://caelum.s-ul.eu/d7KNBOoa.png" width="20" alt="Wind"> Hat | <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> reload -15s | <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> BP cost -1
+<img src="https://caelum.s-ul.eu/2p740des.png" width="20" alt="Fire"><img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="20" alt="Water"><img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="20" alt="Earth"><img src="https://caelum.s-ul.eu/d7KNBOoa.png" width="20" alt="Wind"> Chest | <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> special power +50 | <img src="https://caelum.s-ul.eu/Imvkuj6T.png" width="20" alt="[elemental]"> damage +15%
+<img src="https://caelum.s-ul.eu/2p740des.png" width="20" alt="Fire"><img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="20" alt="Water"><img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="20" alt="Earth"><img src="https://caelum.s-ul.eu/d7KNBOoa.png" width="20" alt="Wind"> Pants | All debuffs +10 | Resistance +10% from weakness elements, <br>e.g. fire armours for wind resistance
