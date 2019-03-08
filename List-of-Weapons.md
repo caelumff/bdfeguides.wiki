@@ -1,10 +1,10 @@
 ### Table of Contents
 ![Knight](https://caelum.s-ul.eu/4mCTfFw6.gif)<br>[Swords](#-swords) | ![Black Mage](https://caelum.s-ul.eu/9Cfbpmce.gif)<br>[Rods](#-rods) | ![White Mage](https://caelum.s-ul.eu/DkAtu3w5.gif)<br>[Books](#-books) | ![Thief](https://caelum.s-ul.eu/K1su7ZFm.gif)<br>[Daggers](#-daggers) | ![Ranger](https://caelum.s-ul.eu/PWHtYVMH.gif)<br>[Bows](#-bows)
 ---|---|---|---|---
-[Fire Swords](#-fire-swords) | [Fire Rods](#-fire-rods) | [Fire Books](#-fire-books) | [Fire Daggers](#-fire-daggers) | [Fire Bows](#-fire-bows)
-[Water Swords](#-water-swords) | [Water Rods](#-water-rods) | [Water Books](#-water-books) | [Water Daggers](#-water-daggers) | [Water Bows](#-water-bows)
-[Earth Swords](#-earth-swords) | [Earth Rods](#-earth-rods) | [Earth Books](#-earth-books) | [Earth Daggers](#-earth-daggers) | [Earth Bows](#-earth-bows)
-[Wind Swords](#-wind-swords) | [Wind Rods](#-wind-rods) | [Wind Books](#-wind-books) | [Wind Daggers](#-wind-daggers) | [Wind Bows](#-wind-bows)
+<img src="https://caelum.s-ul.eu/2p740des.png" width="25" alt="Fire"> [Fire Swords](#-fire-swords) | <img src="https://caelum.s-ul.eu/2p740des.png" width="25" alt="Fire"> [Fire Rods](#-fire-rods) | <img src="https://caelum.s-ul.eu/2p740des.png" width="25" alt="Fire"> [Fire Books](#-fire-books) | <img src="https://caelum.s-ul.eu/2p740des.png" width="25" alt="Fire"> [Fire Daggers](#-fire-daggers) | <img src="https://caelum.s-ul.eu/2p740des.png" width="25" alt="Fire"> [Fire Bows](#-fire-bows)
+<img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="25" alt="Water"> [Water Swords](#-water-swords) | <img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="25" alt="Water"> [Water Rods](#-water-rods) | <img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="25" alt="Water"> [Water Books](#-water-books) | <img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="25" alt="Water"> [Water Daggers](#-water-daggers) | <img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="25" alt="Water"> [Water Bows](#-water-bows)
+<img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="25" alt="Earth"> [Earth Swords](#-earth-swords) | <img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="25" alt="Earth"> [Earth Rods](#-earth-rods) | <img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="25" alt="Earth"> [Earth Books](#-earth-books) | <img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="25" alt="Earth"> [Earth Daggers](#-earth-daggers) | <img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="25" alt="Earth"> [Earth Bows](#-earth-bows)
+<img src="https://caelum.s-ul.eu/d7KNBOoa.png" width="25" alt="Wind"> [Wind Swords](#-wind-swords) | <img src="https://caelum.s-ul.eu/d7KNBOoa.png" width="25" alt="Wind"> [Wind Rods](#-wind-rods) | <img src="https://caelum.s-ul.eu/d7KNBOoa.png" width="25" alt="Wind"> [Wind Books](#-wind-books) | <img src="https://caelum.s-ul.eu/d7KNBOoa.png" width="25" alt="Wind"> [Wind Daggers](#-wind-daggers) | <img src="https://caelum.s-ul.eu/d7KNBOoa.png" width="25" alt="Wind"> [Wind Bows](#-wind-bows)
 * [Collab Weapons Name Conversion](#collab-weapons-name-conversion)
 * [EX Weapons](#ex-weapons)
 	* [Omega](#omega)
@@ -28,364 +28,325 @@ Collab | Weapon Series
 
 # <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="40"> Swords
 ## <img src="https://caelum.s-ul.eu/2p740des.png" width="25"> Fire Swords
-![Fire Swords](https://caelum.s-ul.eu/wlist/sehSxL7u.png)
-
 JP Name | Name | Slot | Effects
 ---|---|:-:|---
-極楽鳥の重翼刃 | Paradise | 1 | [Auto] Buff<br>Regen 2<br>
-聖龍鱗の大牙剣 | Holy Dragon | 0 | Wind Aggro<br>
-ダークエンジェルブレード | Dark Angel | 2 | Party Aggro<br>
-夢鋼の残虐大剣 | Chain | 3 | Cover<br>Phalanx 2<br>
-マッドチェーンソー | Chainsaw | 4 | Wind Taunt<br>
-吉書の大筆剣 | Paint Brush | 5 | [Auto] Buff<br>Endure<br>
-陽月極刀 | Phoenix | 1 | HP Up<br>Dueling 2<br>
-モルセーグ | Demon | 2 | Phalanx 1<br>Party Aggro<br>
-エンシェントソード | Ancient | 0 | [Auto] Buff<br>AoE Taunt<br>
-黄昏の呪轟 | Ritual | 0 | Phalanx 2<br>Aggro<br>
-日本一吉備団子剣 | Dango | 3 | Mono Phalanx 3<br>
-蓮の大斧槍 | Lotus | 4 | Wind AoE Taunt<br>
-花刀・ハナツバキ | Camellia | 5 | [Auto] Buff<br>Mono Regen 3<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%201-1.JPG" width="30" height="30"> [極楽鳥の重翼刃](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-old-fire) | Paradise | 1 | [Auto] Buff<br>Regen 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%201-2.JPG" width="30" height="30"> [聖龍鱗の大牙剣](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-holy-dragon) | Holy Dragon | 0 | Wind Aggro<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%201-3.JPG" width="30" height="30"> [ダークエンジェルブレード](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-dark-angel) | Dark Angel | 2 | Party Aggro<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%201-4.JPG" width="30" height="30"> [夢鋼の残虐大剣](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-chain) | Chain | 3 | Cover<br>Phalanx 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%201-5.JPG" width="30" height="30"> [マッドチェーンソー](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-halloween-2017) | Chainsaw | 4 | Wind Taunt<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%201-6.JPG" width="30" height="30"> [吉書の大筆剣](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-new-year-2018) | Paint Brush | 5 | [Auto] Buff<br>Endure<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%201-7.JPG" width="30" height="30"> [陽月極刀](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-phoenix) | Phoenix | 1 | HP Up<br>Dueling 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%201-8.JPG" width="30" height="30"> [モルセーグ](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-demon) | Demon | 2 | Phalanx 1<br>Party Aggro<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%201-9.JPG" width="30" height="30"> [エンシェントソード](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-kairisei-million-arthur) | Ancient | 0 | [Auto] Buff<br>AoE Taunt<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%201-10.JPG" width="30" height="30"> [黄昏の呪轟](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-grimms-notes-repage) | Ritual | 0 | Phalanx 2<br>Aggro<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%201-11.JPG" width="30" height="30"> [日本一吉備団子剣](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-japan-folklore) | Dango | 3 | Mono Phalanx 3<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%201-12.JPG" width="30" height="30"> [蓮の大斧槍](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-lotus) | Lotus | 4 | Wind AoE Taunt<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%201-13.JPG" width="30" height="30"> [花刀・ハナツバキ](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-retro-modern) | Camellia | 5 | [Auto] Buff<br>Mono Regen 3<br>
 ## <img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="25"> Water Swords
-![Water Swords](https://caelum.s-ul.eu/wlist/Ii5vsdr1.png)
-
 JP Name | Name | Slot | Effects
 ---|---|:-:|---
-イービルレンテの翼幕 | Evilente | 0 | Fire Aggro<br>
-恩寵剣ハートネイズ | Grace | 1 | HP Up<br>
-邪眼ゴルヌアーツ | Evil Eye | 2 | 
-浜辺のパラソル | Parasol | 3 | Party Aggro<br>HP Absorb<br>
-化狸ラクリーヌ | Tanuki | 4 | Fire Taunt<br>Regen 1<br>
-ツリーオブセイント | Xmas Tree | 5 | HP Up<br>Regen 1<br>
-アンカーバスターソード | Compass | 1 | [Auto] Buff<br>Saving 2<br>
-アンケミカルソード | Anchemical | 0 | Regen 2<br>
-星屑の霊太剣 | Stardust | 2 | Phalanx 2<br>Endure<br>
-王の大剣 | Kings | 0 | Cover<br>Party Aggro<br>
-伝説のWメガホン | Megaphone | 3 | Heal<br>Dueling 2<br>Party Regen 1<br>
-スペースミリタリーサーベル | Space Army | 0 | HP Up<br>
-ルインソード | Ruin | 4 | Fire AoE Taunt<br>Debuff extend<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%202-1.JPG" width="30" height="30"> [イービルレンテの翼幕](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-old-water) | Evilente | 0 | Fire Aggro<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%202-2.JPG" width="30" height="30"> [恩寵剣ハートネイズ](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-old-water) | Grace | 1 | HP Up<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%202-3.JPG" width="30" height="30"> [邪眼ゴルヌアーツ](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-evil-eye) | Evil Eye | 2 | 
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%202-4.JPG" width="30" height="30"> [浜辺のパラソル](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-summer-2017) | Parasol | 3 | Party Aggro<br>HP Absorb<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%202-5.JPG" width="30" height="30"> [化狸ラクリーヌ](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-animal) | Tanuki | 4 | Fire Taunt<br>Regen 1<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%202-6.JPG" width="30" height="30"> [ツリーオブセイント](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-christmas-2017) | Xmas Tree | 5 | HP Up<br>Regen 1<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%202-7.JPG" width="30" height="30"> [アンカーバスターソード](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-compass) | Compass | 1 | [Auto] Buff<br>Saving 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%202-8.JPG" width="30" height="30"> [アンケミカルソード](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-fullmetal-alchemist) | Anchemical | 0 | Regen 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%202-9.JPG" width="30" height="30"> [星屑の霊太剣](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-tanabata) | Stardust | 2 | Phalanx 2<br>Endure<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%202-10.JPG" width="30" height="30"> [王の大剣](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-kairisei-million-arthur) | Kings | 0 | Cover<br>Party Aggro<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%202-11.JPG" width="30" height="30"> [伝説のWメガホン](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-sports-2018) | Megaphone | 3 | Heal<br>Dueling 2<br>Party Regen 1<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%202-12.JPG" width="30" height="30"> [スペースミリタリーサーベル](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-sergeant-keroro) | Space Army | 0 | HP Up<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%202-13.JPG" width="30" height="30"> [ルインソード](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-bravely-default-praying-brage) | Ruin | 4 | Fire AoE Taunt<br>Debuff extend<br>
 ## <img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="25"> Earth Swords
-![Earth Swords](https://caelum.s-ul.eu/wlist/QeBXqymj.png)
-
 JP Name | Name | Slot | Effects
 ---|---|:-:|---
-コスモカイザー | Cosmokaiser | 0 | Water Aggro<br>
-機械兵ギギガグゴ | Steampunk | 1 | 
-スピリチュアルブレード | Spiritual | 2 | Party HP Up<br>
-思念結晶の大剣 | Euclid | 3 | [Auto] Buff<br>Aggro<br>
-裁断の大破刃 | Bull | 4 | Water Taunt<br>
-滅竜の大剣 | Dragon Slayer | 5 | [Auto] Buff<br>Dueling 2<br>
-キングダムソード | Royal | 1 | Heal<br>Regen 2<br>
-斬機刀：零型 | Zeroth Type | 0 | [Auto] Heal<br>Phalanx 2<br>Aggro<br>
-桜花の鬼大剣 | Sakura | 2 | [Auto] Buff<br>AoE Taunt<br>
-ロードオブセイバー | Road of | 0 | HP Up<br>
-ギロチンブレード | Guillotine | 3 | Phalanx 1<br>Endure<br>
-祝福の聖剣 | Blessing | 4 | Water AoE Taunt<br>
-ヘブンリーソード | Heavenly | 5 | [Auto] Buff<br>Mono Regen 3<br>Dueling 1<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%203-1.JPG" width="30" height="30"> [コスモカイザー](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-old-earth) | Cosmokaiser | 0 | Water Aggro<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%203-2.JPG" width="30" height="30"> [機械兵ギギガグゴ](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-steampunk) | Steampunk | 1 | 
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%203-3.JPG" width="30" height="30"> [スピリチュアルブレード](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-spiritual) | Spiritual | 2 | Party HP Up<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%203-4.JPG" width="30" height="30"> [思念結晶の大剣](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-euclid) | Euclid | 3 | [Auto] Buff<br>Aggro<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%203-5.JPG" width="30" height="30"> [裁断の大破刃](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-bull) | Bull | 4 | Water Taunt<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%203-6.JPG" width="30" height="30"> [滅竜の大剣](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-dragon-slayer) | Dragon Slayer | 5 | [Auto] Buff<br>Dueling 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%203-7.JPG" width="30" height="30"> [キングダムソード](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-royal) | Royal | 1 | Heal<br>Regen 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%203-8.JPG" width="30" height="30"> [斬機刀：零型](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-nier-automata) | Zeroth Type | 0 | [Auto] Heal<br>Phalanx 2<br>Aggro<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%203-9.JPG" width="30" height="30"> [桜花の鬼大剣](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-sakura) | Sakura | 2 | [Auto] Buff<br>AoE Taunt<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%203-10.JPG" width="30" height="30"> [ロードオブセイバー](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-octopath-traveler) | Road of | 0 | HP Up<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%203-11.JPG" width="30" height="30"> [ギロチンブレード](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-halloween-2018) | Guillotine | 3 | Phalanx 1<br>Endure<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%203-12.JPG" width="30" height="30"> [祝福の聖剣](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-christmas-2018) | Blessing | 4 | Water AoE Taunt<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%203-13.JPG" width="30" height="30"> [ヘブンリーソード](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-danmachi) | Heavenly | 5 | [Auto] Buff<br>Mono Regen 3<br>Dueling 1<br>
 ## <img src="https://caelum.s-ul.eu/d7KNBOoa.png" width="25"> Wind Swords
-![Wind Swords](https://caelum.s-ul.eu/wlist/tyZOWjFk.png)
-
 JP Name | Name | Slot | Effects
 ---|---|:-:|---
-天聖剣バルビューダ | Barbut | 1 | HP Absorb<br>
-断罪エクスキューション | Comdemn | 0 | Earth Aggro<br>
-グレーヌ・レイクォーツ | Quartz | 2 | Cover<br>Endure<br>
-魔廟に眠る王骨 | Bone | 3 | Heal<br>Phalanx 2<br>
-シンヤノキリサキ | Twilight | 4 | Earth AoE Taunt<br>
-剣盤キーソード | Keysword | 5 | [Auto] Buff<br>Heal<br>HP Up<br>
-蜜剣イシュタル | Ishtar | 1 | Dueling 2<br>
-グリッジーセイバー | Glitzy | 2 | Extend<br>Cleanse<br>
-幻亡の壊剣 | Illusion | 0 | [Auto] Buff<br>HP Up<br>Regen 1<br>
-零刀マグロ | Tuna | 3 | [Auto] Heal<br>Mono Phalanx 3<br>
-レジェンドソード | Legend | 0 | Party Heal<br>
-斬りチョコ | Choco | 4 | Command 2<br>Aggro<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%204-1.JPG" width="30" height="30"> [天聖剣バルビューダ](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-old-wind) | Barbut | 1 | HP Absorb<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%204-2.JPG" width="30" height="30"> [断罪エクスキューション](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-condemnation) | Comdemn | 0 | Earth Aggro<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%204-3.JPG" width="30" height="30"> [グレーヌ・レイクォーツ](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-quartz) | Quartz | 2 | Cover<br>Endure<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%204-4.JPG" width="30" height="30"> [魔廟に眠る王骨](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-bone) | Bone | 3 | Heal<br>Phalanx 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%204-5.JPG" width="30" height="30"> [シンヤノキリサキ](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-twilight) | Twilight | 4 | Earth AoE Taunt<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%204-6.JPG" width="30" height="30"> [剣盤キーソード](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-music) | Keysword | 5 | [Auto] Buff<br>Heal<br>HP Up<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%204-7.JPG" width="30" height="30"> [蜜剣イシュタル](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-valentines-2018) | Ishtar | 1 | Dueling 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%204-8.JPG" width="30" height="30"> [グリッジーセイバー](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-glitzy) | Glitzy | 2 | Extend<br>Cleanse<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%204-9.JPG" width="30" height="30"> [幻亡の壊剣](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-bleach) | Illusion | 0 | [Auto] Buff<br>HP Up<br>Regen 1<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%204-10.JPG" width="30" height="30"> [零刀マグロ](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-summer-2018) | Tuna | 3 | [Auto] Heal<br>Mono Phalanx 3<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%204-11.JPG" width="30" height="30"> [レジェンドソード](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-grimms-notes-repage) | Legend | 0 | Party Heal<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%204-12.JPG" width="30" height="30"> [斬りチョコ](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-valentines-2019) | Choco | 4 | Command 2<br>Aggro<br>
 # <img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="40"> Rods
 ## <img src="https://caelum.s-ul.eu/2p740des.png" width="25"> Fire Rods
-![Fire Rods](https://caelum.s-ul.eu/wlist/ir9YRKqJ.png)
-
 JP Name | Name | Slot | Effects
 ---|---|:-:|---
-暗黒龍の魔具 | Dark Dragon | 1 | AoE<br>BP<br>
-聖龍鱗の角杖 | Holy Dragon | 0 | Wind BP<br>
-ダークエンジェルロッド | Dark Angel | 2 | AoE<br>Nuke<br>
-闇灯籠 | Chain | 3 | Limit Break 2<br>
-ミッドナイトロッド | Midnight | 4 | [Auto] AoE<br>2 Hit<br>Critical 2<br>
-神宿のこずえ | Branch Tip | 5 | [Auto] AoE<br>Dualcast<br>
-陽月錫杖 | Phoenix | 1 | [Auto] Buff<br>Row<br>Wind Resist<br>Fire Boost<br>
-ケレローウァー | Demon | 2 | Aspir 2<br>Fast Cast 2<br>
-エンシェントスタッフ | Ancient | 0 | 2 Hit<br>Nuke<br>
-蛇纏いし心臓 | Ritual | 0 | [Auto] AoE<br>Split<br>Concentrate 2<br>
-竜宮の海亀 | Turtle | 3 | Magic Barrier<br>Limit Break 1<br>
-蓮の祈提灯 | Lotus | 4 | [Auto] AoE<br>3 Hit<br>Nuke<br>Critical 2<br>
-ご注文のくりいむそぉだ | Soda | 5 | Empower 2<br>Limit Break 1<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%201-1.JPG" width="30" height="30"> [暗黒龍の魔具](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-old-fire) | Dark Dragon | 1 | AoE<br>BP<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%201-2.JPG" width="30" height="30"> [聖龍鱗の角杖](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-holy-dragon) | Holy Dragon | 0 | Wind BP<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%201-3.JPG" width="30" height="30"> [ダークエンジェルロッド](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-dark-angel) | Dark Angel | 2 | AoE<br>Nuke<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%201-4.JPG" width="30" height="30"> [闇灯籠](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-chain) | Chain | 3 | Limit Break 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%201-5.JPG" width="30" height="30"> [ミッドナイトロッド](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-halloween-2017) | Midnight | 4 | [Auto] AoE<br>2 Hit<br>Critical 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%201-6.JPG" width="30" height="30"> [神宿のこずえ](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-new-year-2018) | Branch Tip | 5 | [Auto] AoE<br>Dualcast<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%201-7.JPG" width="30" height="30"> [陽月錫杖](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-phoenix) | Phoenix | 1 | [Auto] Buff<br>Row<br>Wind Resist<br>Fire Boost<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%201-8.JPG" width="30" height="30"> [ケレローウァー](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-demon) | Demon | 2 | Aspir 2<br>Fast Cast 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%201-9.JPG" width="30" height="30"> [エンシェントスタッフ](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-kairisei-million-arthur) | Ancient | 0 | 2 Hit<br>Nuke<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%201-10.JPG" width="30" height="30"> [蛇纏いし心臓](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-grimms-notes-repage) | Ritual | 0 | [Auto] AoE<br>Split<br>Concentrate 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%201-11.JPG" width="30" height="30"> [竜宮の海亀](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-japan-folklore) | Turtle | 3 | Magic Barrier<br>Limit Break 1<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%201-12.JPG" width="30" height="30"> [蓮の祈提灯](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-lotus) | Lotus | 4 | [Auto] AoE<br>3 Hit<br>Nuke<br>Critical 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%201-13.JPG" width="30" height="30"> [ご注文のくりいむそぉだ](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-retro-modern) | Soda | 5 | Empower 2<br>Limit Break 1<br>
 ## <img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="25"> Water Rods
-![Water Rods](https://caelum.s-ul.eu/wlist/LKJVktWC.png)
-
 JP Name | Name | Slot | Effects
 ---|---|:-:|---
-ダークハートロット | Dark Heart | 1 | [Auto] Buff<br>HP Absorb<br>
-囚われ姫君 | Princess | 0 | Fire BP<br>
-邪眼ミューノル | Evil Eye | 2 | Critical 2<br>
-トリプルアイスクリーム | Ice Cream | 3 | Split<br>Concentrate 2<br>
-魔猫トゥルミール | Kitty | 4 | [Auto] AoE<br>Barrier<br>
-セイントリース | Wreath | 5 | [Auto] AoE<br>2 Hit<br>Dualcast<br>
-指南魚の杖 | Compass | 1 | [Auto] Buff<br>Row<br>Fire Resist<br>Water Boost<br>
-アンケミカルスタッフ | Anchemical | 0 | Nuke<br>Fast Cast 2<br>
-星屑の天体杖 | Stardust | 2 | Rapid DPS<br>
-王の錫杖 | Kings | 0 | 2 Hit<br>Nuke<br>
-伝説の1等賞フラッグ | Flag | 3 | Aspir 2<br>Limit Break 2<br>
-スペースミリタリーロッド | Space Army | 0 | HP Absorb<br>
-ルインロッド | Ruin | 4 | [Auto] AoE<br>Limit Break 3<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%202-1.JPG" width="30" height="30"> [ダークハートロット](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-old-water) | Dark Heart | 1 | [Auto] Buff<br>HP Absorb<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%202-2.JPG" width="30" height="30"> [囚われ姫君](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-old-water) | Princess | 0 | Fire BP<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%202-3.JPG" width="30" height="30"> [邪眼ミューノル](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-evil-eye) | Evil Eye | 2 | Critical 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%202-4.JPG" width="30" height="30"> [トリプルアイスクリーム](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-summer-2017) | Ice Cream | 3 | Split<br>Concentrate 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%202-5.JPG" width="30" height="30"> [魔猫トゥルミール](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-animal) | Kitty | 4 | [Auto] AoE<br>Barrier<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%202-6.JPG" width="30" height="30"> [セイントリース](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-christmas-2017) | Wreath | 5 | [Auto] AoE<br>2 Hit<br>Dualcast<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%202-7.JPG" width="30" height="30"> [指南魚の杖](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-compass) | Compass | 1 | [Auto] Buff<br>Row<br>Fire Resist<br>Water Boost<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%202-8.JPG" width="30" height="30"> [アンケミカルスタッフ](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-fullmetal-alchemist) | Anchemical | 0 | Nuke<br>Fast Cast 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%202-9.JPG" width="30" height="30"> [星屑の天体杖](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-tanabata) | Stardust | 2 | Rapid DPS<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%202-10.JPG" width="30" height="30"> [王の錫杖](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-kairisei-million-arthur) | Kings | 0 | 2 Hit<br>Nuke<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%202-11.JPG" width="30" height="30"> [伝説の1等賞フラッグ](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-sports-2018) | Flag | 3 | Aspir 2<br>Limit Break 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%202-12.JPG" width="30" height="30"> [スペースミリタリーロッド](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-sergeant-keroro) | Space Army | 0 | HP Absorb<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%202-13.JPG" width="30" height="30"> [ルインロッド](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-bravely-default-praying-brage) | Ruin | 4 | [Auto] AoE<br>Limit Break 3<br>
 ## <img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="25"> Earth Rods
-![Earth Rods](https://caelum.s-ul.eu/wlist/Wf5V2i62.png)
-
 JP Name | Name | Slot | Effects
 ---|---|:-:|---
-天魔混合 | Heaven Demon | 0 | Water BP<br>
-機械兵ダダビギ | Steampunk | 1 | 
-スピリチュアルワンド | Spiritual | 2 | HP Absorb<br>
-思念結晶の古杖 | Euclid | 3 | [Auto] Buff<br>Split<br>Concentrate 2<br>
-裁断の重杖 | Bull | 4 | [Auto] Buff<br>Rapid DPS<br>
-滅竜の杖 | Dragon Slayer | 5 | Dualcast<br>
-道化師の杖 | Royal | 1 | Magic Barrier<br>Fast Cast 2<br>Critical 1<br>
-駆動杖：零型 | Zeroth Type | 0 | 2 Hit<br>Nuke<br>
-桜花の鬼霊杖 | Sakura | 2 | [Auto] AoE<br>Row<br>Water Resist<br>Earth Boost<br>
-ロードオブロッド | Road of | 0 | Limit Break 2<br>Critical 2<br>
-黒猫の魔法使い | Broomstick | 3 | Brave 2<br>
-ブレッシングホーン | Blessing | 4 | [Auto] Buff<br>Reload minus<br>
-ヘブンリーロッド | Heavenly | 5 | Aspir 2<br>Fast Cast 2<br>Limit Break 1<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%203-1.JPG" width="30" height="30"> [天魔混合](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-old-earth) | Heaven Demon | 0 | Water BP<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%203-2.JPG" width="30" height="30"> [機械兵ダダビギ](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-steampunk) | Steampunk | 1 | 
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%203-3.JPG" width="30" height="30"> [スピリチュアルワンド](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-spiritual) | Spiritual | 2 | HP Absorb<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%203-4.JPG" width="30" height="30"> [思念結晶の古杖](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-euclid) | Euclid | 3 | [Auto] Buff<br>Split<br>Concentrate 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%203-5.JPG" width="30" height="30"> [裁断の重杖](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-bull) | Bull | 4 | [Auto] Buff<br>Rapid DPS<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%203-6.JPG" width="30" height="30"> [滅竜の杖](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-dragon-slayer) | Dragon Slayer | 5 | Dualcast<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%203-7.JPG" width="30" height="30"> [道化師の杖](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-royal) | Royal | 1 | Magic Barrier<br>Fast Cast 2<br>Critical 1<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%203-8.JPG" width="30" height="30"> [駆動杖：零型](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-nier-automata) | Zeroth Type | 0 | 2 Hit<br>Nuke<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%203-9.JPG" width="30" height="30"> [桜花の鬼霊杖](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-sakura) | Sakura | 2 | [Auto] AoE<br>Row<br>Water Resist<br>Earth Boost<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%203-10.JPG" width="30" height="30"> [ロードオブロッド](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-octopath-traveler) | Road of | 0 | Limit Break 2<br>Critical 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%203-11.JPG" width="30" height="30"> [黒猫の魔法使い](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-halloween-2018) | Broomstick | 3 | Brave 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%203-12.JPG" width="30" height="30"> [ブレッシングホーン](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-christmas-2018) | Blessing | 4 | [Auto] Buff<br>Reload minus<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%203-13.JPG" width="30" height="30"> [ヘブンリーロッド](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-danmachi) | Heavenly | 5 | Aspir 2<br>Fast Cast 2<br>Limit Break 1<br>
 ## <img src="https://caelum.s-ul.eu/d7KNBOoa.png" width="25"> Wind Rods
-![Wind Rods](https://caelum.s-ul.eu/wlist/XxEBP1dH.png)
-
 JP Name | Name | Slot | Effects
 ---|---|:-:|---
-アンクシャスワンド | Anxious | 1 | Use all BP<br>
-断罪の獄杖 | Comdemn | 0 | Earth BP<br>
-アマナ・レイクォーツ | Quartz | 2 | Levitate<br>
-魔廟に眠る破骨 | Bone | 3 | Auto<br>Nuke<br>Fast Cast 2<br>
-ウシミツノヒカリ | Twilight | 4 | Limit Break 2<br>
-拡醒ボイスタンド | Mic | 5 | [Auto] AoE<br>Dualcast<br>
-甘杖フリッグ | Frigg | 1 | 2 Hit<br>Critical 2<br>Rapid DPS<br>
-グリッジーワンド | Glitzy | 2 | Row<br>Earth Resist<br>Wind Boost<br>
-幻亡の厳錫 | Illusion | 0 | [Auto] AoE<br>AoE<br>Concentrate 2<br>
-ウナギスティック | Unagi | 3 | AoE<br>Magic Barrier<br>Aspir 2<br>
-レジェンドスタッフ | Legend | 0 | [Auto] Buff<br>Split<br>Fast Cast 2<br>
-マジロリポップ | Lollipop | 4 | Limit Break 3<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%204-1.JPG" width="30" height="30"> [アンクシャスワンド](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-old-wind) | Anxious | 1 | Use all BP<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%204-2.JPG" width="30" height="30"> [断罪の獄杖](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-condemnation) | Comdemn | 0 | Earth BP<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%204-3.JPG" width="30" height="30"> [アマナ・レイクォーツ](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-quartz) | Quartz | 2 | Levitate<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%204-4.JPG" width="30" height="30"> [魔廟に眠る破骨](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-bone) | Bone | 3 | Auto<br>Nuke<br>Fast Cast 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%204-5.JPG" width="30" height="30"> [ウシミツノヒカリ](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-twilight) | Twilight | 4 | Limit Break 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%204-6.JPG" width="30" height="30"> [拡醒ボイスタンド](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-music) | Mic | 5 | [Auto] AoE<br>Dualcast<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%204-7.JPG" width="30" height="30"> [甘杖フリッグ](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-valentines-2018) | Frigg | 1 | 2 Hit<br>Critical 2<br>Rapid DPS<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%204-8.JPG" width="30" height="30"> [グリッジーワンド](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-glitzy) | Glitzy | 2 | Row<br>Earth Resist<br>Wind Boost<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%204-9.JPG" width="30" height="30"> [幻亡の厳錫](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-bleach) | Illusion | 0 | [Auto] AoE<br>AoE<br>Concentrate 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%204-10.JPG" width="30" height="30"> [ウナギスティック](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-summer-2018) | Unagi | 3 | AoE<br>Magic Barrier<br>Aspir 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%204-11.JPG" width="30" height="30"> [レジェンドスタッフ](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-grimms-notes-repage) | Legend | 0 | [Auto] Buff<br>Split<br>Fast Cast 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%204-12.JPG" width="30" height="30"> [マジロリポップ](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-valentines-2019) | Lollipop | 4 | Limit Break 3<br>
 # <img src="https://caelum.s-ul.eu/DkAtu3w5.gif" width="40"> Books
 ## <img src="https://caelum.s-ul.eu/2p740des.png" width="25"> Fire Books
-![Fire Books](https://caelum.s-ul.eu/wlist/8nEcLeIO.png)
-
 JP Name | Name | Slot | Effects
 ---|---|:-:|---
-リフレイムのグリモア | Reflame | 0 | [Auto] Buff<br>Brave 2<br>
-聖龍鱗の神秘グリモア | Holy Dragon | 1 | [Auto] Attack<br>Heal<br>PA/PD/SP Up<br>
-ダークエンジェルグリモア | Dark Angel | 2 | Heal<br>Cleanse<br>
-屈折夢のグリモア | Chain | 3 | Heal<br>Haste 2<br>
-ゴーストハウスブック | Ghost House | 4 | 2 Row Heal<br>Mono Revive<br>
-富士鷹茄子の書 | Daybreak | 5 | [Auto] 2 Row<br>Party<br>BP +<br>
-陽月伝書 | Phoenix | 1 | Default 2<br>Proud 2<br>
-ピピストレッリ | Demon | 2 | [Auto] Attack<br>Heal<br>Brave 2<br>Extend<br>
-エンシェントグリモア | Ancient | 0 | [Auto] 2 Row<br>2 Row<br>HP/BP Up<br>
-ゲーティアの鍵 | Ritual | 0 | Heal<br>Mono Brave 3<br>
-竜宮の玉手箱 | Tamatebako | 3 | [Auto] Buff<br>Haste 2<br>Cleanse<br>
-蓮の烈火重 | Lotus | 4 | 2 Row Heal<br>Mono Revive<br>BP +<br>
-本日の御品書 | Coffee | 5 | Heal<br>PA/PD/MA/MD Up<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%201-1.JPG" width="30" height="30"> [リフレイムのグリモア](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-old-fire) | Reflame | 0 | [Auto] Buff<br>Brave 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%201-2.JPG" width="30" height="30"> [聖龍鱗の神秘グリモア](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-holy-dragon) | Holy Dragon | 1 | [Auto] Attack<br>Heal<br>PA/PD/SP Up<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%201-3.JPG" width="30" height="30"> [ダークエンジェルグリモア](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-dark-angel) | Dark Angel | 2 | Heal<br>Cleanse<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%201-4.JPG" width="30" height="30"> [屈折夢のグリモア](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-chain) | Chain | 3 | Heal<br>Haste 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%201-5.JPG" width="30" height="30"> [ゴーストハウスブック](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-halloween-2017) | Ghost House | 4 | 2 Row Heal<br>Mono Revive<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%201-6.JPG" width="30" height="30"> [富士鷹茄子の書](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-new-year-2018) | Daybreak | 5 | [Auto] 2 Row<br>Party<br>BP +<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%201-7.JPG" width="30" height="30"> [陽月伝書](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-phoenix) | Phoenix | 1 | Default 2<br>Proud 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%201-8.JPG" width="30" height="30"> [ピピストレッリ](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-demon) | Demon | 2 | [Auto] Attack<br>Heal<br>Brave 2<br>Extend<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%201-9.JPG" width="30" height="30"> [エンシェントグリモア](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-kairisei-million-arthur) | Ancient | 0 | [Auto] 2 Row<br>2 Row<br>HP/BP Up<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%201-10.JPG" width="30" height="30"> [ゲーティアの鍵](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-grimms-notes-repage) | Ritual | 0 | Heal<br>Mono Brave 3<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%201-11.JPG" width="30" height="30"> [竜宮の玉手箱](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-japan-folklore) | Tamatebako | 3 | [Auto] Buff<br>Haste 2<br>Cleanse<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%201-12.JPG" width="30" height="30"> [蓮の烈火重](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-lotus) | Lotus | 4 | 2 Row Heal<br>Mono Revive<br>BP +<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%201-13.JPG" width="30" height="30"> [本日の御品書](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-retro-modern) | Coffee | 5 | Heal<br>PA/PD/MA/MD Up<br>
 ## <img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="25"> Water Books
-![Water Books](https://caelum.s-ul.eu/wlist/CPkvslYF.png)
-
 JP Name | Name | Slot | Effects
 ---|---|:-:|---
-超音術のグリモア | Supersonic | 1 | 2 Row Heal<br>
-世界樹のグリモア | World Tree | 0 | Revive<br>
-邪眼シーリス | Evil Eye | 2 | [Auto] Attack<br>Party<br>BP +<br>
-トロピカルドリンク(ペア) | Boat | 3 | Cleanse<br>Haste 2<br>
-化猫キャリノール | Kitty | 4 | [Auto] Buff<br>Heal<br>Mono Brave/Default 2<br>
-聖クッキーブックス | Cookie | 5 | 2 Row Heal<br>PD/MD Up<br>
-アプサラスブック | Compass | 1 | [Auto] 2 Row<br>Heal<br>Haste 1<br>
-アンケミカルルーツ | Anchemical | 0 | Heal<br>PA/PD/MA/MD Up<br>
-星屑の福音書 | Stardust | 2 | [Auto] Buff<br>Heal<br>Proud 2<br>Extend<br>
-王の原典 | Kings | 0 | Party Heal<br>Mono Revive<br>Heal Area<br>
-伝説の真心弁当 | Bento | 3 | [Auto] Buff<br>2 Row Heal<br>Brave 1<br>Default 1<br>BP +<br>
-スペースデッドストック | Space Army | 0 | Mono Default 3<br>
-ルインブック | Ruin | 4 | [Auto] AoE<br>Mono Brave/Default 1<br>BP +<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%202-1.JPG" width="30" height="30"> [超音術のグリモア](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-old-water) | Supersonic | 1 | 2 Row Heal<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%202-2.JPG" width="30" height="30"> [世界樹のグリモア](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-old-water) | World Tree | 0 | Revive<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%202-3.JPG" width="30" height="30"> [邪眼シーリス](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-evil-eye) | Evil Eye | 2 | [Auto] Attack<br>Party<br>BP +<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%202-4.JPG" width="30" height="30"> [トロピカルドリンク(ペア)](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-summer-2017) | Boat | 3 | Cleanse<br>Haste 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%202-5.JPG" width="30" height="30"> [化猫キャリノール](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-animal) | Kitty | 4 | [Auto] Buff<br>Heal<br>Mono Brave/Default 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%202-6.JPG" width="30" height="30"> [聖クッキーブックス](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-christmas-2017) | Cookie | 5 | 2 Row Heal<br>PD/MD Up<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%202-7.JPG" width="30" height="30"> [アプサラスブック](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-compass) | Compass | 1 | [Auto] 2 Row<br>Heal<br>Haste 1<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%202-8.JPG" width="30" height="30"> [アンケミカルルーツ](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-fullmetal-alchemist) | Anchemical | 0 | Heal<br>PA/PD/MA/MD Up<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%202-9.JPG" width="30" height="30"> [星屑の福音書](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-tanabata) | Stardust | 2 | [Auto] Buff<br>Heal<br>Proud 2<br>Extend<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%202-10.JPG" width="30" height="30"> [王の原典](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-kairisei-million-arthur) | Kings | 0 | Party Heal<br>Mono Revive<br>Heal Area<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%202-11.JPG" width="30" height="30"> [伝説の真心弁当](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-sports-2018) | Bento | 3 | [Auto] Buff<br>2 Row Heal<br>Brave 1<br>Default 1<br>BP +<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%202-12.JPG" width="30" height="30"> [スペースデッドストック](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-sergeant-keroro) | Space Army | 0 | Mono Default 3<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%202-13.JPG" width="30" height="30"> [ルインブック](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-bravely-default-praying-brage) | Ruin | 4 | [Auto] AoE<br>Mono Brave/Default 1<br>BP +<br>
 ## <img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="25"> Earth Books
-![Earth Books](https://caelum.s-ul.eu/wlist/6nlY2MaR.png)
-
 JP Name | Name | Slot | Effects
 ---|---|:-:|---
-暗月のグリモア | Dark Moon | 0 | [Auto] Buff<br>Default 2<br>
-機械兵ババビジズ | Steampunk | 1 | [Auto] Attack<br>
-スピリチュアルグリモア | Spiritual | 2 | 
-思念結晶の聖典 | Euclid | 3 | 2 Row Heal<br>Revive<br>
-裁断の呪本 | Bull | 4 | Heal<br>BP +<br>
-滅竜の書 | Dragon Slayer | 5 | [Auto] Buff<br>Heal<br>Mono Brave 3<br>
-王遊の宝書 | Royal | 1 | [Auto] Attack<br>Heal<br>Revive<br>
-黒術書：零型 | Zeroth Type | 0 | [Auto] Buff<br>Party<br>Cleanse<br>Heal Area<br>
-桜花の鬼封書 | Sakura | 2 | [Auto] 2 Row<br>Party Heal<br>PD/MD Up<br>
-ロードオブグリモア | Road of | 0 | 2 Row Heal<br>Haste 2<br>Brave 1<br>
-黒猫の足音 | Cat Foot | 3 | 2 Row<br>Brave 2<br>Proud 2<br>
-祝福の聖歌 | Blessing | 4 | 2 Row Heal<br>BP +<br>
-ヘブンリーレコード | Heavenly | 5 | [Auto] Attack<br>Heal<br>Cleanse<br>Default 2<br>Mind 1<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%203-1.JPG" width="30" height="30"> [暗月のグリモア](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-old-earth) | Dark Moon | 0 | [Auto] Buff<br>Default 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%203-2.JPG" width="30" height="30"> [機械兵ババビジズ](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-steampunk) | Steampunk | 1 | [Auto] Attack<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%203-3.JPG" width="30" height="30"> [スピリチュアルグリモア](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-spiritual) | Spiritual | 2 | 
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%203-4.JPG" width="30" height="30"> [思念結晶の聖典](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-euclid) | Euclid | 3 | 2 Row Heal<br>Revive<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%203-5.JPG" width="30" height="30"> [裁断の呪本](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-bull) | Bull | 4 | Heal<br>BP +<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%203-6.JPG" width="30" height="30"> [滅竜の書](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-dragon-slayer) | Dragon Slayer | 5 | [Auto] Buff<br>Heal<br>Mono Brave 3<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%203-7.JPG" width="30" height="30"> [王遊の宝書](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-royal) | Royal | 1 | [Auto] Attack<br>Heal<br>Revive<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%203-8.JPG" width="30" height="30"> [黒術書：零型](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-nier-automata) | Zeroth Type | 0 | [Auto] Buff<br>Party<br>Cleanse<br>Heal Area<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%203-9.JPG" width="30" height="30"> [桜花の鬼封書](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-sakura) | Sakura | 2 | [Auto] 2 Row<br>Party Heal<br>PD/MD Up<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%203-10.JPG" width="30" height="30"> [ロードオブグリモア](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-octopath-traveler) | Road of | 0 | 2 Row Heal<br>Haste 2<br>Brave 1<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%203-11.JPG" width="30" height="30"> [黒猫の足音](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-halloween-2018) | Cat Foot | 3 | 2 Row<br>Brave 2<br>Proud 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%203-12.JPG" width="30" height="30"> [祝福の聖歌](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-christmas-2018) | Blessing | 4 | 2 Row Heal<br>BP +<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%203-13.JPG" width="30" height="30"> [ヘブンリーレコード](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-danmachi) | Heavenly | 5 | [Auto] Attack<br>Heal<br>Cleanse<br>Default 2<br>Mind 1<br>
 ## <img src="https://caelum.s-ul.eu/d7KNBOoa.png" width="25"> Wind Books
-![Wind Books](https://caelum.s-ul.eu/wlist/WyRpR3P1.png)
-
 JP Name | Name | Slot | Effects
 ---|---|:-:|---
-エリルの秘匿グリモア | Eril | 1 | Heal<br>Revive<br>
-断罪の制裁 | Comdemn | 0 | [Auto] Attack<br>Heal<br>MA/MD/SP Up<br>
-セイン・レイクォーツ | Quartz | 2 | 
-魔廟に眠る聖骨 | Bone | 3 | 
-シンヤノホシフリ | Twilight | 4 | [Auto] Buff<br>2 Row Heal<br>PA/MA Up<br>
-導管オルガニック | Organ | 5 | [Auto] Buff<br>Heal<br>Mono Default 3<br>
-愛典ハトホル | Hathor | 1 | Heal<br>Proud 2<br>Mind 1<br>
-グリッジーグリモア | Glitzy | 2 | [Auto] 2 Row<br>2 Row<br>Cleanse<br>Haste 2<br>
-幻亡の烙書 | Illusion | 0 | [Auto] Buff<br>2 Row Heal<br>Brave 1<br>Default 1<br>
-ヒラカレざる禁書 | Flouder | 3 | [Auto] Attack<br>Mono Brave 3<br>BP +<br>
-レジェンドグリモア | Legend | 0 | [Auto] 2 Row<br>Heal<br>PA/PD/MA/MD Up<br>
-チョコアソート | Choco | 4 | [Auto] Buff<br>2 Row<br>HP/BP Up<br>BP +<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%204-1.JPG" width="30" height="30"> [エリルの秘匿グリモア](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-old-wind) | Eril | 1 | Heal<br>Revive<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%204-2.JPG" width="30" height="30"> [断罪の制裁](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-condemnation) | Comdemn | 0 | [Auto] Attack<br>Heal<br>MA/MD/SP Up<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%204-3.JPG" width="30" height="30"> [セイン・レイクォーツ](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-quartz) | Quartz | 2 | 
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%204-4.JPG" width="30" height="30"> [魔廟に眠る聖骨](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-bone) | Bone | 3 | 
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%204-5.JPG" width="30" height="30"> [シンヤノホシフリ](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-twilight) | Twilight | 4 | [Auto] Buff<br>2 Row Heal<br>PA/MA Up<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%204-6.JPG" width="30" height="30"> [導管オルガニック](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-music) | Organ | 5 | [Auto] Buff<br>Heal<br>Mono Default 3<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%204-7.JPG" width="30" height="30"> [愛典ハトホル](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-valentines-2018) | Hathor | 1 | Heal<br>Proud 2<br>Mind 1<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%204-8.JPG" width="30" height="30"> [グリッジーグリモア](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-glitzy) | Glitzy | 2 | [Auto] 2 Row<br>2 Row<br>Cleanse<br>Haste 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%204-9.JPG" width="30" height="30"> [幻亡の烙書](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-bleach) | Illusion | 0 | [Auto] Buff<br>2 Row Heal<br>Brave 1<br>Default 1<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%204-10.JPG" width="30" height="30"> [ヒラカレざる禁書](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-summer-2018) | Flouder | 3 | [Auto] Attack<br>Mono Brave 3<br>BP +<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%204-11.JPG" width="30" height="30"> [レジェンドグリモア](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-grimms-notes-repage) | Legend | 0 | [Auto] 2 Row<br>Heal<br>PA/PD/MA/MD Up<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%204-12.JPG" width="30" height="30"> [チョコアソート](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-valentines-2019) | Choco | 4 | [Auto] Buff<br>2 Row<br>HP/BP Up<br>BP +<br>
 # <img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="40"> Daggers
 ## <img src="https://caelum.s-ul.eu/2p740des.png" width="25"> Fire Daggers
-![Fire Daggers](https://caelum.s-ul.eu/wlist/alggNwnp.png)
-
 JP Name | Name | Slot | Effects
 ---|---|:-:|---
-業炎の鬼双刃 | Purgatory | 1 | 
-聖龍鱗の双爪剣 | Holy Dragon | 0 | [Auto] Fast<br>
-ダークエンジェルエッジ | Dark Angel | 2 | [Auto] Fast<br>3 Hit Nuke<br>
-愚者のナイフ | Fools | 3 | [Auto] 3 Hit<br>Row<br>Shadow 2<br>
-ツインゴースト | Ghost | 4 | Quick 2<br>
-毬杖の双剣 | Gicchou | 5 | Dodge 2<br>
-陽月匕首 | Phoenix | 1 | [Auto] Fast<br>Shadow 2<br>Assault 2<br>
-フリーダーモース | Demon | 2 | [Auto] Buff<br>HP Absorb<br>Party Quick 1<br>
-エンシェントダガー | Ancient | 0 | AoE<br>
-亡者の呼び声 | Ritual | 0 | [Auto] 3 Hit<br>Focus 2<br>
-マサカリの双斧 | Dual-Axes | 3 | [Auto] 3 Hit<br>Quick 2<br>Shadow 1<br>Assault 1<br>
-蓮の扇双剣 | Lotus | 4 | [Auto] Fast 2 Hit<br>[Auto] AWK Boost<br>5 Hit<br>Party Quick 1<br>
-和傘の仕込み刀 | Umbrella | 5 | Assault 3<br>Shadow 1<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%201-1.JPG" width="30" height="30"> [業炎の鬼双刃](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-old-fire) | Purgatory | 1 | 
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%201-2.JPG" width="30" height="30"> [聖龍鱗の双爪剣](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-holy-dragon) | Holy Dragon | 0 | [Auto] Fast<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%201-3.JPG" width="30" height="30"> [ダークエンジェルエッジ](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-dark-angel) | Dark Angel | 2 | [Auto] Fast<br>3 Hit Nuke<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%201-4.JPG" width="30" height="30"> [愚者のナイフ](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-chain) | Fools | 3 | [Auto] 3 Hit<br>Row<br>Shadow 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%201-5.JPG" width="30" height="30"> [ツインゴースト](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-halloween-2017) | Ghost | 4 | Quick 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%201-6.JPG" width="30" height="30"> [毬杖の双剣](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-new-year-2018) | Gicchou | 5 | Dodge 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%201-7.JPG" width="30" height="30"> [陽月匕首](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-phoenix) | Phoenix | 1 | [Auto] Fast<br>Shadow 2<br>Assault 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%201-8.JPG" width="30" height="30"> [フリーダーモース](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-demon) | Demon | 2 | [Auto] Buff<br>HP Absorb<br>Party Quick 1<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%201-9.JPG" width="30" height="30"> [エンシェントダガー](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-kairisei-million-arthur) | Ancient | 0 | AoE<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%201-10.JPG" width="30" height="30"> [亡者の呼び声](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-grimms-notes-repage) | Ritual | 0 | [Auto] 3 Hit<br>Focus 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%201-11.JPG" width="30" height="30"> [マサカリの双斧](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-japan-folklore) | Dual-Axes | 3 | [Auto] 3 Hit<br>Quick 2<br>Shadow 1<br>Assault 1<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%201-12.JPG" width="30" height="30"> [蓮の扇双剣](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-lotus) | Lotus | 4 | [Auto] Fast 2 Hit<br>[Auto] AWK Boost<br>5 Hit<br>Party Quick 1<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%201-13.JPG" width="30" height="30"> [和傘の仕込み刀](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-retro-modern) | Umbrella | 5 | Assault 3<br>Shadow 1<br>
 ## <img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="25"> Water Daggers
-![Water Daggers](https://caelum.s-ul.eu/wlist/ZuZ4JDB0.png)
-
 JP Name | Name | Slot | Effects
 ---|---|:-:|---
-次元裂傷の魔短刀 | Dimension | 1 | AoE<br>
-アンカザスの宝剣 | Ancazas | 0 | [Auto] Fast<br>
-邪眼ケルクスス | Evil Eye | 2 | Charge<br>
-完熟スイカ | Watermelon | 3 | Dodge 2<br>
-魔栗鼠イリエレール | Squirrel | 4 | [Auto] 3 Hit<br>Shadow 2<br>
-ベルズオブセイト | Bell | 5 | [Auto] Fast<br>Assault 1<br>
-アクアフックソード | Compass | 1 | [Auto] 3 Hit<br>Shadow 1<br>Assault 1<br>Quick 1<br>
-アンケミカルクロス | Anchemical | 0 | Shadow 2<br>Quick 2<br>
-星屑の天懐剣 | Stardust | 2 | [Auto] Fast 2 Hit<br>[Auto] Aim 100%<br>Dodge 2<br>Assault 2<br>
-王の双剣 | Kings | 0 | [Auto] Fast 2 Hit<br>[Auto] Aim 100%<br>Shadow 1<br>Assault 1<br>Boost 1<br>
-伝説のポンポン | Pompom | 3 | [Auto] Fast<br>HP Absorb<br>
-スペースミリタリーカッター | Space Army | 0 | AoE<br>Focus 2<br>
-ルインブレイド | Ruin | 4 | [Auto] 3 Hit<br>[Auto] AWK Boost<br>Row<br>Shadow 1<br>Assault 1<br>Quick 1<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%202-1.JPG" width="30" height="30"> [次元裂傷の魔短刀](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-old-water) | Dimension | 1 | AoE<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%202-2.JPG" width="30" height="30"> [アンカザスの宝剣](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-old-water) | Ancazas | 0 | [Auto] Fast<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%202-3.JPG" width="30" height="30"> [邪眼ケルクスス](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-evil-eye) | Evil Eye | 2 | Charge<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%202-4.JPG" width="30" height="30"> [完熟スイカ](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-summer-2017) | Watermelon | 3 | Dodge 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%202-5.JPG" width="30" height="30"> [魔栗鼠イリエレール](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-animal) | Squirrel | 4 | [Auto] 3 Hit<br>Shadow 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%202-6.JPG" width="30" height="30"> [ベルズオブセイト](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-christmas-2017) | Bell | 5 | [Auto] Fast<br>Assault 1<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%202-7.JPG" width="30" height="30"> [アクアフックソード](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-compass) | Compass | 1 | [Auto] 3 Hit<br>Shadow 1<br>Assault 1<br>Quick 1<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%202-8.JPG" width="30" height="30"> [アンケミカルクロス](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-fullmetal-alchemist) | Anchemical | 0 | Shadow 2<br>Quick 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%202-9.JPG" width="30" height="30"> [星屑の天懐剣](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-tanabata) | Stardust | 2 | [Auto] Fast 2 Hit<br>[Auto] Aim 100%<br>Dodge 2<br>Assault 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%202-10.JPG" width="30" height="30"> [王の双剣](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-kairisei-million-arthur) | Kings | 0 | [Auto] Fast 2 Hit<br>[Auto] Aim 100%<br>Shadow 1<br>Assault 1<br>Boost 1<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%202-11.JPG" width="30" height="30"> [伝説のポンポン](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-sports-2018) | Pompom | 3 | [Auto] Fast<br>HP Absorb<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%202-12.JPG" width="30" height="30"> [スペースミリタリーカッター](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-sergeant-keroro) | Space Army | 0 | AoE<br>Focus 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%202-13.JPG" width="30" height="30"> [ルインブレイド](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-bravely-default-praying-brage) | Ruin | 4 | [Auto] 3 Hit<br>[Auto] AWK Boost<br>Row<br>Shadow 1<br>Assault 1<br>Quick 1<br>
 ## <img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="25"> Earth Daggers
-![Earth Daggers](https://caelum.s-ul.eu/wlist/lfBwxMLC.png)
-
 JP Name | Name | Slot | Effects
 ---|---|:-:|---
-蒼天の剣 | Blue Sky | 0 | [Auto] Fast<br>
-機械兵ドドゾゲブ | Steampunk | 1 | [Auto] 3 Hit<br>5 Hit<br>
-スピリチュアルエッジ | Spiritual | 2 | [Auto] Fast 2 Hit<br>[Auto] Aim 100%<br>HP Absorb<br>
-思念結晶の双剣 | Euclid | 3 | Quick 2<br>
-裁断の角刃 | Bull | 4 | [Auto] 3 Hit<br>AoE<br>Party Quick 1<br>
-滅竜の双剣 | Dragon Slayer | 5 | Row<br>Assault 2<br>
-ロイヤルエッジ | Royal | 1 | Nuke<br>
-戦技双刀：零型 | Zeroth Type | 0 | [Auto] Fast<br>Shadow 2<br>
-桜花の鬼双剣 | Sakura | 2 | Dodge 2<br>
-ロードオブエッジ | Road of | 0 | [Auto] Buff<br>Shadow 1<br>Quick 1<br>Assault 1<br>
-デュアルボーンミート | DualBoneMeat | 3 | Focus 2<br>
-祝福の礼剣 | Blessing | 4 | [Auto] 3 Hit<br>AoE<br>Party Quick 1<br>
-ヘブンリーエッジ | Heavenly | 5 | Row Assault 3<br>Shadow 1<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%203-1.JPG" width="30" height="30"> [蒼天の剣](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-old-earth) | Blue Sky | 0 | [Auto] Fast<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%203-2.JPG" width="30" height="30"> [機械兵ドドゾゲブ](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-steampunk) | Steampunk | 1 | [Auto] 3 Hit<br>5 Hit<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%203-3.JPG" width="30" height="30"> [スピリチュアルエッジ](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-spiritual) | Spiritual | 2 | [Auto] Fast 2 Hit<br>[Auto] Aim 100%<br>HP Absorb<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%203-4.JPG" width="30" height="30"> [思念結晶の双剣](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-euclid) | Euclid | 3 | Quick 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%203-5.JPG" width="30" height="30"> [裁断の角刃](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-bull) | Bull | 4 | [Auto] 3 Hit<br>AoE<br>Party Quick 1<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%203-6.JPG" width="30" height="30"> [滅竜の双剣](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-dragon-slayer) | Dragon Slayer | 5 | Row<br>Assault 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%203-7.JPG" width="30" height="30"> [ロイヤルエッジ](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-royal) | Royal | 1 | Nuke<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%203-8.JPG" width="30" height="30"> [戦技双刀：零型](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-nier-automata) | Zeroth Type | 0 | [Auto] Fast<br>Shadow 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%203-9.JPG" width="30" height="30"> [桜花の鬼双剣](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-sakura) | Sakura | 2 | Dodge 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%203-10.JPG" width="30" height="30"> [ロードオブエッジ](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-octopath-traveler) | Road of | 0 | [Auto] Buff<br>Shadow 1<br>Quick 1<br>Assault 1<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%203-11.JPG" width="30" height="30"> [デュアルボーンミート](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-halloween-2018) | DualBoneMeat | 3 | Focus 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%203-12.JPG" width="30" height="30"> [祝福の礼剣](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-christmas-2018) | Blessing | 4 | [Auto] 3 Hit<br>AoE<br>Party Quick 1<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%203-13.JPG" width="30" height="30"> [ヘブンリーエッジ](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-danmachi) | Heavenly | 5 | Row Assault 3<br>Shadow 1<br>
 ## <img src="https://caelum.s-ul.eu/d7KNBOoa.png" width="25"> Wind Daggers
-![Wind Daggers](https://caelum.s-ul.eu/wlist/DzZLTT7E.png)
-
 JP Name | Name | Slot | Effects
 ---|---|:-:|---
-月光蝶プラネテリア | Moonlight | 1 | [Auto] Heal<br>5 Hit<br>
-断罪の棘突刃 | Comdemn | 0 | [Auto] Fast<br>
-アリヒット・レイクォーツ | Quartz | 2 | Dodge 2<br>
-魔廟に眠る狂骨 | Bone | 3 | 
-ヨイノクチ | Twilight | 4 | [Auto] Fast 2 Hit<br>[Auto] 100% Aim<br>AoE<br>
-弦剣オリン・ツヴァイ | Violin | 5 | Shadow 2<br>Quick 2<br>
-惑剣アフロディーテ | Aphrodite | 1 | [Auto] 3 Hit<br>Party Assault 1<br>
-グリッジークロス | Glitzy | 2 | [Auto] Fast 2 Hit<br>[Auto] 100% Aim<br>Assault 2<br>HP Absorb<br>
-幻亡の裂刃 | Illusion | 0 | [Auto] 3 Hit<br>Nuke<br>Shadow 1<br>
-サバイタルナイフ | Mackerel | 3 | AoE<br>Nuke<br>
-レジェンドナイフ | Legend | 0 | Focus 2<br>
-アラザンチョコフォンデュ | Fondue | 4 | [Auto] Fast 2 Hit<br>[Auto] 100% Aim<br>Dagger Stance<br>Row Quick 1<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%204-1.JPG" width="30" height="30"> [月光蝶プラネテリア](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-old-wind) | Moonlight | 1 | [Auto] Heal<br>5 Hit<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%204-2.JPG" width="30" height="30"> [断罪の棘突刃](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-condemnation) | Comdemn | 0 | [Auto] Fast<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%204-3.JPG" width="30" height="30"> [アリヒット・レイクォーツ](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-quartz) | Quartz | 2 | Dodge 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%204-4.JPG" width="30" height="30"> [魔廟に眠る狂骨](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-bone) | Bone | 3 | 
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%204-5.JPG" width="30" height="30"> [ヨイノクチ](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-twilight) | Twilight | 4 | [Auto] Fast 2 Hit<br>[Auto] 100% Aim<br>AoE<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%204-6.JPG" width="30" height="30"> [弦剣オリン・ツヴァイ](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-music) | Violin | 5 | Shadow 2<br>Quick 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%204-7.JPG" width="30" height="30"> [惑剣アフロディーテ](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-valentines-2018) | Aphrodite | 1 | [Auto] 3 Hit<br>Party Assault 1<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%204-8.JPG" width="30" height="30"> [グリッジークロス](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-glitzy) | Glitzy | 2 | [Auto] Fast 2 Hit<br>[Auto] 100% Aim<br>Assault 2<br>HP Absorb<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%204-9.JPG" width="30" height="30"> [幻亡の裂刃](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-bleach) | Illusion | 0 | [Auto] 3 Hit<br>Nuke<br>Shadow 1<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%204-10.JPG" width="30" height="30"> [サバイタルナイフ](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-summer-2018) | Mackerel | 3 | AoE<br>Nuke<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%204-11.JPG" width="30" height="30"> [レジェンドナイフ](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-grimms-notes-repage) | Legend | 0 | Focus 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%204-12.JPG" width="30" height="30"> [アラザンチョコフォンデュ](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-valentines-2019) | Fondue | 4 | [Auto] Fast 2 Hit<br>[Auto] 100% Aim<br>Dagger Stance<br>Row Quick 1<br>
 # <img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="40"> Bows
 ## <img src="https://caelum.s-ul.eu/2p740des.png" width="25"> Fire Bows
-![Fire Bows](https://caelum.s-ul.eu/wlist/StgpSNUV.png)
-
 JP Name | Name | Slot | Effects
 ---|---|:-:|---
-シュヴァルツヴァルト | Schwarzwald | 1 | 
-聖龍鱗の翼弓 | Holy Dragon | 0 | Wind Poison<br>
-ダークエンジェルボウ | Dark Angel | 2 | Dispel<br>
-夢骨の束縛弓 | Chain | 3 | Weakness 2<br>
-スパイダーアロー | Spider | 4 | Mono Poison Up 3<br>
-結びの艶弓 | Knot | 5 | [Auto] AoE<br>Heal<br>Poison Up 1<br>SP Up<br>
-陽月楊弓 | Phoenix | 1 | Forceless 2<br>Slowcast 1<br>
-ジョーヴ・スーリ | Demon | 2 | [Auto] Heal<br>AoE<br>PA/PD/MA/MD Down<br>
-エンシェントボウ | Ancient | 0 | [Auto] AoE<br>Slow 2<br>Slowcast 2<br>
-業火の術弓 | Ritual | 0 | Hawkeye 2<br>Dodge 2<br>
-金太郎の熊弓 | Bear | 3 | [Auto] AoE<br>AoE, Mono Weakness 3<br>
-蓮の金華弓 | Lotus | 4 | Fire Chaser 2<br>Extend<br>
-弓椿の仕込み鞄 | Briefcase | 5 | Slow 3<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%201-1.JPG" width="30" height="30"> [シュヴァルツヴァルト](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-old-fire) | Schwarzwald | 1 | 
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%201-2.JPG" width="30" height="30"> [聖龍鱗の翼弓](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-holy-dragon) | Holy Dragon | 0 | Wind Poison<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%201-3.JPG" width="30" height="30"> [ダークエンジェルボウ](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-dark-angel) | Dark Angel | 2 | Dispel<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%201-4.JPG" width="30" height="30"> [夢骨の束縛弓](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-chain) | Chain | 3 | Weakness 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%201-5.JPG" width="30" height="30"> [スパイダーアロー](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-halloween-2017) | Spider | 4 | Mono Poison Up 3<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%201-6.JPG" width="30" height="30"> [結びの艶弓](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-new-year-2018) | Knot | 5 | [Auto] AoE<br>Heal<br>Poison Up 1<br>SP Up<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%201-7.JPG" width="30" height="30"> [陽月楊弓](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-phoenix) | Phoenix | 1 | Forceless 2<br>Slowcast 1<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%201-8.JPG" width="30" height="30"> [ジョーヴ・スーリ](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-demon) | Demon | 2 | [Auto] Heal<br>AoE<br>PA/PD/MA/MD Down<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%201-9.JPG" width="30" height="30"> [エンシェントボウ](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-kairisei-million-arthur) | Ancient | 0 | [Auto] AoE<br>Slow 2<br>Slowcast 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%201-10.JPG" width="30" height="30"> [業火の術弓](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-grimms-notes-repage) | Ritual | 0 | Hawkeye 2<br>Dodge 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%201-11.JPG" width="30" height="30"> [金太郎の熊弓](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-japan-folklore) | Bear | 3 | [Auto] AoE<br>AoE, Mono Weakness 3<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%201-12.JPG" width="30" height="30"> [蓮の金華弓](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-lotus) | Lotus | 4 | Fire Chaser 2<br>Extend<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%201-13.JPG" width="30" height="30"> [弓椿の仕込み鞄](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-retro-modern) | Briefcase | 5 | Slow 3<br>
 ## <img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="25"> Water Bows
-![Water Bows](https://caelum.s-ul.eu/wlist/FePgMkpQ.png)
-
 JP Name | Name | Slot | Effects
 ---|---|:-:|---
-海龍の宝珠 | Sea Dragon | 0 | Fire Poison<br>
-聖硝子の魔大弓 | Butterfly | 1 | AoE<br>MA/MD Down<br>
-邪眼トライツァウト | Evil Eye | 2 | Poison Up 2<br>
-びしょ濡れシューター | Watergun | 3 | Dispel<br>
-化栗鼠スキュリレール | Squirrel | 4 | Mono Weakness 3<br>
-クリスタルオブスノウ | Snowman | 5 | Weakness 1<br>Forceless 1<br>
-コンパスシューター | Compass | 1 | Slow 2<br>Slowcast 2<br>Extend<br>
-アンケミカルボウ | Anchemical | 0 | Forceless 2<br>
-星屑の綺羅弩 | Stardust | 2 | [Auto] AoE<br>AoE<br>Extend<br>
-王の大弓 | Kings | 0 | Weakness 2<br>HP Absorb<br>
-伝説のチアバトン | Baton | 3 | Dodge 2<br>
-スペースミリタリーショット | Space Army | 0 | AoE<br>PA/PD/MA/MD Down<br>
-ルインボウ | Ruin | 4 | Water Chaser 2<br>Extend<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%202-1.JPG" width="30" height="30"> [海龍の宝珠](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-old-water) | Sea Dragon | 0 | Fire Poison<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%202-2.JPG" width="30" height="30"> [聖硝子の魔大弓](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-old-water) | Butterfly | 1 | AoE<br>MA/MD Down<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%202-3.JPG" width="30" height="30"> [邪眼トライツァウト](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-evil-eye) | Evil Eye | 2 | Poison Up 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%202-4.JPG" width="30" height="30"> [びしょ濡れシューター](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-summer-2017) | Watergun | 3 | Dispel<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%202-5.JPG" width="30" height="30"> [化栗鼠スキュリレール](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-animal) | Squirrel | 4 | Mono Weakness 3<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%202-6.JPG" width="30" height="30"> [クリスタルオブスノウ](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-christmas-2017) | Snowman | 5 | Weakness 1<br>Forceless 1<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%202-7.JPG" width="30" height="30"> [コンパスシューター](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-compass) | Compass | 1 | Slow 2<br>Slowcast 2<br>Extend<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%202-8.JPG" width="30" height="30"> [アンケミカルボウ](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-fullmetal-alchemist) | Anchemical | 0 | Forceless 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%202-9.JPG" width="30" height="30"> [星屑の綺羅弩](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-tanabata) | Stardust | 2 | [Auto] AoE<br>AoE<br>Extend<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%202-10.JPG" width="30" height="30"> [王の大弓](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-kairisei-million-arthur) | Kings | 0 | Weakness 2<br>HP Absorb<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%202-11.JPG" width="30" height="30"> [伝説のチアバトン](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-sports-2018) | Baton | 3 | Dodge 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%202-12.JPG" width="30" height="30"> [スペースミリタリーショット](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-sergeant-keroro) | Space Army | 0 | AoE<br>PA/PD/MA/MD Down<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%202-13.JPG" width="30" height="30"> [ルインボウ](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-bravely-default-praying-brage) | Ruin | 4 | Water Chaser 2<br>Extend<br>
 ## <img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="25"> Earth Bows
-![Earth Bows](https://caelum.s-ul.eu/wlist/OOp0c1MG.png)
-
 JP Name | Name | Slot | Effects
 ---|---|:-:|---
-ガイナテックボウ | Gainatec | 0 | Water Poison<br>
-機械兵ベボヅザ | Steampunk | 1 | 
-スピリチュアルシューター | Spiritual | 2 | Extend<br>
-思念結晶の集積弓 | Euclid | 3 | [Auto] Buff<br>Forceless 2<br>
-裁断の極彩弓 | Bull | 4 | [Auto] AoE<br>Slowcast 2<br>Extend<br>
-滅竜の弓 | Dragon Slayer | 5 | AoE<br>Mono Slow 3<br>
-ロイヤルジョーカー | Royal | 1 | Dispel<br>
-戦術弓：零型 | Zeroth Type | 0 | Aim/Avo/CR/CP/SP Down<br>
-桜花の鬼戦弓 | Sakura | 2 | [Auto] Heal<br>Weakness 2<br>Forceless 2<br>
-ロードオブボウガン | Road of | 0 | AoE<br>Weakness 1<br>Slowcast 1<br>
-シルバーブレッド | Silver Bullet | 3 | Heal<br>Hawkeye 2<br>
-スターオブキャロル | Blessing | 4 | [Auto] AoE<br>AoE<br>Weakness 2<br>Extend<br>
-ヘブンリーアロー | Heavenly | 5 | Mono Weakness 3<br>Hawkeye 1<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%203-1.JPG" width="30" height="30"> [ガイナテックボウ](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-old-earth) | Gainatec | 0 | Water Poison<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%203-2.JPG" width="30" height="30"> [機械兵ベボヅザ](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-steampunk) | Steampunk | 1 | 
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%203-3.JPG" width="30" height="30"> [スピリチュアルシューター](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-spiritual) | Spiritual | 2 | Extend<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%203-4.JPG" width="30" height="30"> [思念結晶の集積弓](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-euclid) | Euclid | 3 | [Auto] Buff<br>Forceless 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%203-5.JPG" width="30" height="30"> [裁断の極彩弓](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-bull) | Bull | 4 | [Auto] AoE<br>Slowcast 2<br>Extend<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%203-6.JPG" width="30" height="30"> [滅竜の弓](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-dragon-slayer) | Dragon Slayer | 5 | AoE<br>Mono Slow 3<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%203-7.JPG" width="30" height="30"> [ロイヤルジョーカー](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-royal) | Royal | 1 | Dispel<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%203-8.JPG" width="30" height="30"> [戦術弓：零型](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-nier-automata) | Zeroth Type | 0 | Aim/Avo/CR/CP/SP Down<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%203-9.JPG" width="30" height="30"> [桜花の鬼戦弓](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-sakura) | Sakura | 2 | [Auto] Heal<br>Weakness 2<br>Forceless 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%203-10.JPG" width="30" height="30"> [ロードオブボウガン](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-octopath-traveler) | Road of | 0 | AoE<br>Weakness 1<br>Slowcast 1<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%203-11.JPG" width="30" height="30"> [シルバーブレッド](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-halloween-2018) | Silver Bullet | 3 | Heal<br>Hawkeye 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%203-12.JPG" width="30" height="30"> [スターオブキャロル](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-christmas-2018) | Blessing | 4 | [Auto] AoE<br>AoE<br>Weakness 2<br>Extend<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%203-13.JPG" width="30" height="30"> [ヘブンリーアロー](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-danmachi) | Heavenly | 5 | Mono Weakness 3<br>Hawkeye 1<br>
 ## <img src="https://caelum.s-ul.eu/d7KNBOoa.png" width="25"> Wind Bows
-![Wind Bows](https://caelum.s-ul.eu/wlist/z9opTunX.png)
-
 JP Name | Name | Slot | Effects
 ---|---|:-:|---
-ライジングシューター | Rising | 1 | AoE<br>PA/PD Down<br>
-断罪のブラッディレイ | Comdemn | 0 | Earth Poison<br>
-オリム・レイクォーツ | Quartz | 2 | Slowcast 2<br>
-魔廟に眠る翼骨 | Bone | 3 | Poison to Heal<br>
-ヨイヤミノイチゲキ | Twilight | 4 | PA/PD/MA/MD Down<br>
-竪弓エオリアン | Harp | 5 | [Auto] AoE<br>Mono Weakness/Forceless 1<br>Extend<br>
-愛弓クピド | Cupid | 1 | Slow 2<br>
-グリッジーアロー | Glitzy | 2 | [Auto] AoE<br>AoE<br>Dispel<br>Poison Up 2<br>
-幻亡の狂弩 | Illusion | 0 | Weakness 1<br>Forceless 1<br>
-タッチウォーガン | Hairtail | 3 | AoE<br>Mono Weakness/Forceless 2<br>
-レジェンドボウ | Legend | 0 | [Auto] AoE<br>AoE<br>PA/PD/MA/MD Down<br>Hawkeye 2<br>
-アロアロキャンディ | Candy | 4 | Wind Chaser 2<br>Extend<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%204-1.JPG" width="30" height="30"> [ライジングシューター](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-old-wind) | Rising | 1 | AoE<br>PA/PD Down<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%204-2.JPG" width="30" height="30"> [断罪のブラッディレイ](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-condemnation) | Comdemn | 0 | Earth Poison<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%204-3.JPG" width="30" height="30"> [オリム・レイクォーツ](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-quartz) | Quartz | 2 | Slowcast 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%204-4.JPG" width="30" height="30"> [魔廟に眠る翼骨](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-bone) | Bone | 3 | Poison to Heal<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%204-5.JPG" width="30" height="30"> [ヨイヤミノイチゲキ](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-twilight) | Twilight | 4 | PA/PD/MA/MD Down<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%204-6.JPG" width="30" height="30"> [竪弓エオリアン](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-music) | Harp | 5 | [Auto] AoE<br>Mono Weakness/Forceless 1<br>Extend<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%204-7.JPG" width="30" height="30"> [愛弓クピド](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-valentines-2018) | Cupid | 1 | Slow 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%204-8.JPG" width="30" height="30"> [グリッジーアロー](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-glitzy) | Glitzy | 2 | [Auto] AoE<br>AoE<br>Dispel<br>Poison Up 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%204-9.JPG" width="30" height="30"> [幻亡の狂弩](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-bleach) | Illusion | 0 | Weakness 1<br>Forceless 1<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%204-10.JPG" width="30" height="30"> [タッチウォーガン](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-summer-2018) | Hairtail | 3 | AoE<br>Mono Weakness/Forceless 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%204-11.JPG" width="30" height="30"> [レジェンドボウ](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-grimms-notes-repage) | Legend | 0 | [Auto] AoE<br>AoE<br>PA/PD/MA/MD Down<br>Hawkeye 2<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%204-12.JPG" width="30" height="30"> [アロアロキャンディ](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-valentines-2019) | Candy | 4 | Wind Chaser 2<br>Extend<br>
+
 
 # EX Weapons
 1. Special weapons that only come in Elemental Gacha.
