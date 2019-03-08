@@ -27,7 +27,7 @@
 :-:|---|:-:|---|---
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%202-1.JPG" width="50" height="50"> | イービルレンテの翼幕 | 無 | - | 対火敵視<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%202-2.JPG" width="50" height="50"> | 恩寵剣ハートネイズ | I | - | HPアップ<br>
-<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%202-3.JPG" width="50" height="50"> | 邪眼ゴルヌアーツ | II | - | 
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%202-3.JPG" width="50" height="50"> | 邪眼ゴルヌアーツ | II | - | -
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%202-4.JPG" width="50" height="50"> | 浜辺のパラソル | III | - | 自分以外敵視<br>HP吸収<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%202-5.JPG" width="50" height="50"> | 化狸ラクリーヌ | IV | - | 対火挑発<br>リジェネ I<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%202-6.JPG" width="50" height="50"> | ツリーオブセイント | V | - | HPアップ<br>リジェネ I<br>
@@ -42,7 +42,7 @@
 装備 | 名 | 適正枠 | 通常効果 | 必殺効果
 :-:|---|:-:|---|---
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%203-1.JPG" width="50" height="50"> | コスモカイザー | 無 | - | 対水敵視<br>
-<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%203-2.JPG" width="50" height="50"> | 機械兵ギギガグゴ | I | - | 
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%203-2.JPG" width="50" height="50"> | 機械兵ギギガグゴ | I | - | -
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%203-3.JPG" width="50" height="50"> | スピリチュアルブレード | II | - | 自分以外HPアップ<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%203-4.JPG" width="50" height="50"> | 思念結晶の大剣 | III | バフ<br> | 敵視<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%203-5.JPG" width="50" height="50"> | 裁断の大破刃 | IV | - | 対水挑発<br>
@@ -106,7 +106,7 @@
 装備 | 名 | 適正枠 | 通常効果 | 必殺効果
 :-:|---|:-:|---|---
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%203-1.JPG" width="50" height="50"> | 天魔混合 | 無 | - | 対水BP吸収<br>
-<img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%203-2.JPG" width="50" height="50"> | 機械兵ダダビギ | I | - | 
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%203-2.JPG" width="50" height="50"> | 機械兵ダダビギ | I | - | -
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%203-3.JPG" width="50" height="50"> | スピリチュアルワンド | II | - | HP吸収<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%203-4.JPG" width="50" height="50"> | 思念結晶の古杖 | III | バフ<br> | スプリット<br>集中 II<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%203-5.JPG" width="50" height="50"> | 裁断の重杖 | IV | バフ<br> | 1秒キャスト<br>
@@ -155,7 +155,7 @@
 :-:|---|:-:|---|---
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%202-1.JPG" width="50" height="50"> | 超音術のグリモア | I | - | 二列回復<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%202-2.JPG" width="50" height="50"> | 世界樹のグリモア | 無 | - | 蘇生<br>
-<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%202-3.JPG" width="50" height="50"> | 邪眼シーリス | II | 攻撃<br> | 自分以外BP回復<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%202-3.JPG" width="50" height="50"> | 邪眼シーリス | II | 攻撃<br> | 攻撃<br>自分以外BP回復<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%202-4.JPG" width="50" height="50"> | トロピカルドリンク(ペア) | III | - | デバフ全解除<br>ヘイスト II<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%202-5.JPG" width="50" height="50"> | 化猫キャリノール | IV | バフ<br> | 回復<br>染めブレイブデフォルト II<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%202-6.JPG" width="50" height="50"> | 聖クッキーブックス | V | - | 二列回復<br>物防魔防アップ<br>
@@ -170,8 +170,8 @@
 装備 | 名 | 適正枠 | 通常効果 | 必殺効果
 :-:|---|:-:|---|---
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%203-1.JPG" width="50" height="50"> | 暗月のグリモア | 無 | バフ<br> | デフォルト II<br>
-<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%203-2.JPG" width="50" height="50"> | 機械兵ババビジズ | I | 攻撃<br> | 
-<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%203-3.JPG" width="50" height="50"> | スピリチュアルグリモア | II | - | 
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%203-2.JPG" width="50" height="50"> | 機械兵ババビジズ | I | 攻撃<br> | 攻撃<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%203-3.JPG" width="50" height="50"> | スピリチュアルグリモア | II | - | -
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%203-4.JPG" width="50" height="50"> | 思念結晶の聖典 | III | - | 二列回復<br>蘇生<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%203-5.JPG" width="50" height="50"> | 裁断の呪本 | IV | - | 回復<br>BP回復<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%203-6.JPG" width="50" height="50"> | 滅竜の書 | V | バフ<br> | 回復<br>染めブレイブ III<br>
@@ -187,8 +187,8 @@
 :-:|---|:-:|---|---
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%204-1.JPG" width="50" height="50"> | エリルの秘匿グリモア | I | - | 回復<br>蘇生<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%204-2.JPG" width="50" height="50"> | 断罪の制裁 | 無 | 攻撃<br> | 回復<br>魔攻魔防精神アップ<br>
-<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%204-3.JPG" width="50" height="50"> | セイン・レイクォーツ | II | - | 
-<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%204-4.JPG" width="50" height="50"> | 魔廟に眠る聖骨 | III | - | 
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%204-3.JPG" width="50" height="50"> | セイン・レイクォーツ | II | - | -
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%204-4.JPG" width="50" height="50"> | 魔廟に眠る聖骨 | III | - | 全体攻撃<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%204-5.JPG" width="50" height="50"> | シンヤノホシフリ | IV | バフ<br> | 二列回復<br>物攻魔攻アップ<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%204-6.JPG" width="50" height="50"> | 導管オルガニック | V | バフ<br> | 回復<br>染めデフォルト III<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%204-7.JPG" width="50" height="50"> | 愛典ハトホル | I | - | 回復<br>プラウド II<br>マインド I<br>
@@ -201,8 +201,8 @@
 ## <img src="https://caelum.s-ul.eu/2p740des.png" width="25"> 火双剣
 装備 | 名 | 適正枠 | 通常効果 | 必殺効果
 :-:|---|:-:|---|---
-<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%201-1.JPG" width="50" height="50"> | 業炎の鬼双刃 | I | - | 
-<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%201-2.JPG" width="50" height="50"> | 聖龍鱗の双爪剣 | 無 | 速い<br> | 
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%201-1.JPG" width="50" height="50"> | 業炎の鬼双刃 | I | - | -
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%201-2.JPG" width="50" height="50"> | 聖龍鱗の双爪剣 | 無 | 速い<br> | -
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%201-3.JPG" width="50" height="50"> | ダークエンジェルエッジ | II | 速い<br> | 防御無視<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%201-4.JPG" width="50" height="50"> | 愚者のナイフ | III | 三段<br> | 列シャドウ II<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%201-5.JPG" width="50" height="50"> | ツインゴースト | IV | - | クイック II<br>
@@ -218,7 +218,7 @@
 装備 | 名 | 適正枠 | 通常効果 | 必殺効果
 :-:|---|:-:|---|---
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%202-1.JPG" width="50" height="50"> | 次元裂傷の魔短刀 | I | - | 全体<br>
-<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%202-2.JPG" width="50" height="50"> | アンカザスの宝剣 | 無 | 速い<br> | 
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%202-2.JPG" width="50" height="50"> | アンカザスの宝剣 | 無 | 速い<br> | -
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%202-3.JPG" width="50" height="50"> | 邪眼ケルクスス | II | - | チャージ<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%202-4.JPG" width="50" height="50"> | 完熟スイカ | III | - | みかわし II<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%202-5.JPG" width="50" height="50"> | 魔栗鼠イリエレール | IV | 三段<br> | シャドウ II<br>
@@ -233,7 +233,7 @@
 ## <img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="25"> 土双剣
 装備 | 名 | 適正枠 | 通常効果 | 必殺効果
 :-:|---|:-:|---|---
-<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%203-1.JPG" width="50" height="50"> | 蒼天の剣 | 無 | 速い<br> | 
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%203-1.JPG" width="50" height="50"> | 蒼天の剣 | 無 | 速い<br> | -
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%203-2.JPG" width="50" height="50"> | 機械兵ドドゾゲブ | I | 三段<br> | 五段<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%203-3.JPG" width="50" height="50"> | スピリチュアルエッジ | II | 速い二段<br>必中<br> | HP吸収<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%203-4.JPG" width="50" height="50"> | 思念結晶の双剣 | III | - | クイック II<br>
@@ -250,9 +250,9 @@
 装備 | 名 | 適正枠 | 通常効果 | 必殺効果
 :-:|---|:-:|---|---
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%204-1.JPG" width="50" height="50"> | 月光蝶プラネテリア | I | 回復<br> | 五段<br>
-<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%204-2.JPG" width="50" height="50"> | 断罪の棘突刃 | 無 | 速い<br> | 
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%204-2.JPG" width="50" height="50"> | 断罪の棘突刃 | 無 | 速い<br> | -
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%204-3.JPG" width="50" height="50"> | アリヒット・レイクォーツ | II | - | みかわし II<br>
-<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%204-4.JPG" width="50" height="50"> | 魔廟に眠る狂骨 | III | - | 
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%204-4.JPG" width="50" height="50"> | 魔廟に眠る狂骨 | III | - | -
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%204-5.JPG" width="50" height="50"> | ヨイノクチ | IV | 速い二段<br>100% Aim<br> | 全体<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%204-6.JPG" width="50" height="50"> | 弦剣オリン・ツヴァイ | V | - | シャドウ II<br>クイック II<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%204-7.JPG" width="50" height="50"> | 惑剣アフロディーテ | I | 三段<br> | 味方全体アサルト I<br>
@@ -265,7 +265,7 @@
 ## <img src="https://caelum.s-ul.eu/2p740des.png" width="25"> 火弓
 装備 | 名 | 適正枠 | 通常効果 | 必殺効果
 :-:|---|:-:|---|---
-<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%201-1.JPG" width="50" height="50"> | シュヴァルツヴァルト | I | - | 
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%201-1.JPG" width="50" height="50"> | シュヴァルツヴァルト | I | - | -
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%201-2.JPG" width="50" height="50"> | 聖龍鱗の翼弓 | 無 | - | 対風毒<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%201-3.JPG" width="50" height="50"> | ダークエンジェルボウ | II | - | バフ全解除<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%201-4.JPG" width="50" height="50"> | 夢骨の束縛弓 | III | - | ウィークネス II<br>
@@ -298,7 +298,7 @@
 装備 | 名 | 適正枠 | 通常効果 | 必殺効果
 :-:|---|:-:|---|---
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%203-1.JPG" width="50" height="50"> | ガイナテックボウ | 無 | - | 対水毒<br>
-<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%203-2.JPG" width="50" height="50"> | 機械兵ベボヅザ | I | - | 
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%203-2.JPG" width="50" height="50"> | 機械兵ベボヅザ | I | - | -
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%203-3.JPG" width="50" height="50"> | スピリチュアルシューター | II | - | デバフ延長<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%203-4.JPG" width="50" height="50"> | 思念結晶の集積弓 | III | バフ<br> | フォースレス II<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%203-5.JPG" width="50" height="50"> | 裁断の極彩弓 | IV | 全体<br> | スロウキャスト II<br>デバフ延長<br>
