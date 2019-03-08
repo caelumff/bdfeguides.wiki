@@ -17,7 +17,7 @@
 
 # Fire Weapons
 ## <img src="https://caelum.s-ul.eu/2p740des.png" width="25"> Old Fire
-![Old Fire](https://caelum.s-ul.eu/slist/r52GDb6x.png)
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%201-1.JPG" width="62" height ="62" alt ="Swords"><img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%201-1.JPG" width="62" height ="62" alt ="Rods"><img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%201-1.JPG" width="62" height ="62" alt ="Books"><img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%201-1.JPG" width="62" height ="62" alt ="Daggers"><img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%201-1.JPG" width="62" height ="62" alt ="Bows">
 * **Slot: 1**, except Book (Slot: 0)<br>Weapons from launch
 * <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="25" alt="Knight"> [極楽鳥の重翼刃](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-fire-swords)
 	* Paradise Bird Sword
@@ -30,7 +30,7 @@
 * <img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="25" alt="Ranger"> [シュヴァルツヴァルト](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-fire-bows)
 	* Schwarzwald
 ## <img src="https://caelum.s-ul.eu/2p740des.png" width="25"> Holy Dragon
-![Holy Dragon](https://caelum.s-ul.eu/slist/bgA7S3D1.png)
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%201-2.JPG" width="62" height ="62" alt ="Swords"><img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%201-2.JPG" width="62" height ="62" alt ="Rods"><img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%201-2.JPG" width="62" height ="62" alt ="Books"><img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%201-2.JPG" width="62" height ="62" alt ="Daggers"><img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%201-2.JPG" width="62" height ="62" alt ="Bows">
 * **Slot: 0**, except Book (Slot: 1)<br>Weapons from launch<br>Weapon names: "Holy Dragon Scales" *something*<br>JP Community: せいるー (Simplified form of original せいりゅう)
 * <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="25" alt="Knight"> [聖龍鱗の大牙剣](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-fire-swords)
 * <img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="25" alt="Black Mage"> [聖龍鱗の角杖](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-fire-rods)
@@ -38,7 +38,7 @@
 * <img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="25" alt="Thief"> [聖龍鱗の双爪剣](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-fire-daggers)
 * <img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="25" alt="Ranger"> [聖龍鱗の翼弓](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-fire-bows)
 ## <img src="https://caelum.s-ul.eu/2p740des.png" width="25"> Dark Angel
-![Dark Angel](https://caelum.s-ul.eu/slist/ak3WLkBP.png)
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%201-3.JPG" width="62" height ="62" alt ="Swords"><img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%201-3.JPG" width="62" height ="62" alt ="Rods"><img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%201-3.JPG" width="62" height ="62" alt ="Books"><img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%201-3.JPG" width="62" height ="62" alt ="Daggers"><img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%201-3.JPG" width="62" height ="62" alt ="Bows">
 * **Slot: 2**<br>JP Community: ダクエン (Abbreviation)
 * <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="25" alt="Knight"> [ダークエンジェルブレード](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-fire-swords)
 	* Dark Angel Blade
@@ -51,7 +51,7 @@
 * <img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="25" alt="Ranger"> [ダークエンジェルボウ](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-fire-bows)
 	* Dark Angel Bow
 ## <img src="https://caelum.s-ul.eu/2p740des.png" width="25"> Chain
-![Chain](https://caelum.s-ul.eu/slist/i2gnc3GE.png)
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%201-4.JPG" width="62" height ="62" alt ="Swords"><img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%201-4.JPG" width="62" height ="62" alt ="Rods"><img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%201-4.JPG" width="62" height ="62" alt ="Books"><img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%201-4.JPG" width="62" height ="62" alt ="Daggers"><img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%201-4.JPG" width="62" height ="62" alt ="Bows">
 * **Slot: 3**<br>Named Chain for the iconic animation of chains (except Dagger)
 * <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="25" alt="Knight"> [夢鋼の残虐大剣](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-fire-swords)
 * <img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="25" alt="Black Mage"> [闇灯籠](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-fire-rods)
@@ -61,7 +61,7 @@
 	* Fool's Knife
 * <img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="25" alt="Ranger"> [夢骨の束縛弓](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-fire-bows)
 ## <img src="https://caelum.s-ul.eu/2p740des.png" width="25"> Halloween 2017
-![Halloween 2017](https://caelum.s-ul.eu/slist/LyVGmBaJ.png)
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%201-5.JPG" width="62" height ="62" alt ="Swords"><img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%201-5.JPG" width="62" height ="62" alt ="Rods"><img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%201-5.JPG" width="62" height ="62" alt ="Books"><img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%201-5.JPG" width="62" height ="62" alt ="Daggers"><img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%201-5.JPG" width="62" height ="62" alt ="Bows">
 * **Slot: 4**
 * <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="25" alt="Knight"> [マッドチェーンソー](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-fire-swords)
 	* Mad Chainsaw
@@ -74,7 +74,7 @@
 * <img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="25" alt="Ranger"> [スパイダーアロー](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-fire-bows)
 	* Spider Arrow
 ## <img src="https://caelum.s-ul.eu/2p740des.png" width="25"> New Year 2018
-![New Year 2018](https://caelum.s-ul.eu/slist/yLYkRFsn.png)
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%201-6.JPG" width="62" height ="62" alt ="Swords"><img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%201-6.JPG" width="62" height ="62" alt ="Rods"><img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%201-6.JPG" width="62" height ="62" alt ="Books"><img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%201-6.JPG" width="62" height ="62" alt ="Daggers"><img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%201-6.JPG" width="62" height ="62" alt ="Bows">
 * **Slot: 5**<br>The series mainly consists of activities or auspicious objects in a Japanese New Year.
 * <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="25" alt="Knight"> [吉書の大筆剣](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-fire-swords)
 	* Paintbrush for the First Calligraphy of the Year (Paintbrush Sword)
@@ -87,7 +87,7 @@
 * <img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="25" alt="Ranger"> [結びの艶弓](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-fire-bows)
 	* Knot Bow
 ## <img src="https://caelum.s-ul.eu/2p740des.png" width="25"> Phoenix
-![Phoenix](https://caelum.s-ul.eu/slist/0yIhbRl3.png)
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%201-7.JPG" width="62" height ="62" alt ="Swords"><img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%201-7.JPG" width="62" height ="62" alt ="Rods"><img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%201-7.JPG" width="62" height ="62" alt ="Books"><img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%201-7.JPG" width="62" height ="62" alt ="Daggers"><img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%201-7.JPG" width="62" height ="62" alt ="Bows">
 * **Slot: 1**<br>Weapon Names: "Sun Moon" *something*<br>Named Phoenix because of box name and special skill names starting with 鳳凰来儀
 * <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="25" alt="Knight"> [陽月極刀](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-fire-swords)
 * <img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="25" alt="Black Mage"> [陽月錫杖](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-fire-rods)
@@ -95,7 +95,7 @@
 * <img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="25" alt="Thief"> [陽月匕首](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-fire-daggers)
 * <img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="25" alt="Ranger"> [陽月楊弓](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-fire-bows)
 ## <img src="https://caelum.s-ul.eu/2p740des.png" width="25"> Demon
-![Demon](https://caelum.s-ul.eu/slist/xyTDDHKT.png)
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%201-8.JPG" width="62" height ="62" alt ="Swords"><img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%201-8.JPG" width="62" height ="62" alt ="Rods"><img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%201-8.JPG" width="62" height ="62" alt ="Books"><img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%201-8.JPG" width="62" height ="62" alt ="Daggers"><img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%201-8.JPG" width="62" height ="62" alt ="Bows">
 * **Slot: 2**<br>Weapon Names: *random Katakana of unknown origins*<br>JP Community: ブラッキー (*Blacky*, that all special skill names start with)
 * <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="25" alt="Knight"> [モルセーグ](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-fire-swords)
 * <img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="25" alt="Black Mage"> [ケレローウァー](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-fire-rods)
@@ -103,7 +103,7 @@
 * <img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="25" alt="Thief"> [フリーダーモース](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-fire-daggers)
 * <img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="25" alt="Ranger"> [ジョーヴ・スーリ](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-fire-bows)
 ## <img src="https://caelum.s-ul.eu/2p740des.png" width="25"> Kairisei Million Arthur
-![Kairisei Million Arthur](https://caelum.s-ul.eu/slist/QZKKUqaW.png)
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%201-9.JPG" width="62" height ="62" alt ="Swords"><img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%201-9.JPG" width="62" height ="62" alt ="Rods"><img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%201-9.JPG" width="62" height ="62" alt ="Books"><img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%201-9.JPG" width="62" height ="62" alt ="Daggers"><img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%201-9.JPG" width="62" height ="62" alt ="Bows">
 * **Slot: 0**
 * <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="25" alt="Knight"> [エンシェントソード](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-fire-swords)
 	* Ancient Sword
@@ -116,7 +116,7 @@
 * <img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="25" alt="Ranger"> [エンシェントボウ](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-fire-bows)
 	* Ancient Bow
 ## <img src="https://caelum.s-ul.eu/2p740des.png" width="25"> Grimms Notes Repage
-![Grimms Notes Repage](https://caelum.s-ul.eu/slist/JEHxTw5k.png)
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%201-10.JPG" width="62" height ="62" alt ="Swords"><img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%201-10.JPG" width="62" height ="62" alt ="Rods"><img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%201-10.JPG" width="62" height ="62" alt ="Books"><img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%201-10.JPG" width="62" height ="62" alt ="Daggers"><img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%201-10.JPG" width="62" height ="62" alt ="Bows">
 * **Slot: 0**<br>Weapon names are fairly random, but named "Ritual" anyway since it is as close as we got to give it a theme
 * <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="25" alt="Knight"> [黄昏の呪轟](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-fire-swords)
 	* Cursed Roar of Twilight
@@ -129,7 +129,7 @@
 * <img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="25" alt="Ranger"> [業火の術弓](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-fire-bows)
 	* Purgatory Bow
 ## <img src="https://caelum.s-ul.eu/2p740des.png" width="25"> Japan Folklore
-![Japan Folklore](https://caelum.s-ul.eu/slist/7Y5SG8ey.png)
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%201-11.JPG" width="62" height ="62" alt ="Swords"><img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%201-11.JPG" width="62" height ="62" alt ="Rods"><img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%201-11.JPG" width="62" height ="62" alt ="Books"><img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%201-11.JPG" width="62" height ="62" alt ="Daggers"><img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%201-11.JPG" width="62" height ="62" alt ="Bows">
 * **Slot: 3**<br>They are from three popular Japanese folklores - [Momotarou](https://en.wikipedia.org/wiki/Momotar%C5%8D), [Urasimatarou](https://en.wikipedia.org/wiki/Urashima_Tar%C5%8D) and [Kintarou](https://en.wikipedia.org/wiki/Kintar%C5%8D).
 * <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="25" alt="Knight"> [日本一吉備団子剣](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-fire-swords)
 	* Dango Sword (Momotarou)
@@ -142,7 +142,7 @@
 * <img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="25" alt="Ranger"> [金太郎の熊弓](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-fire-bows)
 	* Kintarou's Bear Bow
 ## <img src="https://caelum.s-ul.eu/2p740des.png" width="25"> Lotus
-![Lotus](https://caelum.s-ul.eu/slist/7Y5SG8ey.png)
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%201-12.JPG" width="62" height ="62" alt ="Swords"><img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%201-12.JPG" width="62" height ="62" alt ="Rods"><img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%201-12.JPG" width="62" height ="62" alt ="Books"><img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%201-12.JPG" width="62" height ="62" alt ="Daggers"><img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%201-12.JPG" width="62" height ="62" alt ="Bows">
 * **Slot: 4**
 * <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="25" alt="Knight"> [蓮の大斧槍](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-fire-swords)
 	* Lotus Halberd
@@ -155,7 +155,7 @@
 * <img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="25" alt="Ranger"> [蓮の金華弓](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-fire-bows)
 	* Lotus Golden Flower Bow
 ## <img src="https://caelum.s-ul.eu/2p740des.png" width="25"> Retro Modern
-![Retro Modern](https://caelum.s-ul.eu/slist/7Y5SG8ey.png)
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%201-13.JPG" width="62" height ="62" alt ="Swords"><img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%201-13.JPG" width="62" height ="62" alt ="Rods"><img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%201-13.JPG" width="62" height ="62" alt ="Books"><img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%201-13.JPG" width="62" height ="62" alt ="Daggers"><img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%201-13.JPG" width="62" height ="62" alt ="Bows">
 * **Slot: 5**
 * <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="25" alt="Knight"> [花刀・ハナツバキ](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-fire-swords)
 	* Flower Sword - Flower Camellia
@@ -170,7 +170,7 @@
 
 # Water Weapons
 ## <img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="25"> Old Water
-![Old Water](https://caelum.s-ul.eu/slist/7Y5SG8ey.png)
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%202-2.JPG" width="62" height ="62" alt ="Swords"><img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%202-1.JPG" width="62" height ="62" alt ="Rods"><img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%202-1.JPG" width="62" height ="62" alt ="Books"><img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%202-1.JPG" width="62" height ="62" alt ="Daggers"><img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%202-2.JPG" width="62" height ="62" alt ="Bows">
 * **Slot: 1**<br>Weapons from launch
 * <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="25" alt="Knight"> [恩寵剣ハートネイズ](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-water-swords)
 	* Grace Sword
@@ -183,7 +183,7 @@
 * <img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="25" alt="Ranger"> [聖硝子の魔大弓](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-water-bows)
 	* Butterfly Bow (lit. Magic Bow of Holy Glass, the bow itself is made of butterfly-shaped stained glass)<br>JP Community: ガラス (Alternate form of 硝子 *Glass*)
 ## <img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="25"> Old Water
-![Old Water](https://caelum.s-ul.eu/slist/E6GUCRhI.png)
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%202-1.JPG" width="62" height ="62" alt ="Swords"><img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%202-2.JPG" width="62" height ="62" alt ="Rods"><img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%202-2.JPG" width="62" height ="62" alt ="Books"><img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%202-2.JPG" width="62" height ="62" alt ="Daggers"><img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%202-1.JPG" width="62" height ="62" alt ="Bows">
 * **Slot: 0**<br>Weapons from launch
 * <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="25" alt="Knight"> [イービルレンテの翼幕](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-water-swords)
 	* Evilente sword
@@ -196,7 +196,7 @@
 * <img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="25" alt="Ranger"> [海龍の宝珠](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-water-bows)
 	* Sea Dragon's Pearl
 ## <img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="25"> Evil Eye
-![Evil Eye](https://caelum.s-ul.eu/slist/oL5W2s1p.png)
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%202-3.JPG" width="62" height ="62" alt ="Swords"><img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%202-3.JPG" width="62" height ="62" alt ="Rods"><img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%202-3.JPG" width="62" height ="62" alt ="Books"><img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%202-3.JPG" width="62" height ="62" alt ="Daggers"><img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%202-3.JPG" width="62" height ="62" alt ="Bows">
 * **Slot: 2**<br>Weapon Names: "Evil Eye" *random katakana of unknown origins*
 * <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="25" alt="Knight"> [邪眼ゴルヌアーツ](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-water-swords)
 * <img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="25" alt="Black Mage"> [邪眼ミューノル](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-water-rods)
@@ -204,7 +204,7 @@
 * <img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="25" alt="Thief"> [邪眼ケルクスス](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-water-daggers)
 * <img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="25" alt="Ranger"> [邪眼トライツァウト](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-water-bows)
 ## <img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="25"> Summer 2017
-![Summer 2017](https://caelum.s-ul.eu/slist/dMK0NSD8.png)
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%202-4.JPG" width="62" height ="62" alt ="Swords"><img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%202-4.JPG" width="62" height ="62" alt ="Rods"><img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%202-4.JPG" width="62" height ="62" alt ="Books"><img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%202-4.JPG" width="62" height ="62" alt ="Daggers"><img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%202-4.JPG" width="62" height ="62" alt ="Bows">
 * **Slot: 3**
 * <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="25" alt="Knight"> [浜辺のパラソル](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-water-swords)
 	* Parasol of the Beach
@@ -217,7 +217,7 @@
 * <img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="25" alt="Ranger"> [びしょ濡れシューター](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-water-bows)
 	* Dripping Wet Shooter<br>Alias: Watergun Bow<br>JP Community: 水鉄砲 *Watergun*
 ## <img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="25"> Animal
-![Animal](https://caelum.s-ul.eu/slist/5kwdZ2GL.png)
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%202-5.JPG" width="62" height ="62" alt ="Swords"><img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%202-5.JPG" width="62" height ="62" alt ="Rods"><img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%202-5.JPG" width="62" height ="62" alt ="Books"><img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%202-5.JPG" width="62" height ="62" alt ="Daggers"><img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%202-5.JPG" width="62" height ="62" alt ="Bows">
 * **Slot: 4**<br>Weapon Names: "Demon Tanuki/Kitty/Squirrel" *random katakana of unknown origins*
 * <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="25" alt="Knight"> [化狸ラクリーヌ](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-water-swords)
 	* Tanuki Sword
@@ -230,7 +230,7 @@
 * <img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="25" alt="Ranger"> [化栗鼠スキュリレール](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-water-bows)
 	* Squirrel Bow<br>JP Community: リス (Alternate form of 栗鼠)
 ## <img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="25"> Christmas 2017
-![Christmas 2017](https://caelum.s-ul.eu/slist/gbGPRi9p.png)
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%202-6.JPG" width="62" height ="62" alt ="Swords"><img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%202-6.JPG" width="62" height ="62" alt ="Rods"><img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%202-6.JPG" width="62" height ="62" alt ="Books"><img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%202-6.JPG" width="62" height ="62" alt ="Daggers"><img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%202-6.JPG" width="62" height ="62" alt ="Bows">
 * **Slot: 5**
 * <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="25" alt="Knight"> [ツリーオブセイント](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-water-swords)
 	* Tree of Saint
@@ -243,7 +243,7 @@
 * <img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="25" alt="Ranger"> [クリスタルオブスノウ](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-water-bows)
 	* Crystal of Snow<br>JP Community: 雪だるま *Snowman*
 ## <img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="25"> Compass
-![Compass](https://caelum.s-ul.eu/slist/mZttZ2uc.png)
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%202-7.JPG" width="62" height ="62" alt ="Swords"><img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%202-7.JPG" width="62" height ="62" alt ="Rods"><img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%202-7.JPG" width="62" height ="62" alt ="Books"><img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%202-7.JPG" width="62" height ="62" alt ="Daggers"><img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%202-7.JPG" width="62" height ="62" alt ="Bows">
 * **Slot: 1**
 * <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="25" alt="Knight"> [アンカーバスターソード](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-water-swords)
 	* Anchor Buster Sword<br>Alias: Compass Sword
@@ -256,7 +256,7 @@
 * <img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="25" alt="Ranger"> [コンパスシューター](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-water-bows)
 	* Compass Shooter
 ## <img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="25"> Fullmetal Alchemist
-![Fullmetal Alchemist](https://caelum.s-ul.eu/slist/oxVYJ8y0.png)
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%202-8.JPG" width="62" height ="62" alt ="Swords"><img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%202-8.JPG" width="62" height ="62" alt ="Rods"><img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%202-8.JPG" width="62" height ="62" alt ="Books"><img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%202-8.JPG" width="62" height ="62" alt ="Daggers"><img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%202-8.JPG" width="62" height ="62" alt ="Bows">
 * **Slot: 0**<br>JP Community: アンケミ
 * <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="25" alt="Knight"> [アンケミカルソード](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-water-swords)
 	* Anchemical Sword
@@ -269,7 +269,7 @@
 * <img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="25" alt="Ranger"> [アンケミカルボウ](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-water-bows)
 	* Anchemical Bow
 ## <img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="25"> Tanabata
-![Tanabata](https://caelum.s-ul.eu/slist/DrrpUJfO.png)
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%202-9.JPG" width="62" height ="62" alt ="Swords"><img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%202-9.JPG" width="62" height ="62" alt ="Rods"><img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%202-9.JPG" width="62" height ="62" alt ="Books"><img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%202-9.JPG" width="62" height ="62" alt ="Daggers"><img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%202-9.JPG" width="62" height ="62" alt ="Bows">
 * **Slot: 2**<br>Weapon Names: "Stardust" *something*
 * <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="25" alt="Knight"> [星屑の霊太剣](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-water-swords)
 * <img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="25" alt="Black Mage"> [星屑の天体杖](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-water-rods)
@@ -277,7 +277,7 @@
 * <img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="25" alt="Thief"> [星屑の天懐剣](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-water-daggers)
 * <img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="25" alt="Ranger"> [星屑の綺羅弩](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-water-bows)
 ## <img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="25"> Kairisei Million Arthur
-![Kairisei Million Arthur](https://caelum.s-ul.eu/slist/2oosQgRV.png)
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%202-10.JPG" width="62" height ="62" alt ="Swords"><img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%202-10.JPG" width="62" height ="62" alt ="Rods"><img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%202-10.JPG" width="62" height ="62" alt ="Books"><img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%202-10.JPG" width="62" height ="62" alt ="Daggers"><img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%202-10.JPG" width="62" height ="62" alt ="Bows">
 * **Slot: 0**<br>Weapon Names: "King's" *something*
 * <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="25" alt="Knight"> [王の大剣](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-water-swords)
 * <img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="25" alt="Black Mage"> [王の錫杖](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-water-rods)
@@ -286,7 +286,7 @@
 * <img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="25" alt="Thief"> [王の双剣](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-water-daggers)
 * <img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="25" alt="Ranger"> [王の大弓](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-water-bows)
 ## <img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="25"> Sports 2018
-![Sports 2018](https://caelum.s-ul.eu/slist/pumTnVUG.png)
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%202-11.JPG" width="62" height ="62" alt ="Swords"><img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%202-11.JPG" width="62" height ="62" alt ="Rods"><img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%202-11.JPG" width="62" height ="62" alt ="Books"><img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%202-11.JPG" width="62" height ="62" alt ="Daggers"><img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%202-11.JPG" width="62" height ="62" alt ="Bows">
 * **Slot: 3**
 * <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="25" alt="Knight"> [伝説のWメガホン](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-water-swords)
 	* Legendary Double Megaphone
@@ -299,7 +299,7 @@
 * <img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="25" alt="Ranger"> [伝説のチアバトン](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-water-bows)
 	* Legendary Cheer Baton
 ## <img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="25"> Sergeant Keroro
-![Sergeant Keroro](https://caelum.s-ul.eu/slist/922P45Ff.png)
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%202-12.JPG" width="62" height ="62" alt ="Swords"><img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%202-12.JPG" width="62" height ="62" alt ="Rods"><img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%202-12.JPG" width="62" height ="62" alt ="Books"><img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%202-12.JPG" width="62" height ="62" alt ="Daggers"><img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%202-12.JPG" width="62" height ="62" alt ="Bows">
 * **Slot: 0**
 * <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="25" alt="Knight"> [スペースミリタリーサーベル](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-water-swords)
 	* Space Military Sabre
@@ -312,7 +312,7 @@
 * <img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="25" alt="Ranger"> [スペースミリタリーショット](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-water-bows)
 	* Space Military Shot
 ## <img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="25"> Bravely Default Praying Brage
-![Bravely Default Praying Brage](https://caelum.s-ul.eu/slist/Gsfj68SL.png)
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%202-13.JPG" width="62" height ="62" alt ="Swords"><img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%202-13.JPG" width="62" height ="62" alt ="Rods"><img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%202-13.JPG" width="62" height ="62" alt ="Books"><img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%202-13.JPG" width="62" height ="62" alt ="Daggers"><img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%202-13.JPG" width="62" height ="62" alt ="Bows">
 * **Slot: 4**
 * <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="25" alt="Knight"> [ルインソード](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-water-swords)
 	* Ruin Sword
@@ -327,7 +327,7 @@
 
 # Earth Weapons
 ## <img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="25"> Old Earth
-![Old Earth](https://caelum.s-ul.eu/slist/KmnkMCQS.png)
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%203-1.JPG" width="62" height ="62" alt ="Swords"><img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%203-1.JPG" width="62" height ="62" alt ="Rods"><img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%203-1.JPG" width="62" height ="62" alt ="Books"><img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%203-1.JPG" width="62" height ="62" alt ="Daggers"><img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%203-1.JPG" width="62" height ="62" alt ="Bows">
 * **Slot: 0**<br>Weapons from launch
 * <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="25" alt="Knight"> [コスモカイザー](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-earth-swords)
 	* Cosmokaiser
@@ -340,7 +340,7 @@
 * <img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="25" alt="Ranger"> [ガイナテックボウ](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-earth-bows)
 	* Gainatec Bow
 ## <img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="25"> Steampunk
-![Steampunk](https://caelum.s-ul.eu/slist/TRFfgF14.png)
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%203-2.JPG" width="62" height ="62" alt ="Swords"><img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%203-2.JPG" width="62" height ="62" alt ="Rods"><img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%203-2.JPG" width="62" height ="62" alt ="Books"><img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%203-2.JPG" width="62" height ="62" alt ="Daggers"><img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%203-2.JPG" width="62" height ="62" alt ="Bows">
 * **Slot: 1**<br>Weapons from launch<br>Weapon Names: "Mechanical Soldier" *random katakana of unknown origins*<br>Named Steampunk for the iconic steam animation
 * <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="25" alt="Knight"> [機械兵ギギガグゴ](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-earth-swords)
 * <img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="25" alt="Black Mage"> [機械兵ダダビギ](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-earth-rods)
@@ -348,7 +348,7 @@
 * <img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="25" alt="Thief"> [機械兵ドドゾゲブ](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-earth-daggers)
 * <img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="25" alt="Ranger"> [機械兵ベボヅザ](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-earth-bows)
 ## <img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="25"> Spiritual
-![Spiritual](https://caelum.s-ul.eu/slist/hFiOkDxt.png)
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%203-3.JPG" width="62" height ="62" alt ="Swords"><img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%203-3.JPG" width="62" height ="62" alt ="Rods"><img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%203-3.JPG" width="62" height ="62" alt ="Books"><img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%203-3.JPG" width="62" height ="62" alt ="Daggers"><img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%203-3.JPG" width="62" height ="62" alt ="Bows">
 * **Slot: 2****[2]**
 * <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="25" alt="Knight"> [スピリチュアルブレード](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-earth-swords)
 	* Spiritual Blade
@@ -361,7 +361,7 @@
 * <img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="25" alt="Ranger"> [スピリチュアルシューター](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-earth-bows)
 	* Spiritual Shooter
 ## <img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="25"> Euclid
-![Euclid](https://caelum.s-ul.eu/slist/nZslPKle.png)
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%203-4.JPG" width="62" height ="62" alt ="Swords"><img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%203-4.JPG" width="62" height ="62" alt ="Rods"><img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%203-4.JPG" width="62" height ="62" alt ="Books"><img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%203-4.JPG" width="62" height ="62" alt ="Daggers"><img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%203-4.JPG" width="62" height ="62" alt ="Bows">
 * **Slot: 3**<br>Weapon Names: "Thoughts Crystal" *something*<br>Named Euclid for the special skill names starting with ユークリッド
 * <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="25" alt="Knight"> [思念結晶の大剣](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-earth-swords)
 * <img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="25" alt="Black Mage"> [思念結晶の古杖](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-earth-rods)
@@ -369,7 +369,7 @@
 * <img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="25" alt="Thief"> [思念結晶の双剣](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-earth-daggers)
 * <img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="25" alt="Ranger"> [思念結晶の集積弓](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-earth-bows)
 ## <img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="25"> Bull
-![Bull](https://caelum.s-ul.eu/slist/YzM7vXZl.png)
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%203-5.JPG" width="62" height ="62" alt ="Swords"><img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%203-5.JPG" width="62" height ="62" alt ="Rods"><img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%203-5.JPG" width="62" height ="62" alt ="Books"><img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%203-5.JPG" width="62" height ="62" alt ="Daggers"><img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%203-5.JPG" width="62" height ="62" alt ="Bows">
 * **Slot: 4**<br>Weapon Names: "Judgement" *something*<br>Named Bull for the bull's horns from special animation and on weapons themselves; sometimes "Nether" is added because of box name
 * <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="25" alt="Knight"> [裁断の大破刃](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-earth-swords)
 * <img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="25" alt="Black Mage"> [裁断の重杖](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-earth-rods)
@@ -378,7 +378,7 @@
 * <img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="25" alt="Thief"> [裁断の角刃](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-earth-daggers)
 * <img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="25" alt="Ranger"> [裁断の極彩弓](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-earth-bows)
 ## <img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="25"> Dragon Slayer
-![Dragon Slayer](https://caelum.s-ul.eu/slist/qfMVophD.png)
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%203-6.JPG" width="62" height ="62" alt ="Swords"><img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%203-6.JPG" width="62" height ="62" alt ="Rods"><img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%203-6.JPG" width="62" height ="62" alt ="Books"><img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%203-6.JPG" width="62" height ="62" alt ="Daggers"><img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%203-6.JPG" width="62" height ="62" alt ="Bows">
 * **Slot: 5**<br>Weapon Names: "Dragon Slayer" *something*
 * <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="25" alt="Knight"> [滅竜の大剣](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-earth-swords)
 * <img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="25" alt="Black Mage"> [滅竜の杖](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-earth-rods)
@@ -386,7 +386,7 @@
 * <img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="25" alt="Thief"> [滅竜の双剣](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-earth-daggers)
 * <img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="25" alt="Ranger"> [滅竜の弓](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-earth-bows)
 ## <img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="25"> Royal
-![Royal](https://caelum.s-ul.eu/slist/Mu4bcKZO.png)
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%203-7.JPG" width="62" height ="62" alt ="Swords"><img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%203-7.JPG" width="62" height ="62" alt ="Rods"><img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%203-7.JPG" width="62" height ="62" alt ="Books"><img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%203-7.JPG" width="62" height ="62" alt ="Daggers"><img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%203-7.JPG" width="62" height ="62" alt ="Bows">
 * **Slot: 1**<br>Sometimes also called Card series because of special animation
 * <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="25" alt="Knight"> [キングダムソード](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-earth-swords)
 	* Kingdom Sword
@@ -399,7 +399,7 @@
 * <img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="25" alt="Ranger"> [ロイヤルジョーカー](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-earth-bows)
 	* Royal Joker
 ## <img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="25"> NieR Automata
-![NieR Automata](https://caelum.s-ul.eu/slist/IGTy0vzj.png)
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%203-8.JPG" width="62" height ="62" alt ="Swords"><img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%203-8.JPG" width="62" height ="62" alt ="Rods"><img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%203-8.JPG" width="62" height ="62" alt ="Books"><img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%203-8.JPG" width="62" height ="62" alt ="Daggers"><img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%203-8.JPG" width="62" height ="62" alt ="Bows">
 * **Slot: 0**<br>Weapon Names: *something*: "Zeroth Type"<br>JP Community: ニーア *Nier*
 * <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="25" alt="Knight"> [斬機刀：零型](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-earth-swords)
 * <img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="25" alt="Black Mage"> [駆動杖：零型](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-earth-rods)
@@ -408,7 +408,7 @@
 * <img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="25" alt="Thief"> [戦技双刀：零型](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-earth-daggers)
 * <img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="25" alt="Ranger"> [戦術弓：零型](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-earth-bows)
 ## <img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="25"> Sakura
-![Sakura](https://caelum.s-ul.eu/slist/MSvl6kaf.png)
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%203-9.JPG" width="62" height ="62" alt ="Swords"><img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%203-9.JPG" width="62" height ="62" alt ="Rods"><img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%203-9.JPG" width="62" height ="62" alt ="Books"><img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%203-9.JPG" width="62" height ="62" alt ="Daggers"><img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%203-9.JPG" width="62" height ="62" alt ="Bows">
 * **Slot: 2****[2]**<br>Weapon Names: "Cherry Blossom" *something*
 * <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="25" alt="Knight"> [桜花の鬼大剣](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-earth-swords)
 * <img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="25" alt="Black Mage"> [桜花の鬼霊杖](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-earth-rods)
@@ -416,7 +416,7 @@
 * <img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="25" alt="Thief"> [桜花の鬼双剣](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-earth-daggers)
 * <img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="25" alt="Ranger"> [桜花の鬼戦弓](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-earth-bows)
 ## <img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="25"> Octopath Traveler
-![Octopath Traveler](https://caelum.s-ul.eu/slist/eH0Ea3Wz.png)
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%203-10.JPG" width="62" height ="62" alt ="Swords"><img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%203-10.JPG" width="62" height ="62" alt ="Rods"><img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%203-10.JPG" width="62" height ="62" alt ="Books"><img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%203-10.JPG" width="62" height ="62" alt ="Daggers"><img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%203-10.JPG" width="62" height ="62" alt ="Bows">
 * **Slot: 0**
 * <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="25" alt="Knight"> [ロードオブセイバー](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-earth-swords)
 	* Road of Sabre
@@ -429,7 +429,7 @@
 * <img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="25" alt="Ranger"> [ロードオブボウガン](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-earth-bows)
 	* Road of Bowgun
 ## <img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="25"> Halloween 2018
-![Halloween 2018](https://caelum.s-ul.eu/slist/gHPJgXYY.png)
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%203-11.JPG" width="62" height ="62" alt ="Swords"><img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%203-11.JPG" width="62" height ="62" alt ="Rods"><img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%203-11.JPG" width="62" height ="62" alt ="Books"><img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%203-11.JPG" width="62" height ="62" alt ="Daggers"><img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%203-11.JPG" width="62" height ="62" alt ="Bows">
 * **Slot: 3**
 * <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="25" alt="Knight"> [ギロチンブレード](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-earth-swords)
 	* Guillotine Blade
@@ -442,7 +442,7 @@
 * <img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="25" alt="Ranger"> [シルバーブレッド](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-earth-bows)
 	* Silver Bullet
 ## <img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="25"> Christmas 2018
-![Christmas 2018](https://caelum.s-ul.eu/slist/Y8ayiQ2B.png)
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%203-12.JPG" width="62" height ="62" alt ="Swords"><img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%203-12.JPG" width="62" height ="62" alt ="Rods"><img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%203-12.JPG" width="62" height ="62" alt ="Books"><img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%203-12.JPG" width="62" height ="62" alt ="Daggers"><img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%203-12.JPG" width="62" height ="62" alt ="Bows">
 * **Slot: 4**
 * <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="25" alt="Knight"> [祝福の聖剣](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-earth-swords)
 	* Blessing Sword
@@ -455,7 +455,7 @@
 * <img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="25" alt="Ranger"> [スターオブキャロル](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-earth-bows)
 	* Star of Carol
 ## <img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="25"> Danmachi
-![Danmachi](https://caelum.s-ul.eu/slist/T0YpnUbq.png)
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%203-13.JPG" width="62" height ="62" alt ="Swords"><img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%203-13.JPG" width="62" height ="62" alt ="Rods"><img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%203-13.JPG" width="62" height ="62" alt ="Books"><img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%203-13.JPG" width="62" height ="62" alt ="Daggers"><img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%203-13.JPG" width="62" height ="62" alt ="Bows">
 * **Slot: 5**
 * <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="25" alt="Knight"> [ヘブンリーソード](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-earth-swords)
 	* Heavenly Sword
@@ -470,7 +470,7 @@
 
 # Wind Weapons
 ## <img src="https://caelum.s-ul.eu/d7KNBOoa.png" width="25"> Old Wind
-![Old Wind](https://caelum.s-ul.eu/slist/kWqK0kkm.png)
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%204-1.JPG" width="62" height ="62" alt ="Swords"><img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%204-1.JPG" width="62" height ="62" alt ="Rods"><img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%204-1.JPG" width="62" height ="62" alt ="Books"><img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%204-1.JPG" width="62" height ="62" alt ="Daggers"><img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%204-1.JPG" width="62" height ="62" alt ="Bows">
 * **Slot: 1**<br>Weapons from launch
 * <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="25" alt="Knight"> [天聖剣バルビューダ](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-wind-swords)
 	* Barbuta
@@ -483,7 +483,7 @@
 * <img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="25" alt="Ranger"> [ライジングシューター](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-wind-bows)
 	* Rising Shooter
 ## <img src="https://caelum.s-ul.eu/d7KNBOoa.png" width="25"> Condemnation
-![Condemnation](https://caelum.s-ul.eu/slist/MxD9Twvq.png)
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%204-2.JPG" width="62" height ="62" alt ="Swords"><img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%204-2.JPG" width="62" height ="62" alt ="Rods"><img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%204-2.JPG" width="62" height ="62" alt ="Books"><img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%204-2.JPG" width="62" height ="62" alt ="Daggers"><img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%204-2.JPG" width="62" height ="62" alt ="Bows">
 * **Slot: 0**<br>Weapons from launchnAlso called Danzai for the readings of first two kanji
 * <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="25" alt="Knight"> [断罪エクスキューション](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-wind-swords)
 	* Condemnation Execution
@@ -493,7 +493,7 @@
 * <img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="25" alt="Ranger"> [断罪のブラッディレイ](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-wind-bows)
 	* Condemnation Bloody Ray
 ## <img src="https://caelum.s-ul.eu/d7KNBOoa.png" width="25"> Quartz
-![Quartz](https://caelum.s-ul.eu/slist/LlBbSYxB.png)
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%204-3.JPG" width="62" height ="62" alt ="Swords"><img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%204-3.JPG" width="62" height ="62" alt ="Rods"><img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%204-3.JPG" width="62" height ="62" alt ="Books"><img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%204-3.JPG" width="62" height ="62" alt ="Daggers"><img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%204-3.JPG" width="62" height ="62" alt ="Bows">
 * **Slot: 2**<br>Weapon Names: *random Katakana of unknown origins* "Ray Quartz"
 * <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="25" alt="Knight"> [グレーヌ・レイクォーツ](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-wind-swords)
 * <img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="25" alt="Black Mage"> [アマナ・レイクォーツ](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-wind-rods)
@@ -501,7 +501,7 @@
 * <img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="25" alt="Thief"> [アリヒット・レイクォーツ](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-wind-daggers)
 * <img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="25" alt="Ranger"> [オリム・レイクォーツ](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-wind-bows)
 ## <img src="https://caelum.s-ul.eu/d7KNBOoa.png" width="25"> Bone
-![Bone](https://caelum.s-ul.eu/slist/bIC5sXaH.png)
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%204-4.JPG" width="62" height ="62" alt ="Swords"><img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%204-4.JPG" width="62" height ="62" alt ="Rods"><img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%204-4.JPG" width="62" height ="62" alt ="Books"><img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%204-4.JPG" width="62" height ="62" alt ="Daggers"><img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%204-4.JPG" width="62" height ="62" alt ="Bows">
 * **Slot: 3**<br>Weapon Names: *some kanji* Bone that Sleeps in the Demon Temple
 * <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="25" alt="Knight"> [魔廟に眠る王骨](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-wind-swords)
 * <img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="25" alt="Black Mage"> [魔廟に眠る破骨](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-wind-rods)
@@ -509,7 +509,7 @@
 * <img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="25" alt="Thief"> [魔廟に眠る狂骨](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-wind-daggers)
 * <img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="25" alt="Ranger"> [魔廟に眠る翼骨](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-wind-bows)
 ## <img src="https://caelum.s-ul.eu/d7KNBOoa.png" width="25"> Twilight
-![Twilight](https://caelum.s-ul.eu/slist/OQCfmoDl.png)
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%204-5.JPG" width="62" height ="62" alt ="Swords"><img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%204-5.JPG" width="62" height ="62" alt ="Rods"><img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%204-5.JPG" width="62" height ="62" alt ="Books"><img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%204-5.JPG" width="62" height ="62" alt ="Daggers"><img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%204-5.JPG" width="62" height ="62" alt ="Bows">
 * **Slot: 4**
 * <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="25" alt="Knight"> [シンヤノキリサキ](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-wind-swords)
 	* 深夜の切り裂き *Ripper of Midnight*
@@ -522,7 +522,7 @@
 * <img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="25" alt="Ranger"> [ヨイヤミノイチゲキ](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-wind-bows)
 	* 宵闇の一撃 *Single Strike of Twilight*
 ## <img src="https://caelum.s-ul.eu/d7KNBOoa.png" width="25"> Music
-![Music](https://caelum.s-ul.eu/slist/Mbv8ohwJ.png)
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%204-6.JPG" width="62" height ="62" alt ="Swords"><img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%204-6.JPG" width="62" height ="62" alt ="Rods"><img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%204-6.JPG" width="62" height ="62" alt ="Books"><img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%204-6.JPG" width="62" height ="62" alt ="Daggers"><img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%204-6.JPG" width="62" height ="62" alt ="Bows">
 * **Slot: 5**
 * <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="25" alt="Knight"> [剣盤キーソード](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-wind-swords)
 	* Keysword<br>JP Community: 鍵盤 *Keyboard*
@@ -535,7 +535,7 @@
 * <img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="25" alt="Ranger"> [竪弓エオリアン](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-wind-bows)
 	* Aeolian<br>Alias: Harp Bow<br>JP Community: ハープ *Harp*
 ## <img src="https://caelum.s-ul.eu/d7KNBOoa.png" width="25"> Valentine's 2018
-![Valentine's 2018](https://caelum.s-ul.eu/slist/nVO3w7Y9.png)
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%204-7.JPG" width="62" height ="62" alt ="Swords"><img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%204-7.JPG" width="62" height ="62" alt ="Rods"><img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%204-7.JPG" width="62" height ="62" alt ="Books"><img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%204-7.JPG" width="62" height ="62" alt ="Daggers"><img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%204-7.JPG" width="62" height ="62" alt ="Bows">
 * **Slot: 1**<br>The names of the series are names of love gods/goddesses from different mythologies.
 * <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="25" alt="Knight"> [蜜剣イシュタル](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-wind-swords)
 	* Honey Sword Ishtar
@@ -548,7 +548,7 @@
 * <img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="25" alt="Ranger"> [愛弓クピド](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-wind-bows)
 	* Love Bow Cupid
 ## <img src="https://caelum.s-ul.eu/d7KNBOoa.png" width="25"> Glitzy
-![Glitzy](https://caelum.s-ul.eu/slist/hYlG4TBN.png)
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%204-8.JPG" width="62" height ="62" alt ="Swords"><img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%204-8.JPG" width="62" height ="62" alt ="Rods"><img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%204-8.JPG" width="62" height ="62" alt ="Books"><img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%204-8.JPG" width="62" height ="62" alt ="Daggers"><img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%204-8.JPG" width="62" height ="62" alt ="Bows">
 * **Slot: 2**<br>Also called Garden/Flower for the animation and box theme
 * <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="25" alt="Knight"> [グリッジーセイバー](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-wind-swords)
 	* Glitzy Sabre
@@ -561,7 +561,7 @@
 * <img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="25" alt="Ranger"> [グリッジーアロー](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-wind-bows)
 	* Glitzy Arrow
 ## <img src="https://caelum.s-ul.eu/d7KNBOoa.png" width="25"> Bleach
-![Bleach](https://caelum.s-ul.eu/slist/rtdfaKSv.png)
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%204-9.JPG" width="62" height ="62" alt ="Swords"><img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%204-9.JPG" width="62" height ="62" alt ="Rods"><img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%204-9.JPG" width="62" height ="62" alt ="Books"><img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%204-9.JPG" width="62" height ="62" alt ="Daggers"><img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%204-9.JPG" width="62" height ="62" alt ="Bows">
 * **Slot: 0**<br>Weapon Names: "Illusion Death" *something*<br>JP Community: ブリーチ *Bleach*
 * <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="25" alt="Knight"> [幻亡の壊剣](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-wind-swords)
 * <img src="https://caelum.s-ul.eu/9Cfbpmce.gif" width="25" alt="Black Mage"> [幻亡の厳錫](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-wind-rods)
@@ -569,7 +569,7 @@
 * <img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="25" alt="Thief"> [幻亡の裂刃](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-wind-daggers)
 * <img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="25" alt="Ranger"> [幻亡の狂弩](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-wind-bows)
 ## <img src="https://caelum.s-ul.eu/d7KNBOoa.png" width="25"> Summer 2018
-![Summer 2018](https://caelum.s-ul.eu/slist/BnFbfVju.png)
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%204-10.JPG" width="62" height ="62" alt ="Swords"><img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%204-10.JPG" width="62" height ="62" alt ="Rods"><img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%204-10.JPG" width="62" height ="62" alt ="Books"><img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%204-10.JPG" width="62" height ="62" alt ="Daggers"><img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%204-10.JPG" width="62" height ="62" alt ="Bows">
 * **Slot: 3**
 * <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="25" alt="Knight"> [零刀マグロ](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-wind-swords)
 	* Tuna Sword
@@ -582,7 +582,7 @@
 * <img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="25" alt="Ranger"> [タッチウォーガン](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-wind-bows)
 	* Cutlassfish Bow<br>Other names of the fish: Largehead Hairtail, Beltfish<br>JP Community: タチウオ *Cutlassfish*
 ## <img src="https://caelum.s-ul.eu/d7KNBOoa.png" width="25"> Grimms Notes Repage
-![Grimms Notes Repage](https://caelum.s-ul.eu/slist/HQCLAZYh.png)
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%204-11.JPG" width="62" height ="62" alt ="Swords"><img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%204-11.JPG" width="62" height ="62" alt ="Rods"><img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%204-11.JPG" width="62" height ="62" alt ="Books"><img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%204-11.JPG" width="62" height ="62" alt ="Daggers"><img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%204-11.JPG" width="62" height ="62" alt ="Bows">
 * **Slot: 0**
 * <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="25" alt="Knight"> [レジェンドソード](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-wind-swords)
 	* Legend Sword
@@ -595,7 +595,7 @@
 * <img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="25" alt="Ranger"> [レジェンドボウ](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-wind-bows)
 	* Legend Bow
 ## <img src="https://caelum.s-ul.eu/d7KNBOoa.png" width="25"> Valentine's 2019
-![Valentine's 2019](https://caelum.s-ul.eu/slist/zF2xB15A.png)
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%204-12.JPG" width="62" height ="62" alt ="Swords"><img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%204-12.JPG" width="62" height ="62" alt ="Rods"><img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%204-12.JPG" width="62" height ="62" alt ="Books"><img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%204-12.JPG" width="62" height ="62" alt ="Daggers"><img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%204-12.JPG" width="62" height ="62" alt ="Bows">
 * **Slot: 4**
 * <img src="https://caelum.s-ul.eu/4mCTfFw6.gif" width="25" alt="Knight"> [斬りチョコ](https://github.com/caelumff/bdfeguides/wiki/List-of-Weapons#-wind-swords)
 	* Cutting Chocolate
