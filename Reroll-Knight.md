@@ -22,9 +22,8 @@ While I list them by effects, take note of the followings:
 ***
 
 # S Tier
-## ![Picture](https://caelum.s-ul.eu/flist/tF3DOh4I.png)
+## ![Picture](https://caelum.s-ul.eu/flist/4RCMQRez.png)
 **Phalanx 2** augments party damage incredibly, thus the most sought after buff for Knights.
-* <img src="https://caelum.s-ul.eu/2p740des.png" width="20" alt="Fire">:x: __Chain Sword__: Phalanx 2 + Cover. Long duration but 10 minutes max BP penalty makes it *not recommended*.
 * <img src="https://caelum.s-ul.eu/2p740des.png" width="20" alt="Fire"> __Ritual Sword__: Phalanx 2 + aggro generation. Short duration.
 * <img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="20" alt="Water"> __Stardust Sword__: Phalanx 2 + Endure. Long duration and penalty is Weakness 2 that can be cleansed.
 * <img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="20" alt="Earth"> __Zeroth Type Sword__: Phalanx 2 + aggro generation. Short duration. Its healing auto has powerful aggro generation.
