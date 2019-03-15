@@ -10,9 +10,8 @@ While I list them by effects, take note of the followings:
 * :o: indicates that among the weapons with the same effect, that weapon is exceptionally recommended compared to the rest
 
 # S Tier
-## ![Picture](https://caelum.s-ul.eu/flist/JiEFAV2e.png)
-The most important jobs of white mages are to heal and cleanse debuffs. Since most books heal, so **Cleanse** books are your targets. And among the buffs, **Haste** is usually the most important, especially for the White Mages themselves. Cleanse and Haste happen to be put together often, thus the following books. 
-* <img src="https://caelum.s-ul.eu/2p740des.png" width="20" alt="Fire">:x: __Chain Grimoire__: Heal + Haste 2. Not recommended due to the very long reload.
+## ![Picture](https://caelum.s-ul.eu/flist/ScNTlUfm.png)
+The most important jobs of white mages are to heal and cleanse debuffs. Since most books heal, so **Cleanse** books are your targets. And among the buffs, **Haste** is usually the most important, especially for the White Mages themselves. Cleanse and Haste happen to be put together often, thus the following books.
 * <img src="https://caelum.s-ul.eu/2p740des.png" width="20" alt="Fire">:o: __Tamatebako__: Cleanse + Haste 2. Fastest cast time of the four.
 * <img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="20" alt="Water">:o: __Tropical Drink (Boat / Summer 2017)__: Cleanse + Haste 2. Low BP cost paired with high speed makes it the most recommended book to reroll for.
 * <img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="20" alt="Earth"> __Road of Grimoire__: 2-row Heal + Haste 2 + Brave 1. Significantly different from the rest since it heals instead of cleanses. Having so many effects yet with reasonably low BP cost and reload makes it one of the most coveted books.
@@ -44,11 +43,9 @@ The most important jobs of white mages are to heal and cleanse debuffs. Since mo
 
 ***
 
-## ![Picture](https://caelum.s-ul.eu/flist/6KQ5tdC6.png)
+## ![Picture](https://caelum.s-ul.eu/flist/UVO2eDDJ.png)
 **Revive** books. Take note that many have their own limitations.
-* <img src="https://caelum.s-ul.eu/2p740des.png" width="20" alt="Fire"> __Ghost House Book (Halloween 2017)__: While powerful, it needs at least 3 fire books to work. 
 * <img src="https://caelum.s-ul.eu/2p740des.png" width="20" alt="Fire">:o: __Lotus Book (New Year 2019)__: Useful 2-row revive book with BP recovery. More powerful with more fire books.
-* <img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="20" alt="Water">:x: __World Tree Grimoire__: It heals 80% of health back to the dead but takes 80% from you. Extremely difficult to use
 * <img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="20" alt="Water"> __King's Book__: Needing at least 3 water books to work and long cast time make it difficult to use. The only advantage is it works on the whole field.
 * <img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="20" alt="Earth"> __Euclid Book__: While it works on 2 rows, having the longest cast time (4.5s) in the whole game makes it a pain to use.
 * <img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="20" alt="Earth">:o: __Royal Book__: One of the best, easiest to use revive books.
