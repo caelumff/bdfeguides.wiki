@@ -49,10 +49,9 @@ These two **fire pure buff** daggers are usually paired together and both provid
 
 ***
 
-## ![Picture](https://caelum.s-ul.eu/flist/c2x1DfGJ.png)
+## ![Picture](https://caelum.s-ul.eu/flist/9z8xb6WA.png)
 Thieves have typically low defenses. **Dodge** buff allows Thieves to shrug off a large portion of attacks when paired with their innately high evasion stat. Good to pair with Dagger Stance buff.
 * <img src="https://caelum.s-ul.eu/2p740des.png" width="20" alt="Fire"> __Gicchou Dagger (New Year 2018)__
-* <img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="20" alt="Water"> :x: __Watermelon Dagger (Summer 2017)__: Only activates when HP = 100%. Not recommended.
 * <img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="20" alt="Water"> __Stardust Dagger__: Already listed above
 * <img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="20" alt="Earth"> __Sakura Dagger__: High BP cost, very long reload and short duration makes it difficult to use.
 * <img src="https://caelum.s-ul.eu/d7KNBOoa.png" width="20" alt="Wind"> __Quartz Dagger__
