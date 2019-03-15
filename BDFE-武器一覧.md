@@ -13,7 +13,7 @@
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%201-2.JPG" width="50" height="auto"> | 聖龍鱗の大牙剣 | 無 | - | 対風敵視<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%201-3.JPG" width="50" height="auto"> | ダークエンジェルブレード | II | - | 自分以外敵視<br><img src="https://caelum.s-ul.eu/1IPYTuvl.JPG" width="20" alt="レジェンドコイン"> リジェネ I<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%201-4.JPG" width="50" height="auto"> | 夢鋼の残虐大剣 | III | - | かばう<br>ファランクス II<br>
-<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%201-5.JPG" width="50" height="auto"> | マッドチェーンソー | IV | - | 対風挑発<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%201-5.JPG" width="50" height="auto"> | マッドチェーンソー | IV | - | 対風挑発<br><img src="https://caelum.s-ul.eu/7tZLFGPP.png" width="20" alt="枠適正"> たえる<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%201-6.JPG" width="50" height="auto"> | 吉書の大筆剣 | V | バフ<br> | たえる<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%201-7.JPG" width="50" height="auto"> | 陽月極刀 | I | - | HPアップ<br>デュエリング II<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%201-8.JPG" width="50" height="auto"> | モルセーグ | II | - | ファランクス I<br>自分以外敵視<br>
@@ -148,8 +148,8 @@
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%201-9.JPG" width="50" height="auto"> | エンシェントグリモア | 無 | 二列<br> | 二列<br>最大HP/BPアップ<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%201-10.JPG" width="50" height="auto"> | ゲーティアの鍵 | 無 | - | 回復<br>染めブレイブ III<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%201-11.JPG" width="50" height="auto"> | 竜宮の玉手箱 | III | バフ<br> | ヘイスト II<br>デバフ全解除<br>
-<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%201-12.JPG" width="50" height="auto"> | 蓮の烈火重 | IV | - | 二列回復<br>染め蘇生<br>
-<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%201-13.JPG" width="50" height="auto"> | 本日の御品書 | V | - | 回復<br>物攻物防魔攻魔防アップ<br><img src="https://caelum.s-ul.eu/7tZLFGPP.png" width="20" alt="枠適正"> BP回復<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%201-12.JPG" width="50" height="auto"> | 蓮の烈火重 | IV | - | 二列回復<br>染め蘇生<br><img src="https://caelum.s-ul.eu/7tZLFGPP.png" width="20" alt="枠適正"> BP回復<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%201-13.JPG" width="50" height="auto"> | 本日の御品書 | V | - | 回復<br>物攻物防魔攻魔防アップ<br><img src="https://caelum.s-ul.eu/7tZLFGPP.png" width="20" alt="枠適正"> マインド I<br>
 ## <img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="25"> 水ブック
 装備 | 名 | 適正枠 | 通常効果 | 必殺効果
 :-:|---|:-:|---|---
