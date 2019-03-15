@@ -52,7 +52,7 @@ Despite Forceless being counterpart of Weakness, **Stat-reduction** actually wor
 
 ***
 
-## ![Picture](https://caelum.s-ul.eu/flist/ECIgW1gr.png)
+## ![Picture](https://caelum.s-ul.eu/flist/V3ycVBXk.png)
 **Debuff Extension** is very helpful to ensure that the debuffs stay on instead of keeping track of expiration time of each buff, especially if there's a knight who uses taunt. 
 * <img src="https://caelum.s-ul.eu/2p740des.png" width="20" alt="Fire"> __Lotus Bow__: Debuff extension 15s + (fire) chaser 2. The only fire extension bow but element-locked chaser lacks versatility for beginners.
 * <img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="20" alt="Water">:o: __Compass Shooter__: Debuff extension 15s + slow/slowcast 2. While short extension, having 2 slows in one plus extension is very slot-efficient. Its fast animation makes it easy to handle. BP and reload heavy, however.
