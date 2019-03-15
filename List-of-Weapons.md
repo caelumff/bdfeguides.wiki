@@ -1,15 +1,21 @@
 ### Table of Contents
 ![Knight](https://caelum.s-ul.eu/4mCTfFw6.gif)<br>[Swords](#-swords) | ![Black Mage](https://caelum.s-ul.eu/9Cfbpmce.gif)<br>[Rods](#-rods) | ![White Mage](https://caelum.s-ul.eu/DkAtu3w5.gif)<br>[Books](#-books) | ![Thief](https://caelum.s-ul.eu/K1su7ZFm.gif)<br>[Daggers](#-daggers) | ![Ranger](https://caelum.s-ul.eu/PWHtYVMH.gif)<br>[Bows](#-bows)
 ---|---|---|---|---
-<img src="https://caelum.s-ul.eu/2p740des.png" width="25" alt="Fire"> [Fire Swords](#-fire-swords) | <img src="https://caelum.s-ul.eu/2p740des.png" width="25" alt="Fire"> [Fire Rods](#-fire-rods) | <img src="https://caelum.s-ul.eu/2p740des.png" width="25" alt="Fire"> [Fire Books](#-fire-books) | <img src="https://caelum.s-ul.eu/2p740des.png" width="25" alt="Fire"> [Fire Daggers](#-fire-daggers) | <img src="https://caelum.s-ul.eu/2p740des.png" width="25" alt="Fire"> [Fire Bows](#-fire-bows)
-<img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="25" alt="Water"> [Water Swords](#-water-swords) | <img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="25" alt="Water"> [Water Rods](#-water-rods) | <img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="25" alt="Water"> [Water Books](#-water-books) | <img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="25" alt="Water"> [Water Daggers](#-water-daggers) | <img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="25" alt="Water"> [Water Bows](#-water-bows)
-<img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="25" alt="Earth"> [Earth Swords](#-earth-swords) | <img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="25" alt="Earth"> [Earth Rods](#-earth-rods) | <img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="25" alt="Earth"> [Earth Books](#-earth-books) | <img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="25" alt="Earth"> [Earth Daggers](#-earth-daggers) | <img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="25" alt="Earth"> [Earth Bows](#-earth-bows)
-<img src="https://caelum.s-ul.eu/d7KNBOoa.png" width="25" alt="Wind"> [Wind Swords](#-wind-swords) | <img src="https://caelum.s-ul.eu/d7KNBOoa.png" width="25" alt="Wind"> [Wind Rods](#-wind-rods) | <img src="https://caelum.s-ul.eu/d7KNBOoa.png" width="25" alt="Wind"> [Wind Books](#-wind-books) | <img src="https://caelum.s-ul.eu/d7KNBOoa.png" width="25" alt="Wind"> [Wind Daggers](#-wind-daggers) | <img src="https://caelum.s-ul.eu/d7KNBOoa.png" width="25" alt="Wind"> [Wind Bows](#-wind-bows)
+[Fire Swords](#-fire-swords) | [Fire Rods](#-fire-rods) | [Fire Books](#-fire-books) | [Fire Daggers](#-fire-daggers) | [Fire Bows](#-fire-bows)
+[Water Swords](#-water-swords) | [Water Rods](#-water-rods) | [Water Books](#-water-books) | [Water Daggers](#-water-daggers) | [Water Bows](#-water-bows)
+[Earth Swords](#-earth-swords) | [Earth Rods](#-earth-rods) | [Earth Books](#-earth-books) | [Earth Daggers](#-earth-daggers) | [Earth Bows](#-earth-bows)
+[Wind Swords](#-wind-swords) | [Wind Rods](#-wind-rods) | [Wind Books](#-wind-books) | [Wind Daggers](#-wind-daggers) | [Wind Bows](#-wind-bows)
 * [Collab Weapons Name Conversion](#collab-weapons-name-conversion)
 * [EX Weapons](#ex-weapons)
 	* [Omega](#omega)
 	* [Limited](#limited)
 	* [Grande](#grande)
+
+### Notes
+* <img src="https://caelum.s-ul.eu/1IPYTuvl.JPG" width="20" alt="Legend Coin"> indicates effects unlocked at skill level 15, i.e. consume 5 legend coins.
+* <img src="https://caelum.s-ul.eu/7tZLFGPP.png" width="20" alt="Slot Effect"> indicates slot effects.
+* Unlike armours, reload and BP cost reduction of weapons only work on that particular weapon carrying the effects.
+
 
 # Collab Weapons Name Conversion
 Collab | Weapon Series
@@ -42,7 +48,7 @@ EQ | Name | Slot | Effects
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%201-10.JPG" width="60" height="auto"> | [Ritual](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-grimms-notes-repage) | 0 | Phalanx 2<br>Aggro<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%201-11.JPG" width="60" height="auto"> | [Dango](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-japan-folklore) | 3 | Mono Phalanx 3<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%201-12.JPG" width="60" height="auto"> | [Lotus](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-lotus) | 4 | Wind AoE Taunt<br>
-<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%201-13.JPG" width="60" height="auto"> | [Camellia](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-retro-modern) | 5 | [Auto] Buff<br>Mono Regen 3<br>Saving 1<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%201-13.JPG" width="60" height="auto"> | [Camellia](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-retro-modern) | 5 | [Auto] Buff<br>Mono Regen 3<br><img src="https://caelum.s-ul.eu/7tZLFGPP.png" width="20" alt="Slot Effect"> Saving 1<br>
 ## <img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="25"> Water Swords
 EQ | Name | Slot | Effects
 ---|---|:-:|---
@@ -50,7 +56,7 @@ EQ | Name | Slot | Effects
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%202-2.JPG" width="60" height="auto"> | [Grace](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-old-water) | 1 | HP Up<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%202-3.JPG" width="60" height="auto"> | [Evil Eye](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-evil-eye) | 2 | 
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%202-4.JPG" width="60" height="auto"> | [Parasol](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-summer-2017) | 3 | Allies Aggro<br>HP Absorb<br>
-<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%202-5.JPG" width="60" height="auto"> | [Tanuki](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-animal) | 4 | Fire Taunt<br>Regen 1<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%202-5.JPG" width="60" height="auto"> | [Tanuki](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-animal) | 4 | Fire Taunt<br><img src="https://caelum.s-ul.eu/7tZLFGPP.png" width="20" alt="Slot Effect"> Regen 1<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%202-6.JPG" width="60" height="auto"> | [Xmas Tree](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-christmas-2017) | 5 | HP Up<br>Regen 1<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%202-7.JPG" width="60" height="auto"> | [Compass](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-compass) | 1 | [Auto] Buff<br>Saving 2<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%202-8.JPG" width="60" height="auto"> | [Anchemical](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-fullmetal-alchemist) | 0 | Regen 2<br>
@@ -58,7 +64,7 @@ EQ | Name | Slot | Effects
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%202-10.JPG" width="60" height="auto"> | [Kings](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-kairisei-million-arthur) | 0 | Cover<br>Allies Aggro<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%202-11.JPG" width="60" height="auto"> | [Megaphone](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-sports-2018) | 3 | Heal<br>Dueling 2<br>Allies Regen 1<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%202-12.JPG" width="60" height="auto"> | [Space Army](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-sergeant-keroro) | 0 | HP Up<br>
-<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%202-13.JPG" width="60" height="auto"> | [Ruin](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-bravely-default-praying-brage) | 4 | Fire AoE Taunt<br>Debuff Extend<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%202-13.JPG" width="60" height="auto"> | [Ruin](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-bravely-default-praying-brage) | 4 | Fire AoE Taunt<br><img src="https://caelum.s-ul.eu/7tZLFGPP.png" width="20" alt="Slot Effect"> Debuff Extend<br>
 ## <img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="25"> Earth Swords
 EQ | Name | Slot | Effects
 ---|---|:-:|---
@@ -74,12 +80,12 @@ EQ | Name | Slot | Effects
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%203-10.JPG" width="60" height="auto"> | [Road of](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-octopath-traveler) | 0 | HP Up<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%203-11.JPG" width="60" height="auto"> | [Guillotine](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-halloween-2018) | 3 | Phalanx 1<br>Endure<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%203-12.JPG" width="60" height="auto"> | [Blessing](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-christmas-2018) | 4 | Water AoE Taunt<br>
-<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%203-13.JPG" width="60" height="auto"> | [Heavenly](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-danmachi) | 5 | [Auto] Buff<br>Mono Regen 3<br>Dueling 1<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%203-13.JPG" width="60" height="auto"> | [Heavenly](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-danmachi) | 5 | [Auto] Buff<br>Mono Regen 3<br><img src="https://caelum.s-ul.eu/7tZLFGPP.png" width="20" alt="Slot Effect"> Dueling 1<br>
 ## <img src="https://caelum.s-ul.eu/d7KNBOoa.png" width="25"> Wind Swords
 EQ | Name | Slot | Effects
 ---|---|:-:|---
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%204-1.JPG" width="60" height="auto"> | [Barbut](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-old-wind) | 1 | HP Absorb<br>
-<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%204-2.JPG" width="60" height="auto"> | [Comdemn](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-condemnation) | 0 | Earth Aggro<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%204-2.JPG" width="60" height="auto"> | [Condemn](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-condemnation) | 0 | Earth Aggro<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%204-3.JPG" width="60" height="auto"> | [Quartz](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-quartz) | 2 | Cover<br>Endure<br><img src="https://caelum.s-ul.eu/1IPYTuvl.JPG" width="20" alt="Legend Coin"> Regen 1<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%204-4.JPG" width="60" height="auto"> | [Bone](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-bone) | 3 | Heal<br>Phalanx 2<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/KNG%204-5.JPG" width="60" height="auto"> | [Twilight](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-twilight) | 4 | Earth AoE Taunt<br>
@@ -106,7 +112,7 @@ EQ | Name | Slot | Effects
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%201-10.JPG" width="60" height="auto"> | [Ritual](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-grimms-notes-repage) | 0 | [Auto] AoE<br>Split<br>Concentrate 2<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%201-11.JPG" width="60" height="auto"> | [Turtle](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-japan-folklore) | 3 | Magic Barrier<br>Limit Break 1<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%201-12.JPG" width="60" height="auto"> | [Lotus](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-lotus) | 4 | [Auto] AoE<br>3 Hit<br>Nuke<br>Critical 2<br>
-<img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%201-13.JPG" width="60" height="auto"> | [Soda](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-retro-modern) | 5 | Empower 2<br>Limit Break 1<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%201-13.JPG" width="60" height="auto"> | [Soda](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-retro-modern) | 5 | Empower 2<br><img src="https://caelum.s-ul.eu/7tZLFGPP.png" width="20" alt="Slot Effect"> Limit Break 1<br>
 ## <img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="25"> Water Rods
 EQ | Name | Slot | Effects
 ---|---|:-:|---
@@ -132,18 +138,18 @@ EQ | Name | Slot | Effects
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%203-4.JPG" width="60" height="auto"> | [Euclid](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-euclid) | 3 | [Auto] Buff<br>Split<br>Concentrate 2<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%203-5.JPG" width="60" height="auto"> | [Bull](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-bull) | 4 | [Auto] Buff<br>Rapid DPS<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%203-6.JPG" width="60" height="auto"> | [Dragon Slayer](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-dragon-slayer) | 5 | Dualcast<br>
-<img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%203-7.JPG" width="60" height="auto"> | [Royal](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-royal) | 1 | Magic Barrier<br>Fast Cast 2<br>Critical 1<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%203-7.JPG" width="60" height="auto"> | [Royal](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-royal) | 1 | Magic Barrier<br>Fast Cast 2<br><img src="https://caelum.s-ul.eu/7tZLFGPP.png" width="20" alt="Slot Effect"> Party Critical 1<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%203-8.JPG" width="60" height="auto"> | [Zeroth Type](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-nier-automata) | 0 | 2 Hit<br>Nuke<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%203-9.JPG" width="60" height="auto"> | [Sakura](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-sakura) | 2 | [Auto] AoE<br>Row<br>Water Resist<br>Earth Boost<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%203-10.JPG" width="60" height="auto"> | [Road of](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-octopath-traveler) | 0 | Limit Break 2<br>Critical 2<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%203-11.JPG" width="60" height="auto"> | [Broomstick](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-halloween-2018) | 3 | Brave 2<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%203-12.JPG" width="60" height="auto"> | [Blessing](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-christmas-2018) | 4 | [Auto] Buff<br>Reload minus<br>
-<img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%203-13.JPG" width="60" height="auto"> | [Heavenly](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-danmachi) | 5 | Aspir 2<br>Fast Cast 2<br>Limit Break 1<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%203-13.JPG" width="60" height="auto"> | [Heavenly](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-danmachi) | 5 | Aspir 2<br>Fast Cast 2<br><img src="https://caelum.s-ul.eu/7tZLFGPP.png" width="20" alt="Slot Effect"> Limit Break 1<br>
 ## <img src="https://caelum.s-ul.eu/d7KNBOoa.png" width="25"> Wind Rods
 EQ | Name | Slot | Effects
 ---|---|:-:|---
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%204-1.JPG" width="60" height="auto"> | [Anxious](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-old-wind) | 1 | Use all BP<br>
-<img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%204-2.JPG" width="60" height="auto"> | [Comdemn](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-condemnation) | 0 | Earth BP Absorb<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%204-2.JPG" width="60" height="auto"> | [Condemn](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-condemnation) | 0 | Earth BP Absorb<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%204-3.JPG" width="60" height="auto"> | [Quartz](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-quartz) | 2 | Levitate<br><img src="https://caelum.s-ul.eu/1IPYTuvl.JPG" width="20" alt="Legend Coin"> Magic Barrier<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%204-4.JPG" width="60" height="auto"> | [Bone](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-bone) | 3 | AoE<br>Nuke<br>Fast Cast 2<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/BLM%204-5.JPG" width="60" height="auto"> | [Twilight](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-twilight) | 4 | Limit Break 2<br>
@@ -163,20 +169,20 @@ EQ | Name | Slot | Effects
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%201-3.JPG" width="60" height="auto"> | [Dark Angel](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-dark-angel) | 2 | Heal<br>Cleanse<br><img src="https://caelum.s-ul.eu/1IPYTuvl.JPG" width="20" alt="Legend Coin"> Buff Extend<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%201-4.JPG" width="60" height="auto"> | [Chain](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-chain) | 3 | Heal<br>Haste 2<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%201-5.JPG" width="60" height="auto"> | [Ghost House](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-halloween-2017) | 4 | 2 Row Heal<br>Mono Revive<br>
-<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%201-6.JPG" width="60" height="auto"> | [Daybreak](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-new-year-2018) | 5 | [Auto] 2 Row<br>Party<br>BP +<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%201-6.JPG" width="60" height="auto"> | [Daybreak](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-new-year-2018) | 5 | [Auto] 2 Row<br>Party<br>BP Recovery<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%201-7.JPG" width="60" height="auto"> | [Phoenix](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-phoenix) | 1 | Default 2<br>Proud 2<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%201-8.JPG" width="60" height="auto"> | [Demon](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-demon) | 2 | [Auto] Attack<br>Heal<br>Brave 2<br>Buff Extend<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%201-9.JPG" width="60" height="auto"> | [Ancient](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-kairisei-million-arthur) | 0 | [Auto] 2 Row<br>2 Row<br>HP/BP Up<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%201-10.JPG" width="60" height="auto"> | [Ritual](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-grimms-notes-repage) | 0 | Heal<br>Mono Brave 3<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%201-11.JPG" width="60" height="auto"> | [Tamatebako](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-japan-folklore) | 3 | [Auto] Buff<br>Haste 2<br>Cleanse<br>
-<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%201-12.JPG" width="60" height="auto"> | [Lotus](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-lotus) | 4 | 2 Row Heal<br>Mono Revive<br>BP +<br>
-<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%201-13.JPG" width="60" height="auto"> | [Coffee](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-retro-modern) | 5 | Heal<br>PA/PD/MA/MD Up<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%201-12.JPG" width="60" height="auto"> | [Lotus](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-lotus) | 4 | 2 Row Heal<br>Mono Revive<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%201-13.JPG" width="60" height="auto"> | [Coffee](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-retro-modern) | 5 | Heal<br>PA/PD/MA/MD Up<br><img src="https://caelum.s-ul.eu/7tZLFGPP.png" width="20" alt="Slot Effect"> BP Recovery<br>
 ## <img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="25"> Water Books
 EQ | Name | Slot | Effects
 ---|---|:-:|---
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%202-1.JPG" width="60" height="auto"> | [Supersonic](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-old-water) | 1 | 2 Row Heal<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%202-2.JPG" width="60" height="auto"> | [World Tree](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-old-water) | 0 | Revive<br>
-<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%202-3.JPG" width="60" height="auto"> | [Evil Eye](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-evil-eye) | 2 | [Auto] Attack<br>Attack<br>Allies BP +<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%202-3.JPG" width="60" height="auto"> | [Evil Eye](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-evil-eye) | 2 | [Auto] Attack<br>Attack<br>Allies BP Recovery<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%202-4.JPG" width="60" height="auto"> | [Boat](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-summer-2017) | 3 | Cleanse<br>Haste 2<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%202-5.JPG" width="60" height="auto"> | [Kitty](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-animal) | 4 | [Auto] Buff<br>Heal<br>Mono Brave/Default 2<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%202-6.JPG" width="60" height="auto"> | [Cookie](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-christmas-2017) | 5 | 2 Row Heal<br>PD/MD Up<br>
@@ -184,9 +190,9 @@ EQ | Name | Slot | Effects
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%202-8.JPG" width="60" height="auto"> | [Anchemical](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-fullmetal-alchemist) | 0 | Heal<br>PA/PD/MA/MD Up<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%202-9.JPG" width="60" height="auto"> | [Stardust](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-tanabata) | 2 | [Auto] Buff<br>Heal<br>Proud 2<br>Buff Extend<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%202-10.JPG" width="60" height="auto"> | [Kings](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-kairisei-million-arthur) | 0 | Party Heal<br>Mono Revive<br>Heal Area<br>
-<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%202-11.JPG" width="60" height="auto"> | [Bento](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-sports-2018) | 3 | [Auto] Buff<br>2 Row Heal<br>Brave 1<br>Default 1<br>BP +<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%202-11.JPG" width="60" height="auto"> | [Bento](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-sports-2018) | 3 | [Auto] Buff<br>2 Row Heal<br>Brave 1<br>Default 1<br><img src="https://caelum.s-ul.eu/7tZLFGPP.png" width="20" alt="Slot Effect"> BP Recovery<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%202-12.JPG" width="60" height="auto"> | [Space Army](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-sergeant-keroro) | 0 | Heal<br>Mono Default 3<br>
-<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%202-13.JPG" width="60" height="auto"> | [Ruin](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-bravely-default-praying-brage) | 4 | [Auto] AoE<br>[Auto] Attack<br>AoE Attack<br>Mono Brave/Default 1<br>BP +<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%202-13.JPG" width="60" height="auto"> | [Ruin](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-bravely-default-praying-brage) | 4 | [Auto] AoE<br>[Auto] Attack<br>AoE Attack<br>Mono Brave/Default 1<br><img src="https://caelum.s-ul.eu/7tZLFGPP.png" width="20" alt="Slot Effect"> BP Recovery<br>
 ## <img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="25"> Earth Books
 EQ | Name | Slot | Effects
 ---|---|:-:|---
@@ -194,30 +200,30 @@ EQ | Name | Slot | Effects
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%203-2.JPG" width="60" height="auto"> | [Steampunk](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-steampunk) | 1 | [Auto] Attack<br>Attack<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%203-3.JPG" width="60" height="auto"> | [Spiritual](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-spiritual) | 2 | 
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%203-4.JPG" width="60" height="auto"> | [Euclid](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-euclid) | 3 | 2 Row Heal<br>Revive<br>
-<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%203-5.JPG" width="60" height="auto"> | [Bull](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-bull) | 4 | Heal<br>BP +<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%203-5.JPG" width="60" height="auto"> | [Bull](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-bull) | 4 | Heal<br>BP Recovery<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%203-6.JPG" width="60" height="auto"> | [Dragon Slayer](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-dragon-slayer) | 5 | [Auto] Buff<br>Heal<br>Mono Brave 3<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%203-7.JPG" width="60" height="auto"> | [Royal](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-royal) | 1 | [Auto] Attack<br>Heal<br>Revive<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%203-8.JPG" width="60" height="auto"> | [Zeroth Type](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-nier-automata) | 0 | [Auto] Buff<br>Party<br>Cleanse<br>Heal Area<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%203-9.JPG" width="60" height="auto"> | [Sakura](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-sakura) | 2 | [Auto] 2 Row<br>Party Heal<br>PD/MD Up<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%203-10.JPG" width="60" height="auto"> | [Road of](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-octopath-traveler) | 0 | 2 Row Heal<br>Haste 2<br>Brave 1<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%203-11.JPG" width="60" height="auto"> | [Cat Foot](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-halloween-2018) | 3 | 2 Row<br>Brave 2<br>Proud 2<br>
-<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%203-12.JPG" width="60" height="auto"> | [Blessing](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-christmas-2018) | 4 | 2 Row Heal<br>BP +<br>
-<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%203-13.JPG" width="60" height="auto"> | [Heavenly](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-danmachi) | 5 | [Auto] Attack<br>Heal<br>Cleanse<br>Default 2<br>Mind 1<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%203-12.JPG" width="60" height="auto"> | [Blessing](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-christmas-2018) | 4 | 2 Row Heal<br>BP Recovery<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%203-13.JPG" width="60" height="auto"> | [Heavenly](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-danmachi) | 5 | [Auto] Attack<br>Heal<br>Cleanse<br>Default 2<br><img src="https://caelum.s-ul.eu/7tZLFGPP.png" width="20" alt="Slot Effect"> Mind 1<br>
 ## <img src="https://caelum.s-ul.eu/d7KNBOoa.png" width="25"> Wind Books
 EQ | Name | Slot | Effects
 ---|---|:-:|---
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%204-1.JPG" width="60" height="auto"> | [Eril](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-old-wind) | 1 | Heal<br>Revive<br>
-<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%204-2.JPG" width="60" height="auto"> | [Comdemn](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-condemnation) | 0 | [Auto] Attack<br>Heal<br>MA/MD/SP Up<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%204-2.JPG" width="60" height="auto"> | [Condemn](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-condemnation) | 0 | [Auto] Attack<br>Heal<br>MA/MD/SP Up<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%204-3.JPG" width="60" height="auto"> | [Quartz](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-quartz) | 2 | 
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%204-4.JPG" width="60" height="auto"> | [Bone](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-bone) | 3 | AoE Attack<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%204-5.JPG" width="60" height="auto"> | [Twilight](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-twilight) | 4 | [Auto] Buff<br>2 Row Heal<br>PA/MA Up<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%204-6.JPG" width="60" height="auto"> | [Organ](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-music) | 5 | [Auto] Buff<br>Heal<br>Mono Default 3<br>
-<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%204-7.JPG" width="60" height="auto"> | [Hathor](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-valentines-2018) | 1 | Heal<br>Proud 2<br>Mind 1<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%204-7.JPG" width="60" height="auto"> | [Hathor](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-valentines-2018) | 1 | Heal<br>Proud 2<br><img src="https://caelum.s-ul.eu/7tZLFGPP.png" width="20" alt="Slot Effect"> Mind 1<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%204-8.JPG" width="60" height="auto"> | [Glitzy](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-glitzy) | 2 | [Auto] 2 Row<br>2 Row<br>Cleanse<br>Haste 2<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%204-9.JPG" width="60" height="auto"> | [Illusion](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-bleach) | 0 | [Auto] Buff<br>2 Row Heal<br>Brave 1<br>Default 1<br>
-<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%204-10.JPG" width="60" height="auto"> | [Flouder](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-summer-2018) | 3 | [Auto] Attack<br>Mono Brave 3<br>BP +<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%204-10.JPG" width="60" height="auto"> | [Flounder](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-summer-2018) | 3 | [Auto] Attack<br>Mono Brave 3<br>BP Recovery<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%204-11.JPG" width="60" height="auto"> | [Legend](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-grimms-notes-repage) | 0 | [Auto] 2 Row<br>Heal<br>PA/PD/MA/MD Up<br>
-<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%204-12.JPG" width="60" height="auto"> | [Choco](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-valentines-2019) | 4 | [Auto] Buff<br>2 Row<br>HP/BP Up<br>BP +<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/WHM%204-12.JPG" width="60" height="auto"> | [Choco](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-valentines-2019) | 4 | [Auto] Buff<br>2 Row<br>HP/BP Up<br><img src="https://caelum.s-ul.eu/7tZLFGPP.png" width="20" alt="Slot Effect"> BP Recovery<br>
 # <img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="40"> Daggers
 ## <img src="https://caelum.s-ul.eu/2p740des.png" width="25"> Fire Daggers
 EQ | Name | Slot | Effects
@@ -233,8 +239,8 @@ EQ | Name | Slot | Effects
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%201-9.JPG" width="60" height="auto"> | [Ancient](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-kairisei-million-arthur) | 0 | AoE<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%201-10.JPG" width="60" height="auto"> | [Ritual](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-grimms-notes-repage) | 0 | [Auto] 3 Hit<br>Focus 2<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%201-11.JPG" width="60" height="auto"> | [Dual-Axes](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-japan-folklore) | 3 | [Auto] 3 Hit<br>Quick 2<br>Shadow 1<br>Assault 1<br>
-<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%201-12.JPG" width="60" height="auto"> | [Lotus](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-lotus) | 4 | [Auto] Fast 2 Hit<br>[Auto] AWK Boost<br>5 Hit<br>Party Quick 1<br>
-<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%201-13.JPG" width="60" height="auto"> | [Umbrella](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-retro-modern) | 5 | Assault 3<br>Shadow 1<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%201-12.JPG" width="60" height="auto"> | [Lotus](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-lotus) | 4 | [Auto] Fast 2 Hit<br>[Auto] AWK Boost<br>5 Hit<br><img src="https://caelum.s-ul.eu/7tZLFGPP.png" width="20" alt="Slot Effect"> Party Quick 1<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%201-13.JPG" width="60" height="auto"> | [Umbrella](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-retro-modern) | 5 | Assault 3<br><img src="https://caelum.s-ul.eu/7tZLFGPP.png" width="20" alt="Slot Effect"> Shadow 1<br>
 ## <img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="25"> Water Daggers
 EQ | Name | Slot | Effects
 ---|---|:-:|---
@@ -244,13 +250,13 @@ EQ | Name | Slot | Effects
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%202-4.JPG" width="60" height="auto"> | [Watermelon](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-summer-2017) | 3 | Dodge 2<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%202-5.JPG" width="60" height="auto"> | [Squirrel](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-animal) | 4 | [Auto] 3 Hit<br>Shadow 2<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%202-6.JPG" width="60" height="auto"> | [Bell](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-christmas-2017) | 5 | [Auto] Fast<br>Assault 1<br>
-<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%202-7.JPG" width="60" height="auto"> | [Compass](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-compass) | 1 | [Auto] 3 Hit<br>Shadow 1<br>Assault 1<br>Quick 1<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%202-7.JPG" width="60" height="auto"> | [Compass](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-compass) | 1 | [Auto] 3 Hit<br>Shadow 1<br>Assault 1<br><img src="https://caelum.s-ul.eu/7tZLFGPP.png" width="20" alt="Slot Effect"> Quick 1<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%202-8.JPG" width="60" height="auto"> | [Anchemical](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-fullmetal-alchemist) | 0 | Shadow 2<br>Quick 2<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%202-9.JPG" width="60" height="auto"> | [Stardust](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-tanabata) | 2 | [Auto] Fast 2 Hit<br>[Auto] Aim 100%<br>Dodge 2<br>Assault 2<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%202-10.JPG" width="60" height="auto"> | [Kings](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-kairisei-million-arthur) | 0 | [Auto] Fast 2 Hit<br>[Auto] Aim 100%<br>Shadow 1<br>Assault 1<br>Boost 1<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%202-11.JPG" width="60" height="auto"> | [Pompom](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-sports-2018) | 3 | [Auto] Fast<br>HP Absorb<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%202-12.JPG" width="60" height="auto"> | [Space Army](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-sergeant-keroro) | 0 | AoE<br>Focus 2<br>
-<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%202-13.JPG" width="60" height="auto"> | [Ruin](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-bravely-default-praying-brage) | 4 | [Auto] 3 Hit<br>[Auto] AWK Boost<br>Row<br>Shadow 1<br>Assault 1<br>Quick 1<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%202-13.JPG" width="60" height="auto"> | [Ruin](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-bravely-default-praying-brage) | 4 | [Auto] 3 Hit<br>[Auto] AWK Boost<br>Row<br>Shadow 1<br>Assault 1<br><img src="https://caelum.s-ul.eu/7tZLFGPP.png" width="20" alt="Slot Effect"> Row Quick 1<br>
 ## <img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="25"> Earth Daggers
 EQ | Name | Slot | Effects
 ---|---|:-:|---
@@ -258,30 +264,30 @@ EQ | Name | Slot | Effects
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%203-2.JPG" width="60" height="auto"> | [Steampunk](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-steampunk) | 1 | [Auto] 3 Hit<br>5 Hit<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%203-3.JPG" width="60" height="auto"> | [Spiritual](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-spiritual) | 2 | [Auto] Fast 2 Hit<br>[Auto] Aim 100%<br>HP Absorb<br><img src="https://caelum.s-ul.eu/1IPYTuvl.JPG" width="20" alt="Legend Coin"> PA Up<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%203-4.JPG" width="60" height="auto"> | [Euclid](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-euclid) | 3 | Quick 2<br>
-<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%203-5.JPG" width="60" height="auto"> | [Bull](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-bull) | 4 | [Auto] 3 Hit<br>AoE<br>Party Quick 1<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%203-5.JPG" width="60" height="auto"> | [Bull](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-bull) | 4 | [Auto] 3 Hit<br>AoE<br><img src="https://caelum.s-ul.eu/7tZLFGPP.png" width="20" alt="Slot Effect"> Party Quick 1<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%203-6.JPG" width="60" height="auto"> | [Dragon Slayer](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-dragon-slayer) | 5 | Row Assault 2<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%203-7.JPG" width="60" height="auto"> | [Royal](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-royal) | 1 | Nuke<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%203-8.JPG" width="60" height="auto"> | [Zeroth Type](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-nier-automata) | 0 | [Auto] Fast<br>Shadow 2<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%203-9.JPG" width="60" height="auto"> | [Sakura](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-sakura) | 2 | Dodge 2<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%203-10.JPG" width="60" height="auto"> | [Road of](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-octopath-traveler) | 0 | [Auto] Buff<br>Shadow 1<br>Quick 1<br>Assault 1<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%203-11.JPG" width="60" height="auto"> | [DualBoneMeat](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-halloween-2018) | 3 | Focus 2<br>
-<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%203-12.JPG" width="60" height="auto"> | [Blessing](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-christmas-2018) | 4 | [Auto] 3 Hit<br>AoE<br>Party Quick 1<br>
-<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%203-13.JPG" width="60" height="auto"> | [Heavenly](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-danmachi) | 5 | Row Assault 3<br>Shadow 1<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%203-12.JPG" width="60" height="auto"> | [Blessing](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-christmas-2018) | 4 | [Auto] 3 Hit<br>AoE<br><img src="https://caelum.s-ul.eu/7tZLFGPP.png" width="20" alt="Slot Effect"> Party Quick 1<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%203-13.JPG" width="60" height="auto"> | [Heavenly](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-danmachi) | 5 | Row Assault 3<br><img src="https://caelum.s-ul.eu/7tZLFGPP.png" width="20" alt="Slot Effect"> Shadow 1<br>
 ## <img src="https://caelum.s-ul.eu/d7KNBOoa.png" width="25"> Wind Daggers
 EQ | Name | Slot | Effects
 ---|---|:-:|---
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%204-1.JPG" width="60" height="auto"> | [Moonlight](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-old-wind) | 1 | [Auto] Heal<br>5 Hit<br>
-<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%204-2.JPG" width="60" height="auto"> | [Comdemn](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-condemnation) | 0 | [Auto] Fast<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%204-2.JPG" width="60" height="auto"> | [Condemn](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-condemnation) | 0 | [Auto] Fast<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%204-3.JPG" width="60" height="auto"> | [Quartz](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-quartz) | 2 | Dodge 2<br><img src="https://caelum.s-ul.eu/1IPYTuvl.JPG" width="20" alt="Legend Coin"> PA Up<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%204-4.JPG" width="60" height="auto"> | [Bone](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-bone) | 3 | 
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%204-5.JPG" width="60" height="auto"> | [Twilight](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-twilight) | 4 | [Auto] Fast 2 Hit<br>[Auto] 100% Aim<br>AoE<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%204-6.JPG" width="60" height="auto"> | [Violin](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-music) | 5 | Shadow 2<br>Quick 2<br>
-<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%204-7.JPG" width="60" height="auto"> | [Aphrodite](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-valentines-2018) | 1 | [Auto] 3 Hit<br>Party Assault 1<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%204-7.JPG" width="60" height="auto"> | [Aphrodite](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-valentines-2018) | 1 | [Auto] 3 Hit<br><img src="https://caelum.s-ul.eu/7tZLFGPP.png" width="20" alt="Slot Effect"> Party Assault 1<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%204-8.JPG" width="60" height="auto"> | [Glitzy](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-glitzy) | 2 | [Auto] Fast 2 Hit<br>[Auto] 100% Aim<br>Assault 2<br>HP Absorb<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%204-9.JPG" width="60" height="auto"> | [Illusion](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-bleach) | 0 | [Auto] 3 Hit<br>Nuke<br>Shadow 1<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%204-10.JPG" width="60" height="auto"> | [Mackerel](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-summer-2018) | 3 | AoE<br>Nuke<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%204-11.JPG" width="60" height="auto"> | [Legend](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-grimms-notes-repage) | 0 | Focus 2<br>
-<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%204-12.JPG" width="60" height="auto"> | [Fondue](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-valentines-2019) | 4 | [Auto] Fast 2 Hit<br>[Auto] Aim 100%<br>[Auto] AWK Boost<br>Dagger Stance<br>Row Quick 1<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/THF%204-12.JPG" width="60" height="auto"> | [Fondue](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-valentines-2019) | 4 | [Auto] Fast 2 Hit<br>[Auto] Aim 100%<br>[Auto] AWK Boost<br>Dagger Stance<br><img src="https://caelum.s-ul.eu/7tZLFGPP.png" width="20" alt="Slot Effect"> Row Quick 1<br>
 # <img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="40"> Bows
 ## <img src="https://caelum.s-ul.eu/2p740des.png" width="25"> Fire Bows
 EQ | Name | Slot | Effects
@@ -297,7 +303,7 @@ EQ | Name | Slot | Effects
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%201-9.JPG" width="60" height="auto"> | [Ancient](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-kairisei-million-arthur) | 0 | [Auto] AoE<br>Slow 2<br>Slowcast 2<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%201-10.JPG" width="60" height="auto"> | [Ritual](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-grimms-notes-repage) | 0 | Hawkeye 2<br>Dodge 2<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%201-11.JPG" width="60" height="auto"> | [Bear](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-japan-folklore) | 3 | [Auto] AoE<br>AoE, Mono Weakness 3<br>
-<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%201-12.JPG" width="60" height="auto"> | [Lotus](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-lotus) | 4 | Fire Chaser 2<br>Debuff Extend<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%201-12.JPG" width="60" height="auto"> | [Lotus](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-lotus) | 4 | Fire Chaser 2<br><img src="https://caelum.s-ul.eu/7tZLFGPP.png" width="20" alt="Slot Effect"> Debuff Extend<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%201-13.JPG" width="60" height="auto"> | [Briefcase](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-retro-modern) | 5 | Slow 3<br>
 ## <img src="https://caelum.s-ul.eu/Ei5MWQfu.png" width="25"> Water Bows
 EQ | Name | Slot | Effects
@@ -308,13 +314,13 @@ EQ | Name | Slot | Effects
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%202-4.JPG" width="60" height="auto"> | [Watergun](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-summer-2017) | 3 | Dispel<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%202-5.JPG" width="60" height="auto"> | [Squirrel](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-animal) | 4 | Mono Weakness 3<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%202-6.JPG" width="60" height="auto"> | [Snowman](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-christmas-2017) | 5 | Weakness 1<br>Forceless 1<br>
-<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%202-7.JPG" width="60" height="auto"> | [Compass](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-compass) | 1 | Slow 2<br>Slowcast 2<br>Debuff Extend<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%202-7.JPG" width="60" height="auto"> | [Compass](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-compass) | 1 | Slow 2<br>Slowcast 2<br><img src="https://caelum.s-ul.eu/7tZLFGPP.png" width="20" alt="Slot Effect"> Debuff Extend<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%202-8.JPG" width="60" height="auto"> | [Anchemical](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-fullmetal-alchemist) | 0 | Forceless 2<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%202-9.JPG" width="60" height="auto"> | [Stardust](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-tanabata) | 2 | [Auto] AoE<br>AoE<br>Debuff Extend<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%202-10.JPG" width="60" height="auto"> | [Kings](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-kairisei-million-arthur) | 0 | Weakness 2<br>HP Absorb<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%202-11.JPG" width="60" height="auto"> | [Baton](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-sports-2018) | 3 | Dodge 2<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%202-12.JPG" width="60" height="auto"> | [Space Army](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-sergeant-keroro) | 0 | AoE<br>PA/PD/MA/MD Down<br>
-<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%202-13.JPG" width="60" height="auto"> | [Ruin](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-bravely-default-praying-brage) | 4 | Water Chaser 2<br>Debuff Extend<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%202-13.JPG" width="60" height="auto"> | [Ruin](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-bravely-default-praying-brage) | 4 | Water Chaser 2<br><img src="https://caelum.s-ul.eu/7tZLFGPP.png" width="20" alt="Slot Effect"> Debuff Extend<br>
 ## <img src="https://caelum.s-ul.eu/hLKNs6KH.png" width="25"> Earth Bows
 EQ | Name | Slot | Effects
 ---|---|:-:|---
@@ -329,13 +335,13 @@ EQ | Name | Slot | Effects
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%203-9.JPG" width="60" height="auto"> | [Sakura](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-sakura) | 2 | [Auto] Heal<br>Weakness 2<br>Forceless 2<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%203-10.JPG" width="60" height="auto"> | [Road of](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-octopath-traveler) | 0 | AoE<br>Weakness 1<br>Slowcast 1<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%203-11.JPG" width="60" height="auto"> | [Silver Bullet](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-halloween-2018) | 3 | Heal<br>Hawkeye 2<br>
-<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%203-12.JPG" width="60" height="auto"> | [Blessing](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-christmas-2018) | 4 | [Auto] AoE<br>AoE<br>Weakness 2<br>Debuff Extend<br>
-<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%203-13.JPG" width="60" height="auto"> | [Heavenly](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-danmachi) | 5 | Mono Weakness 3<br>Hawkeye 1<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%203-12.JPG" width="60" height="auto"> | [Blessing](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-christmas-2018) | 4 | [Auto] AoE<br>AoE<br>Weakness 2<br><img src="https://caelum.s-ul.eu/7tZLFGPP.png" width="20" alt="Slot Effect"> Debuff Extend<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%203-13.JPG" width="60" height="auto"> | [Heavenly](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-danmachi) | 5 | Mono Weakness 3<br><img src="https://caelum.s-ul.eu/7tZLFGPP.png" width="20" alt="Slot Effect"> Hawkeye 1<br>
 ## <img src="https://caelum.s-ul.eu/d7KNBOoa.png" width="25"> Wind Bows
 EQ | Name | Slot | Effects
 ---|---|:-:|---
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%204-1.JPG" width="60" height="auto"> | [Rising](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-old-wind) | 1 | AoE<br>PA/PD Down<br>
-<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%204-2.JPG" width="60" height="auto"> | [Comdemn](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-condemnation) | 0 | Earth Poison<br>
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%204-2.JPG" width="60" height="auto"> | [Condemn](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-condemnation) | 0 | Earth Poison<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%204-3.JPG" width="60" height="auto"> | [Quartz](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-quartz) | 2 | Slowcast 2<br><img src="https://caelum.s-ul.eu/1IPYTuvl.JPG" width="20" alt="Legend Coin"> Slow 2<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%204-4.JPG" width="60" height="auto"> | [Bone](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-bone) | 3 | Poison to Heal<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%204-5.JPG" width="60" height="auto"> | [Twilight](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-twilight) | 4 | PA/PD/MA/MD Down<br>
@@ -345,8 +351,7 @@ EQ | Name | Slot | Effects
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%204-9.JPG" width="60" height="auto"> | [Illusion](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-bleach) | 0 | Weakness 1<br>Forceless 1<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%204-10.JPG" width="60" height="auto"> | [Hairtail](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-summer-2018) | 3 | AoE<br>Mono Weakness/Forceless 2<br>
 <img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%204-11.JPG" width="60" height="auto"> | [Legend](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-grimms-notes-repage) | 0 | [Auto] AoE<br>AoE<br>PA/PD/MA/MD Down<br>Hawkeye 2<br>
-<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%204-12.JPG" width="60" height="auto"> | [Candy](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-valentines-2019) | 4 | Wind Chaser 2<br>Debuff Extend<br>
-
+<img src="https://github.com/caelumff/bdfeguides/blob/icons/RNG%204-12.JPG" width="60" height="auto"> | [Candy](https://github.com/caelumff/bdfeguides/wiki/Weapon-Names#-valentines-2019) | 4 | Wind Chaser 2<br><img src="https://caelum.s-ul.eu/7tZLFGPP.png" width="20" alt="Slot Effect"> Debuff Extend<br>
 
 # EX Weapons
 1. Special weapons that only come in Elemental Gacha.
@@ -383,7 +388,7 @@ Weapon | Auto | Special
 <img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="30"><br>Bow | 5.0s / BP+5 / 160p | BP17 / 160s / 520p<br>Extend debuffs +30s against weakness element
 ## Grande
 ![Grande](https://caelum.s-ul.eu/94gU3mJv.png)
-* Awakening Effect: Equipment parameters +20%
+* Awakening Effect: Equipment stats +20%
 
 Weapon | Auto | Special
 :-:|---|---
@@ -392,4 +397,3 @@ Weapon | Auto | Special
 <img src="https://caelum.s-ul.eu/DkAtu3w5.gif" width="30"><br>Book | 4.5s / BP+5<br>Row PD/MD +15% 40s | BP17 / 180s / 3.0s / 2 Row Heal 370p<br>Proud 2
 <img src="https://caelum.s-ul.eu/K1su7ZFm.gif" width="30"><br>Dagger | 4.5s / BP+3<br>PA/Aim +10% 40s | BP17 / 165s / 3x173p<br>Self Shadow 1 60s against weakness element
 <img src="https://caelum.s-ul.eu/PWHtYVMH.gif" width="30"><br>Bow | 4.5s / BP+4<br>PA/Spr +15% 40s | BP17 / 160s / AoE 350p<br>Slow 2 60s against weakness element
-
